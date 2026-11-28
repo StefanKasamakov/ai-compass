@@ -26001,5 +26001,38 @@
   "repo": "howznguyen/nookdeck",
   "at": "2026-11-28",
   "source": "trending"
+ },
+ "DeadInternetStudios/100x-engineer-skill": {
+  "cat": "harness",
+  "kind": "coding agent skill",
+  "what": "An add-on skill for Claude Code, Cursor, and Codex that breaks code tasks into small blocks and verifies their logic.",
+  "why": "AI coding tools often generate code that looks fine on the surface but breaks on subtle edge cases. Reach for this when you need strict mathematical property checks and independent reviews before merging changes.",
+  "level": "setup",
+  "start": "/100x-setup",
+  "caution": "The author claims high throughput and low rollback rates, but formal property verification adds substantial prompt length, token usage, and manual rule-defining overhead.",
+  "alts": [
+   "addyosmani/agent-skills",
+   "SuperClaude-Org/SuperClaude_Framework",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "A tool for AI coding assistants that tests your code in small pieces to prevent hidden bugs.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Verify state transitions and logic invariants across code blocks",
+   "Generate comprehensive specifications and prompts before coding",
+   "Catch hidden regressions using dual-model reviews and tracked ledgers"
+  ],
+  "steps": [
+   "Install the skill into your Claude Code, Cursor, or Codex environment",
+   "Run `/100x-setup` to initialize verification rules in your project",
+   "Run `100x verify run` to evaluate code invariants against the state model"
+  ],
+  "repo": "DeadInternetStudios/100x-engineer-skill",
+  "at": "2026-11-28",
+  "source": "trending"
  }
 }
