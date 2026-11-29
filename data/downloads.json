@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:37:55.490Z",
+ "updated": "2026-11-29T13:44:40.998Z",
  "window": "last 30 days",
  "repos": {
   "ruvnet/ruflo": {
@@ -894,6 +894,22 @@
     "pypi:cadgen"
    ]
   },
+  "qybaihe/mu": {
+   "npm": 3207,
+   "pypi": 0,
+   "total": 3207,
+   "packages": [
+    "npm:mu-agent"
+   ]
+  },
+  "morluto/rea": {
+   "npm": 1569048,
+   "pypi": 0,
+   "total": 1569048,
+   "packages": [
+    "npm:rea-agents"
+   ]
+  },
   "alanhuangyoo/OpenJev": {
    "npm": 0,
    "pypi": 415,
@@ -919,12 +935,36 @@
     "npm:openqodex"
    ]
   },
+  "alibaba/open-code-review": {
+   "npm": 832285,
+   "pypi": 0,
+   "total": 832285,
+   "packages": [
+    "npm:@alibaba-group/open-code-review"
+   ]
+  },
+  "VinkyDev/vibestart": {
+   "npm": 1581,
+   "pypi": 0,
+   "total": 1581,
+   "packages": [
+    "npm:vibestart-cli"
+   ]
+  },
   "huggingface/transformers": {
    "npm": 0,
    "pypi": 119862538,
    "total": 119862538,
    "packages": [
     "pypi:transformers"
+   ]
+  },
+  "ranxianglei/billion-context": {
+   "npm": 3726262,
+   "pypi": 0,
+   "total": 3726262,
+   "packages": [
+    "npm:billion-context"
    ]
   },
   "tensorflow/tensorflow": {
@@ -958,6 +998,23 @@
    "total": 2232,
    "packages": [
     "npm:@moritzwilksch/diffle"
+   ]
+  },
+  "Sev7eEn7/dsh-sieve": {
+   "npm": 1250,
+   "pypi": 0,
+   "total": 1250,
+   "packages": [
+    "npm:dsh-sieve",
+    "npm:dsh-sieve-web"
+   ]
+  },
+  "vercel-labs/skills": {
+   "npm": 22236904,
+   "pypi": 0,
+   "total": 22236904,
+   "packages": [
+    "npm:skills"
    ]
   },
   "crow-hq/llm-wiki-v2": {
@@ -1040,12 +1097,29 @@
     "npm:huashu-motion"
    ]
   },
+  "sickn33/agentic-awesome-skills": {
+   "npm": 19220,
+   "pypi": 0,
+   "total": 19220,
+   "packages": [
+    "npm:agentic-awesome-skills"
+   ]
+  },
   "kanaworksai-hue/audio-studio-mcp": {
    "npm": 0,
    "pypi": 1679,
    "total": 1679,
    "packages": [
     "pypi:audio-studio-mcp"
+   ]
+  },
+  "omnara-ai/omnara": {
+   "npm": 13899,
+   "pypi": 0,
+   "total": 13899,
+   "packages": [
+    "npm:@omnara/sdk",
+    "npm:omnara"
    ]
   },
   "OpenBMB/VoxCPM": {
@@ -1065,9 +1139,9 @@
    ]
   },
   "YOLOW92/pagesift": {
-   "npm": 0,
+   "npm": 7095,
    "pypi": 8972,
-   "total": 8972,
+   "total": 16067,
    "packages": [
     "npm:pagesift",
     "npm:@pagesift/node",
@@ -1130,14 +1204,6 @@
    "packages": [
     "pypi:AutoCua",
     "pypi:autocua"
-   ]
-  },
-  "qybaihe/bla": {
-   "npm": 47715,
-   "pypi": 0,
-   "total": 47715,
-   "packages": [
-    "npm:bla-agents"
    ]
   },
   "AstrBotDevs/AstrBot": {
@@ -1288,14 +1354,6 @@
     "npm:@astryxdesign/cli"
    ]
   },
-  "Ebony-Vinyl/EAC-design-world": {
-   "npm": 11830,
-   "pypi": 0,
-   "total": 11830,
-   "packages": [
-    "npm:eac-design-world"
-   ]
-  },
   "Dongbumlee/ontosmith": {
    "npm": 0,
    "pypi": 1662,
@@ -1321,9 +1379,9 @@
    ]
   },
   "ruvnet/RuView": {
-   "npm": 1742,
+   "npm": 0,
    "pypi": 1856,
-   "total": 3598,
+   "total": 1856,
    "packages": [
     "npm:@ruvnet/ruview",
     "pypi:wifi-densepose",
@@ -1410,38 +1468,20 @@
     "npm:modern-web-guidance"
    ]
   },
-  "vercel-labs/ui": {
-   "npm": 1866085,
-   "pypi": 0,
-   "total": 1866085,
-   "packages": [
-    "npm:@ui-sdk/core",
-    "npm:@ui-sdk/react"
-   ]
-  },
-  "Parcha-ai/agentrun": {
-   "npm": 10140,
-   "pypi": 0,
-   "total": 10140,
-   "packages": [
-    "npm:@parcha/agentrun"
-   ]
-  },
-  "ag-ui-protocol/ag-ui": {
-   "npm": 27981594,
-   "pypi": 0,
-   "total": 27981594,
-   "packages": [
-    "npm:@ag-ui/core",
-    "npm:create-ag-ui-app"
-   ]
-  },
   "NVIDIA/SkillEvaluator": {
    "npm": 0,
    "pypi": 14817,
    "total": 14817,
    "packages": [
     "pypi:skillevaluator"
+   ]
+  },
+  "kajisho5/ffmpeg-skill": {
+   "npm": 63674,
+   "pypi": 0,
+   "total": 63674,
+   "packages": [
+    "npm:ffmpeg-skill"
    ]
   },
   "Leonccaa/ReVolta": {
@@ -1511,38 +1551,6 @@
    "total": 1499,
    "packages": [
     "pypi:songe"
-   ]
-  },
-  "Domush/antigravity-plugin-context-mode": {
-   "npm": 3233,
-   "pypi": 0,
-   "total": 3233,
-   "packages": [
-    "npm:antigravity-plugin-context-mode"
-   ]
-  },
-  "EL4CTEO/fast-anything": {
-   "npm": 6084,
-   "pypi": 0,
-   "total": 6084,
-   "packages": [
-    "npm:@el4cteo/fast-anything"
-   ]
-  },
-  "ngocanhnckh/renderlint": {
-   "npm": 473,
-   "pypi": 0,
-   "total": 473,
-   "packages": [
-    "npm:@yitec/renderlint"
-   ]
-  },
-  "erkamyaman/unslop-anything": {
-   "npm": 799,
-   "pypi": 0,
-   "total": 799,
-   "packages": [
-    "npm:unslop-anything"
    ]
   },
   "TIGER-AI-Lab/WebsiteBench": {
