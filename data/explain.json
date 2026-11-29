@@ -26135,5 +26135,108 @@
   "repo": "hhhhhhy5/multi-future-drafting",
   "at": "2026-11-29",
   "source": "trending"
+ },
+ "hridaya423/phonedriver": {
+  "cat": "harness",
+  "kind": "Mobile automation tool",
+  "what": "phonedriver is a tool and protocol plugin that lets AI assistants view, navigate, and interact with iOS and Android devices.",
+  "why": "Testing mobile applications manually across deep navigation trees is slow and repetitive. Reach for this when you want an AI assistant to test mobile interfaces, fill out forms, or reproduce mobile bugs directly.",
+  "level": "setup",
+  "start": "npx -y phonedriver init",
+  "caution": "Licensed under AGPL-3.0 and requires mobile developer tooling such as Android adb or Xcode simulators.",
+  "alts": [
+   "trycua/cua",
+   "openinterpreter/openinterpreter",
+   "awlevin/typesafe-computer-use"
+  ],
+  "packages": [
+   "phonedriver"
+  ],
+  "plain": "Lets your AI assistant view and tap buttons on real or simulated smartphones.",
+  "tags": [
+   "automate",
+   "connect",
+   "supercharge"
+  ],
+  "useFor": [
+   "Test mobile app signup forms and reproduce bugs automatically",
+   "Automate multi-step device setting changes on Android and iOS",
+   "Replay recorded mobile test runs without needing model tokens"
+  ],
+  "steps": [
+   "Run `npx -y phonedriver init` to configure your AI assistants and check your device environment.",
+   "Start an Android emulator, an iOS Simulator, or connect a physical Android phone via USB debugging.",
+   "Ask your coding assistant to test workflows or navigate menus on the attached device."
+  ],
+  "repo": "hridaya423/phonedriver",
+  "at": "2026-11-29",
+  "source": "trending"
+ },
+ "EricTechPro/jarvis": {
+  "cat": "coding",
+  "kind": "Voice desktop AI assistant",
+  "what": "Jarvis is a desktop assistant that listens to voice commands, views your screen, draws or clicks, and uses your notes as context.",
+  "why": "It gives you a hands-free way to interact with your desktop while grounding answers in your personal documents. Reach for it when you want an interactive voice helper that can see your screen and execute actions.",
+  "level": "easy",
+  "start": "curl -fsSL https://raw.githubusercontent.com/EricTechPro/jarvis/main/get.sh | bash",
+  "caution": "Using consumer subscription logins for ChatGPT or Claude with third-party tools may violate provider terms and risk account suspension.",
+  "alts": [
+   "openinterpreter/openinterpreter",
+   "ollama/ollama",
+   "janhq/jan"
+  ],
+  "packages": [],
+  "plain": "A voice-controlled desktop helper that sees your computer screen and answers questions using your private notes.",
+  "tags": [
+   "automate",
+   "knowledge",
+   "private"
+  ],
+  "useFor": [
+   "Control desktop applications and click buttons using voice commands",
+   "Search and summarize notes stored in your local folder",
+   "Highlight or sketch explanations directly on your computer screen"
+  ],
+  "steps": [
+   "Run `curl -fsSL https://raw.githubusercontent.com/EricTechPro/jarvis/main/get.sh | bash` in your terminal to install.",
+   "Configure your preferred model key or local connection in the settings file.",
+   "Hold Control and Option while speaking to ask questions or issue commands."
+  ],
+  "repo": "EricTechPro/jarvis",
+  "at": "2026-11-29",
+  "source": "trending"
+ },
+ "yunwei37/modelos": {
+  "cat": "local",
+  "kind": "Bare-metal AI OS",
+  "what": "ModelOS is an operating system written in Rust designed to run and serve large language models directly on bare-metal GPU hardware.",
+  "why": "Standard operating systems introduce memory and process overhead that slows down model execution. ModelOS drives the GPU directly without traditional kernel abstractions to maximize memory efficiency and decrease response latency.",
+  "level": "dev",
+  "start": "./modelos build",
+  "caution": "Requires dedicated GPU hardware with VFIO passthrough or bare-metal setup, complex kernel build tooling, and specialized Rust dependencies.",
+  "alts": [
+   "vllm-project/vllm",
+   "sglang-project/sglang",
+   "ggml-org/llama.cpp"
+  ],
+  "packages": [],
+  "plain": "A custom computer operating system designed specifically to make artificial intelligence models run faster on powerful graphics cards.",
+  "tags": [
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Serve language models directly on dedicated GPU hardware",
+   "Maximize available graphics card memory for model weights",
+   "Reduce first token latency and model start times"
+  ],
+  "steps": [
+   "Build the OS kernel and model image using `./modelos build`",
+   "Run the internal library unit tests with `./modelos test unit`",
+   "Dry-run benchmark configurations using `./modelos bench run <scene> --dry-run`"
+  ],
+  "repo": "yunwei37/modelos",
+  "at": "2026-11-29",
+  "source": "trending"
  }
 }

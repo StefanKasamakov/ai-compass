@@ -1,6 +1,41 @@
 {
- "updated": "2026-11-29T13:44:40.998Z",
+ "updated": "2026-11-29T20:38:51.540Z",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Google account banned due to Gemini usage?",
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "date": "2026-11-29T14:01:07Z",
+   "discuss": "https://news.ycombinator.com/item?id=50687973",
+   "summary": "542 points, 344 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "date": "2026-11-29T10:46:31Z",
+   "discuss": "https://news.ycombinator.com/item?id=50686688",
+   "summary": "532 points, 271 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://opengraph.githubassets.com/951a9f4296329e6ca61f66f35756075e30d32e3da07fb2bccee569728fdd6a61/google-antigravity/antigravity-cli/issues/1890"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "date": "2026-11-28T17:45:40.000Z",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly,",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp"
+  },
   {
    "source": "Hacker News",
    "title": "Claude Code sabotage: preliminary benchmarking",
@@ -19,6 +54,19 @@
    "viaBrowser": true
   },
   {
+   "source": "Simon Willison",
+   "title": "datasette-charts 0.4a0",
+   "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+   "date": "2026-11-27T23:57:17.000Z",
+   "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart p",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "audience": "dev",
+   "image": "https://static.simonwillison.net/static/2026/datasette-charts-gallery.webp",
+   "viaBrowser": true
+  },
+  {
    "source": "Hacker News",
    "title": "Claude sabotaging ML research tasks?",
    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
@@ -33,6 +81,18 @@
    "big": false,
    "ai": true,
    "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx?format=webp&name=large"
+  },
+  {
+   "source": "Hacker News",
+   "title": "\"What's Claude's fursona?\" and other questions",
+   "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
+   "date": "2026-11-27T04:56:18Z",
+   "discuss": "https://news.ycombinator.com/item?id=50662933",
+   "summary": "213 points, 216 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/images/dithers/claude-fable-header_dithered.png"
   },
   {
    "source": "Simon Willison",
@@ -90,6 +150,18 @@
    ],
    "big": false,
    "ai": true,
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Simon Willison",
+   "title": "Quoting Jack Despain Zhou",
+   "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+   "date": "2026-11-26T15:09:31.000Z",
+   "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputa",
+   "tags": [],
+   "big": false,
+   "ai": false,
    "image": "",
    "viaBrowser": true
   },
@@ -1909,6 +1981,17 @@
   },
   {
    "source": "OpenAI",
+   "title": "Our first phase of embedded assessments",
+   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+   "date": "2026-11-16T08:00:00.000Z",
+   "summary": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1KkjAzVSr4nz5D67tGCxVH/8a47206051b698db4cbdad829eff241b/embedded-assessments-neutral-023-social-revised.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "OpenAI",
    "title": "Advancing computer-use agents for healthcare teams",
    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
    "date": "2026-11-16T06:00:00.000Z",
@@ -2020,106 +2103,6 @@
    "big": false,
    "ai": true,
    "image": "https://jakub.jankiewicz.org/img/en/ai-code-open-source.png"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-apps 0.4a0",
-   "url": "https://simonwillison.net/2026/Nov/15/datasette-apps/",
-   "date": "2026-11-15T04:02:45.000Z",
-   "summary": "Release: datasette-apps 0.4a0 Datasette Apps are sandboxed HTML and JavaScript applications that live inside Datasette - think Claude Artifacts, but these ones can run SQL queries against your data. 0.4a0 adds support for linking: you can link to an app with #fragments in the URL and the app can see and use those, plus supported URL schemes are reported back to Datasette Agent so it can help write",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-agent 0.6a0",
-   "url": "https://simonwillison.net/2026/Nov/15/datasette-agent/",
-   "date": "2026-11-15T03:49:47.000Z",
-   "summary": "Datasette Agent 0.6a0 adds an interactive prompt directly to the Datasette interface to allow natural language database queries using hash-mentions.",
-   "tags": [
-    "agents",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://static.simonwillison.net/static/cors-allow/2026/datasette-agent-homepage.webp",
-   "viaBrowser": true
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-llm 0.1a11",
-   "url": "https://simonwillison.net/2026/Nov/14/datasette-llm/",
-   "date": "2026-11-14T23:59:28.000Z",
-   "summary": "Datasette-llm now supports OpenAI-compatible API endpoints, allowing users to connect Datasette to any local or custom LLM server.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://static.simonwillison.net/static/2026/lmstudio-datasette-agent.webp"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Formalizing US Tax Code (Using Lean)",
-   "url": "https://lexifina.com/blog/formalizing-the-us-tax-code",
-   "date": "2026-11-14T15:41:20Z",
-   "discuss": "https://news.ycombinator.com/item?id=50497900",
-   "summary": "Developers used the Lean theorem prover to formalize portions of the US Tax Code.",
-   "tags": [
-    "coding",
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://lexifina.com/social-preview-v3.png?v=20261018"
-  },
-  {
-   "source": "Hacker News",
-   "title": "The Claude Delusion",
-   "url": "https://www.netmeister.org/blog/claude-delusion.html",
-   "date": "2026-11-14T13:36:17Z",
-   "discuss": "https://news.ycombinator.com/item?id=50496921",
-   "summary": "152 points, 201 comments",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://www.netmeister.org/blog/images/claude-delusion.jpg"
-  },
-  {
-   "source": "GitHub",
-   "title": "Upcoming deprecation of selected GitHub Copilot models in December",
-   "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
-   "date": "2026-11-13T20:40:05.000Z",
-   "summary": "GitHub announced the retirement of selected older models across GitHub Copilot Chat, inline edits, and agent modes on December 14, 2026.",
-   "tags": [
-    "coding",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://github.blog/wp-content/uploads/2026/11/645867806-878ea927-48c9-4765-a896-4a5f3d7b8f2e.jpg"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.325",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325",
-   "date": "2026-11-13T20:40:01Z",
-   "summary": "Anthropic released Claude Code version 2.1.325, updating its terminal-based AI coding tool.",
-   "tags": [
-    "coding",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/ca414a63fb742e07df3b58de50ceef171f71b798d2612e6065dc31ed18aad7f5/anthropics/claude-code/releases/tag/v2.1.325"
   }
  ]
 }
