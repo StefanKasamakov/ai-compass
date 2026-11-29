@@ -26034,5 +26034,106 @@
   "repo": "DeadInternetStudios/100x-engineer-skill",
   "at": "2026-11-28",
   "source": "trending"
+ },
+ "TIGER-AI-Lab/WebsiteBench": {
+  "cat": "evals",
+  "kind": "website agent benchmark",
+  "what": "WebsiteBench is an evaluation benchmark for measuring how accurately AI agents can explore, reconstruct, and clone interactive websites.",
+  "why": "It provides 70 real-world website tasks and hidden test cases to measure an agent's ability to recreate complete visual layouts and functionality. Reach for it when evaluating or benchmarking AI web development agents.",
+  "level": "setup",
+  "start": "`pip install websitebench`",
+  "caution": "",
+  "alts": [
+   "promptfoo/promptfoo",
+   "ArtificialAnalysis/aa-agentperf-local"
+  ],
+  "packages": [
+   "websitebench"
+  ],
+  "plain": "A tool that tests how well AI coding assistants can recreate complex web pages by exploring them.",
+  "tags": [
+   "monitor",
+   "code"
+  ],
+  "useFor": [
+   "Test how accurately AI agents clone real-world web applications",
+   "Run automated visual and functional checks on AI-built web code",
+   "Benchmark coding agents across thousands of hidden test cases"
+  ],
+  "steps": [
+   "Install Docker on your system and harbor using `uv tool install harbor==0.25.0`",
+   "Download the dataset package by running `pip install websitebench`",
+   "Run an evaluation job using `harbor run --dataset websitebench/WebsiteBench@v1 --agent codex --model '<model>'`"
+  ],
+  "repo": "TIGER-AI-Lab/WebsiteBench",
+  "at": "2026-11-29",
+  "source": "trending"
+ },
+ "enwove/flyx": {
+  "cat": "local",
+  "kind": "Local AI engine",
+  "what": "FLYX is a lightweight, single-file executable for running open-source AI models locally on NVIDIA graphics cards.",
+  "why": "Running local models usually requires complex setup, Python environments, and large driver toolkits. FLYX provides a zero-dependency binary that runs GGUF models fast while offering standard server endpoints and a web browser dashboard.",
+  "level": "setup",
+  "start": "./bin/flyx serve",
+  "caution": "Requires an NVIDIA graphics card running driver version 580 or newer.",
+  "alts": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm"
+  ],
+  "packages": [],
+  "plain": "Runs artificial intelligence models directly on your computer's graphics card without needing extra software installations.",
+  "tags": [
+   "private",
+   "code",
+   "save"
+  ],
+  "useFor": [
+   "Run GGUF AI models locally without installing Python or CUDA toolkits",
+   "Connect local models to coding tools using standard server compatibility",
+   "Monitor memory usage and chat with models using a web dashboard"
+  ],
+  "steps": [
+   "Download the FLYX executable binary for Windows or Linux from GitHub Releases.",
+   "Run `./bin/flyx serve` in your terminal to launch the server.",
+   "Open `http://127.0.0.1:8080` in your browser to download models and start chatting."
+  ],
+  "repo": "enwove/flyx",
+  "at": "2026-11-29",
+  "source": "trending"
+ },
+ "hhhhhhy5/multi-future-drafting": {
+  "cat": "local",
+  "kind": "Speculative decoding library",
+  "what": "Multi-Future Drafting speeds up text generation for open-weight AI models by drafting multiple coherent future token sequences at once without altering the final output.",
+  "why": "Traditional block drafters often splice different plausible responses into invalid token combinations that slow down verification. Reach for this project when running local inference with Hugging Face or SGLang on NVIDIA hardware to achieve faster generation speeds.",
+  "level": "dev",
+  "start": "",
+  "caution": "Requires compatible NVIDIA GPUs with CUDA support, target models like Qwen, and custom drafter weights or SGLang patches.",
+  "alts": [
+   "sgl-project/sglang",
+   "vllm-project/vllm",
+   "ggml-org/llama.cpp"
+  ],
+  "packages": [],
+  "plain": "Speeds up text generation on your own graphics card [GPU] by predicting multiple words at once without changing output quality.",
+  "tags": [
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Accelerate text generation on local NVIDIA graphics cards",
+   "Patch SGLang to boost model serving speed at small batch sizes",
+   "Run lossless speculative decoding with Qwen open-weight models"
+  ],
+  "steps": [
+   "Download a released draft model checkpoint from Hugging Face",
+   "Apply the SGLang patch if serving with SGLang",
+   "Run the provided inference scripts with Python and PyTorch"
+  ],
+  "repo": "hhhhhhy5/multi-future-drafting",
+  "at": "2026-11-29",
+  "source": "trending"
  }
 }
