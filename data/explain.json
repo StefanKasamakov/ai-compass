@@ -26238,5 +26238,178 @@
   "repo": "yunwei37/modelos",
   "at": "2026-11-29",
   "source": "trending"
+ },
+ "clipy-recorder/clipy": {
+  "cat": "harness",
+  "kind": "AI screen recorder plugin",
+  "what": "An open-source screen recorder that converts screen takes, YouTube links, and Loom videos into structured context for AI agents.",
+  "why": "Explaining complex screen bugs or video walkthroughs to AI coding agents by hand is slow and noisy. Reach for this when you want your coding assistant to watch video clips and inspect timestamped screenshots directly.",
+  "level": "easy",
+  "start": "/plugin marketplace add clipy-recorder/clipy",
+  "caution": "",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "cline/cline"
+  ],
+  "packages": [
+   "@clipy/cli"
+  ],
+  "plain": "Record your screen and voice so your AI coding assistant can watch and help fix bugs.",
+  "tags": [
+   "code",
+   "media",
+   "supercharge"
+  ],
+  "useFor": [
+   "Record screen walkthroughs and share bug reports directly with AI agents",
+   "Summarize YouTube or Loom videos using Claude Code commands",
+   "Convert video clips into text and screenshot packages for coding tools"
+  ],
+  "steps": [
+   "Add the plugin to Claude Code with `/plugin marketplace add clipy-recorder/clipy`.",
+   "Install the video watcher plugin by running `/plugin install watch@clipy`.",
+   "Ask Claude to analyze any video using `/watch https://www.youtube.com/watch?v=VIDEO_ID`."
+  ],
+  "repo": "clipy-recorder/clipy",
+  "at": "2026-11-30",
+  "source": "trending"
+ },
+ "jackson-cmd/risk-aware-trading-agents": {
+  "cat": "evals",
+  "kind": "AI trading benchmark",
+  "what": "Risk-Aware Trading Agents is a benchmark, backtesting suite, and paper-trading toolkit for testing AI stock trading strategies without look-ahead bias.",
+  "why": "Standard backtests often cheat by using financial news published after market close. Reach for this when you want to benchmark how AI models make trading decisions against realistic historical market data and real-time news timing.",
+  "level": "setup",
+  "start": "pip install \"risk-aware-trading-agents[dashboard,mcp]\"",
+  "caution": "Financial backtests show past potential rather than future performance, and live or paper trading carries financial risk.",
+  "alts": [
+   "tradermonty/claude-trading-skills",
+   "Jakeschincariol/day-trader-skill",
+   "Jakeschincariol/trader-skill"
+  ],
+  "packages": [
+   "risk-aware-trading-agents"
+  ],
+  "plain": "A tool to test how smart AI programs make stock trading choices using past financial news and prices.",
+  "tags": [
+   "research",
+   "automate",
+   "monitor"
+  ],
+  "useFor": [
+   "Backtest AI stock trading strategies using historical market news",
+   "Run paper trading agents to test strategies without real money",
+   "Compare AI model performance on standardized financial market benchmarks"
+  ],
+  "steps": [
+   "Install the package with dashboard support by running `pip install \"risk-aware-trading-agents[dashboard,mcp]\"`.",
+   "Launch the interactive web interface by running `riskaware dashboard`.",
+   "Run the quick initialization wizard to set your risk preferences and stock watchlists."
+  ],
+  "repo": "jackson-cmd/risk-aware-trading-agents",
+  "at": "2026-11-30",
+  "source": "trending"
+ },
+ "Enzoo404/gravitybox": {
+  "cat": "tokens",
+  "kind": "Antigravity quota and HUD companion",
+  "what": "GravityBox is a local desktop companion for Google Antigravity that adds an in-editor toolbar, tracks usage quotas, and manages accounts.",
+  "why": "Reach for it when using Google Antigravity to monitor token speeds, cache rates, 5-hour and weekly quotas, and estimated API costs in real time.",
+  "level": "easy",
+  "start": "",
+  "caution": "Switching between multiple consumer accounts to manage usage quotas may violate provider terms of service and risk account restriction.",
+  "alts": [
+   "Maciek-roboblog/Claude-Code-Usage-Monitor",
+   "ccusage/ccusage"
+  ],
+  "packages": [],
+  "plain": "A desktop program that displays your AI coding speed, remaining account limits, and estimated costs while you code.",
+  "tags": [
+   "save",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Track AI coding speeds, token costs, and cache rates in real time",
+   "Monitor 5-hour and weekly usage quotas for Google Antigravity",
+   "Switch between accounts to manage quota limits locally"
+  ],
+  "steps": [
+   "Download the latest GravityBox release for macOS or Windows",
+   "Open GravityBox to detect your active Google Antigravity app",
+   "Check real-time speed, quotas, and costs from the toolbar or menu bar"
+  ],
+  "repo": "Enzoo404/gravitybox",
+  "at": "2026-11-30",
+  "source": "trending"
+ },
+ "shifulegend/claude-ready": {
+  "cat": "harness",
+  "kind": "Claude Code setup skill",
+  "what": "A custom skill for Claude Code that audits your project and generates optimized configuration files, rule sets, and file permissions.",
+  "why": "Configuring custom instructions and safety permissions for Claude Code on every project is repetitive and easy to get wrong. This tool inspects your project structure and generates optimal settings with a single prompt.",
+  "level": "setup",
+  "start": "git clone https://github.com/shifulegend/claude-ready.git",
+  "caution": "",
+  "alts": [
+   "anthropics/claude-code",
+   "davila7/claude-code-templates",
+   "addyosmani/agent-skills"
+  ],
+  "packages": [],
+  "plain": "A helper that configures instructions and security rules before using the Claude artificial intelligence assistant on your project.",
+  "tags": [
+   "supercharge",
+   "code",
+   "automate"
+  ],
+  "useFor": [
+   "Audit project configuration files for Claude Code",
+   "Generate lightweight instructions and rule files",
+   "Configure file permissions and tool verification hooks"
+  ],
+  "steps": [
+   "Clone the repo using `git clone https://github.com/shifulegend/claude-ready.git`.",
+   "Run `bash scripts/install.sh --global` to install the skill globally on your computer.",
+   "Navigate to your project directory and run `/claude-ready` inside Claude Code."
+  ],
+  "repo": "shifulegend/claude-ready",
+  "at": "2026-11-30",
+  "source": "trending"
+ },
+ "Chromadera/nib": {
+  "cat": "local",
+  "kind": "AMD inference engine",
+  "what": "Nib is a native C++ and HIP inference engine built specifically for AMD RDNA3 and RDNA4 graphics cards.",
+  "why": "It lets you run advanced large language models locally on consumer AMD hardware with massive context lengths and high token speeds, bypassing the need for Nvidia cards.",
+  "level": "setup",
+  "start": "git clone https://github.com/Chromadera/nib",
+  "caution": "Requires specific AMD graphics cards (RDNA3 or RDNA4) and manual compilation from source.",
+  "alts": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm"
+  ],
+  "packages": [],
+  "plain": "Runs AI models directly on your AMD graphics card without needing cloud servers.",
+  "tags": [
+   "private",
+   "code",
+   "knowledge"
+  ],
+  "useFor": [
+   "Run large language models locally on AMD graphics cards",
+   "Process documents with very long context lengths",
+   "Perform local speech, vision, and text generation tasks"
+  ],
+  "steps": [
+   "Clone the repository using git.",
+   "Compile the engine using the provided build scripts for your ROCm environment.",
+   "Run the binary with your downloaded model files."
+  ],
+  "repo": "Chromadera/nib",
+  "at": "2026-11-30",
+  "source": "trending"
  }
 }

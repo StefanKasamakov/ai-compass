@@ -1,9 +1,25 @@
 {
- "updated": "2026-11-29T20:38:51.540Z",
+ "updated": "2026-11-30T08:36:37.614Z",
  "items": [
   {
+   "repo": "clipy-recorder/clipy",
+   "stars": 1535,
+   "desc": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+   "created": "2026-11-22T16:08:49Z",
+   "topics": [
+    "agent-readable",
+    "ai-agents",
+    "arec",
+    "claude-code"
+   ],
+   "lang": "Rust",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
    "repo": "jackson-cmd/risk-aware-trading-agents",
-   "stars": 503,
+   "stars": 506,
    "desc": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (prices, VIX, news), a look-ahead check on every run, LLM agents over MCP, and paper/live trading on 10 brokers. 风险感知美股交易智能体 · 新闻回测 · LLM 榜单",
    "created": "2026-11-12T02:29:31Z",
    "topics": [
@@ -18,31 +34,15 @@
    ]
   },
   {
-   "repo": "hridaya423/phonedriver",
-   "stars": 444,
-   "desc": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.",
-   "created": "2026-11-08T11:02:30Z",
+   "repo": "Enzoo404/gravitybox",
+   "stars": 135,
+   "desc": "Local companion for Google Antigravity — In-IDE Telemetry HUD, 5h/weekly quotas, API cost analytics, safe account switching & zero-patch UI (macOS & Windows).",
+   "created": "2026-11-05T15:37:03Z",
    "topics": [
-    "adb",
-    "agentic-ai",
-    "ai-agents",
-    "android"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "EricTechPro/jarvis",
-   "stars": 175,
-   "desc": "Talk to your computer like Jarvis. It sees your screen, points, draws, clicks and calls tools, all grounded in your second brain.",
-   "created": "2026-11-22T18:54:13Z",
-   "topics": [
-    "ai-assistant",
-    "computer-use",
-    "desktop-app",
-    "local-llm"
+    "ai-coding",
+    "antigravity",
+    "claude",
+    "developer-tools"
    ],
    "lang": "JavaScript",
    "sources": [
@@ -50,17 +50,33 @@
    ]
   },
   {
-   "repo": "yunwei37/modelos",
-   "stars": 59,
-   "desc": "ModelOS: a bare-metal operating system for LLM inference and training. It boots straight into the model, drives the GPU from ring 0 and serves models over HTTP.",
-   "created": "2026-10-31T04:16:59Z",
+   "repo": "shifulegend/claude-ready",
+   "stars": 105,
+   "desc": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+   "created": "2026-11-28T20:31:38Z",
    "topics": [
-    "bare-metal",
-    "gpu",
-    "inference-server",
-    "llm"
+    "ai-agent",
+    "ai-agents",
+    "ai-coding",
+    "ai-engineering"
    ],
-   "lang": "Python",
+   "lang": "Shell",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "Chromadera/nib",
+   "stars": 52,
+   "desc": "Native zero-framework AMD RDNA3 & RDNA4 HIP inference engine for Inkling 2 Mini — NVFP4, 262k context, Q8_0/Q4_1 KV, lossless DSpark MTP, Vision, and multi-slot batching on 16–24 GiB GPUs",
+   "created": "2026-11-24T21:23:02Z",
+   "topics": [
+    "amd",
+    "gfx1100",
+    "gfx1101",
+    "gfx1200"
+   ],
+   "lang": "HIP",
    "sources": [
     "new on GitHub"
    ]
