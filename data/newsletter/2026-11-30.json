@@ -1,0 +1,165 @@
+{
+ "date": "2026-11-30",
+ "subject": "Google launches Gemini 4 Neon as OpenAI cuts GPT-6.2 usage limits",
+ "intro": "Google DeepMind released Gemini 4 Neon, bringing higher speeds and improved performance on coding benchmarks. Meanwhile, OpenAI tightened usage limits on its GPT-6.2 models, and Google introduced privacy controls for search history alongside initial MCP servers for its ecosystem.",
+ "sections": [
+  {
+   "title": "Top stories",
+   "items": [
+    {
+     "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
+     "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
+     "blurb": "Google DeepMind revealed Gemini 4 Neon, a frontier model delivering significant speed and score gains on coding benchmarks.",
+     "meta": "Latent Space"
+    },
+    {
+     "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+     "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+     "blurb": "OpenAI lowered rate limits for its GPT-6.2 models, causing users to reach usage caps faster for Astra and Sol models.",
+     "meta": "Hacker News"
+    },
+    {
+     "title": "We're rolling out a new model training control for Search Services History.",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+     "blurb": "Google added a new privacy setting letting users opt out of AI training while keeping their Search, Maps, and Shopping history intact.",
+     "meta": "Google"
+    },
+    {
+     "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+     "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+     "blurb": "Community discussions revealed Google is creating Model Context Protocol servers for its ecosystem, though early implementations like Gmail lack sending capabilities.",
+     "meta": "Hacker News"
+    },
+    {
+     "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+     "url": "https://huggingface.co/blog/allenai/olmicro",
+     "blurb": "Hugging Face released Olmicro, a family of small, open-source hybrid models built for efficient local execution.",
+     "meta": "Hugging Face"
+    }
+   ]
+  },
+  {
+   "title": "Model moves",
+   "items": [
+    {
+     "title": "GPT-6.2 Astra",
+     "url": "https://whichaimap.com/models.html#m-astra",
+     "blurb": "OpenAI's strongest: coding, computer and browser use, science, professional work. 'Astra Pro' is the same model with reasoning mode set to pro: thinks longer, better on hard tasks.",
+     "meta": "$8 / $40 per 1M tokens"
+    },
+    {
+     "title": "GPT-6.2 Sol",
+     "url": "https://whichaimap.com/models.html#m-sol",
+     "blurb": "Strong reasoning for complex professional work at a mid-tier price. In ChatGPT on Plus and up. 'Sol Pro' = same model, pro reasoning mode.",
+     "meta": "$2 / $10 per 1M tokens"
+    },
+    {
+     "title": "Gemini 4 Neon",
+     "url": "https://whichaimap.com/models.html#m-argon",
+     "blurb": "Google's new flagship: deep work in coding, finance, law, security and science. Google's latest flagship model.",
+     "meta": "$3 / $15 per 1M tokens"
+    }
+   ]
+  },
+  {
+   "title": "New repos worth a look",
+   "items": [
+    {
+     "title": "gulivan/worker755",
+     "url": "https://whichaimap.com/explore.html#gulivan/worker755",
+     "blurb": "A terminal-based browser game where an AI manager assigns tasks to you as if you were its subagent. Heads-up: Playing with external AI models requires providing your own API key, which will incur small charges per shift.",
+     "meta": "AI manager terminal game"
+    },
+    {
+     "title": "Minglink/dsh-jailbreak-workflow",
+     "url": "https://whichaimap.com/explore.html#Minglink/dsh-jailbreak-workflow",
+     "blurb": "A visual flowchart editor plugin for DeepSeek Harness that converts step-by-step diagrams into execution plans for AI assistants. Heads-up: The plugin is in an experimental state with breaking data format changes expected, and it currently requires DeepSeek Harness version 0.2.x.",
+     "meta": "Visual workflow plugin"
+    },
+    {
+     "title": "pierridotite/mobile-agent-testers",
+     "url": "https://whichaimap.com/explore.html#pierridotite/mobile-agent-testers",
+     "blurb": "A framework that spins up dozens of virtual smartphones on GitHub to automatically explore your app and find bugs. Heads-up: This tool requires a Claude API key and runs on GitHub, so you may incur costs per run based on model usage; results can vary between runs because the agents explore freely.",
+     "meta": "mobile testing agents"
+    },
+    {
+     "title": "21stware/bowel",
+     "url": "https://whichaimap.com/explore.html#21stware/bowel",
+     "blurb": "A native proxy client for managing traffic routes, subscriptions, and network connections with built-in agent support. Heads-up: The app includes an extension mechanism for coding assistants, which requires caution regarding what the assistant is permitted to modify on your system.",
+     "meta": "proxy client harness"
+    },
+    {
+     "title": "gulucaptain/Best-Paper-Writing-Skill",
+     "url": "https://whichaimap.com/explore.html#gulucaptain/Best-Paper-Writing-Skill",
+     "blurb": "A skill collection for Claude and Codex that drafts research papers based on the style and structure of 60 award-winning papers. Heads-up: The tool uses external research paper templates and style rules; while it helps draft content, you must manually verify all citations and facts as it leaves placeholders for missing data.",
+     "meta": "Academic writing assistant"
+    },
+    {
+     "title": "HimanshuMohanty-Git24/gitaviswa",
+     "url": "https://whichaimap.com/explore.html#HimanshuMohanty-Git24/gitaviswa",
+     "blurb": "GitaViśva is a 3D interface for exploring the Bhagavad Gita that links verses to concepts, classical commentaries, and your own personal reflections. Heads-up: The project uses your own API key for AI-generated answers, which can cost money. It does not require an account, but standard web privacy applies if you visit the public site.",
+     "meta": "Interactive knowledge graph"
+    }
+   ]
+  },
+  {
+   "title": "Rising on GitHub this week",
+   "items": [
+    {
+     "title": "stablyai/orca",
+     "url": "https://github.com/stablyai/orca",
+     "blurb": "An agent development environment designed for running and managing multiple parallel coding agents across isolated git worktrees.",
+     "meta": "+13k stars this week"
+    },
+    {
+     "title": "pingdotgg/t3code",
+     "url": "https://github.com/pingdotgg/t3code",
+     "blurb": "An open-source desktop, web, and mobile control surface that lets you remotely manage coding agents running on your machine.",
+     "meta": "+10k stars this week"
+    },
+    {
+     "title": "elementalsouls/Claude-BugHunter",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "blurb": "A skill and command bundle that adds bug bounty workflows, vulnerability patterns, and external red-team techniques to coding assistants.",
+     "meta": "+10k stars this week"
+    },
+    {
+     "title": "morluto/rea",
+     "url": "https://github.com/morluto/rea",
+     "blurb": "Reverse engineer apps, binaries, and websites with AI agents.",
+     "meta": "+9k stars this week"
+    },
+    {
+     "title": "zouyuxuan122/dsh-our-free-model",
+     "url": "https://github.com/zouyuxuan122/dsh-our-free-model",
+     "blurb": "This is a free model plugin for dsh that adds frontier models like Muse Spark 1.3 and MiMo V2.6 with zero configuration, no sign-up, and no API keys required.",
+     "meta": "+6k stars this week"
+    }
+   ]
+  },
+  {
+   "title": "Most installed this month",
+   "items": [
+    {
+     "title": "modelcontextprotocol/python-sdk",
+     "url": "https://whichaimap.com/explore.html#modelcontextprotocol/python-sdk",
+     "blurb": "The official Python SDK for building Model Context Protocol servers and clients.",
+     "meta": "335.8M installs (npm + PyPI, 30 days)"
+    },
+    {
+     "title": "vercel/ai",
+     "url": "https://whichaimap.com/explore.html#vercel/ai",
+     "blurb": "The AI SDK is Vercel's free TypeScript library for adding AI to web apps. It gives one API across OpenAI, Anthropic, Google and others, plus UI hooks for building chat interfaces in React, Next.js, Svelte and Vue.",
+     "meta": "189.5M installs (npm + PyPI, 30 days)"
+    },
+    {
+     "title": "modelcontextprotocol/typescript-sdk",
+     "url": "https://whichaimap.com/explore.html#modelcontextprotocol/typescript-sdk",
+     "blurb": "Official TypeScript SDK for building Model Context Protocol servers and clients across Node.js, Bun, and Deno.",
+     "meta": "128.2M installs (npm + PyPI, 30 days)"
+    }
+   ]
+  }
+ ],
+ "by": "gemini"
+}
