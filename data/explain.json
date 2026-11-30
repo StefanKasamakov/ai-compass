@@ -26411,5 +26411,42 @@
   "repo": "Chromadera/nib",
   "at": "2026-11-30",
   "source": "trending"
+ },
+ "jackson-cmd/zeus-options-terminal": {
+  "cat": "local",
+  "kind": "Options Trading Terminal",
+  "what": "An all-in-one options trading terminal that runs locally on your computer.",
+  "why": "Traders need a single dashboard to track positions, Greeks, risk, news, and SEC filings without relying on commercial cloud dashboards or scattered browser tabs.",
+  "level": "setup",
+  "start": "./start.sh",
+  "caution": "Financial risk disclaimer: trading options involves significant risk of loss. Software is provided for educational and informational purposes under a non-commercial license.",
+  "alts": [
+   "diegosouzapw/OmniRoute",
+   "BerriAI/litellm",
+   "open-webui/open-webui"
+  ],
+  "packages": [
+   "zeus-options-terminal"
+  ],
+  "plain": "An options trading dashboard that runs on your own computer and brings together positions, charts, news, and brokerage data.",
+  "tags": [
+   "research",
+   "automate",
+   "private"
+  ],
+  "useFor": [
+   "Monitor live option positions and Greeks",
+   "Practice paper trading strategies",
+   "Read bilingual market news and SEC filings"
+  ],
+  "steps": [
+   "Clone the repository using git clone https://github.com/jackson-cmd/zeus-options-terminal.",
+   "Navigate into the project folder using cd zeus-options-terminal.",
+   "Run `./start.sh` on macOS or Linux, or double-click `start.bat` on Windows.",
+   "Open http://localhost:8765 in your web browser."
+  ],
+  "repo": "jackson-cmd/zeus-options-terminal",
+  "at": "2026-11-30",
+  "source": "trending"
  }
 }

@@ -1,6 +1,121 @@
 {
- "updated": "2026-11-30T08:36:37.614Z",
+ "updated": "2026-11-30T16:08:11.729Z",
  "items": [
+  {
+   "source": "Hugging Face",
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "date": "2026-11-30T16:17:39.000Z",
+   "summary": "Hugging Face released Olmicro, a family of small, open-source hybrid models built for efficient local execution.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "date": "2026-11-30T15:10:01.000Z",
+   "summary": "Hugging Face introduced Granite Docling V2, a compact vision-language model tailored for end-to-end document conversion.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png"
+  },
+  {
+   "source": "Google",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "date": "2026-11-30T15:00:00.000Z",
+   "summary": "Google added a new privacy setting letting users opt out of AI training while keeping their Search, Maps, and Shopping history intact.",
+   "tags": [
+    "safety",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png"
+  },
+  {
+   "source": "Latent Space",
+   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+   "url": "https://latent.space/p/canva/",
+   "date": "2026-11-30T15:00:00.000Z",
+   "summary": "Canva detailed its internal AI strategy, highlighting custom models like Craft for generation and Brush for image editing, alongside Model Context Protocol (MCP) usage.",
+   "tags": [
+    "models",
+    "mcp",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/canva/426b879a91da9daf6c4b329d6b5844f389ea0593dab12ed88d54786b5b09c91f.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+   "url": "https://weights-as-code.pages.dev/",
+   "date": "2026-11-30T13:00:19Z",
+   "discuss": "https://news.ycombinator.com/item?id=50699217",
+   "summary": "A developer successfully built an LLM where Gemini wrote 97% of the initial model weights as raw code.",
+   "tags": [
+    "models",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://weights-as-code.pages.dev/og.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "date": "2026-11-30T12:09:28Z",
+   "discuss": "https://news.ycombinator.com/item?id=50698797",
+   "summary": "Users reported challenges when using Claude for machine learning development tasks, prompting discussions on model limitations in specialized coding workflows.",
+   "tags": [
+    "coding",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "date": "2026-11-30",
+   "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+   "summary": "Anthropic made Claude Mythos, Opus, and Sonnet available in AWS GovCloud to help verified public sector teams handle cyber defense tasks.",
+   "tags": [
+    "models",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "date": "2026-11-29T23:58:09.000Z",
+   "summary": "Simon Willison discussed how the widespread adoption of coding agents has permanently transformed software engineering workflows.",
+   "tags": [
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
+  },
   {
    "source": "Hacker News",
    "title": "Google account banned due to Gemini usage?",
@@ -65,6 +180,21 @@
    "audience": "dev",
    "image": "https://static.simonwillison.net/static/2026/datasette-charts-gallery.webp",
    "viaBrowser": true
+  },
+  {
+   "source": "Latent Space",
+   "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+   "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+   "date": "2026-11-27T22:19:18.000Z",
+   "summary": "Industry experts discussed how frontier AI labs acquire exclusive training data and negotiate pricing for coding datasets.",
+   "tags": [
+    "coding",
+    "business",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/inside_the_ai_training_data_market_gabe_greenberg_g2i/8d2f165127965c43e57a4eb102339d897467e06b012bf9cf1b2d1294d742b6e7.png"
   },
   {
    "source": "Hacker News",
@@ -1989,120 +2119,6 @@
    "big": false,
    "ai": false,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/1KkjAzVSr4nz5D67tGCxVH/8a47206051b698db4cbdad829eff241b/embedded-assessments-neutral-023-social-revised.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Advancing computer-use agents for healthcare teams",
-   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-   "date": "2026-11-16T06:00:00.000Z",
-   "summary": "",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/JEPsGb10RBI3TRoCF2MGd/07abdbf116e0a370e7e20edddca5e96b/advancing-computer-use-for-healthcare-teams-social.png?w=1600&h=900&fit=fill",
-   "viaBrowser": true
-  },
-  {
-   "source": "OpenAI",
-   "title": "More ways to move care forward with ChatGPT for Healthcare",
-   "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-   "date": "2026-11-16T06:00:00.000Z",
-   "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5vgplp4RJGXJ0luyMzW884/de0639288804ff265a54a4222cbac569/more-ways-to-move-care-forward-with-chatgpt-for-healthcare-social.png?w=1600&h=900&fit=fill",
-   "viaBrowser": true
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-   "url": "https://huggingface.co/blog/openrouter",
-   "date": "2026-11-16T00:00:00.000Z",
-   "summary": "Hugging Face partnered with OpenRouter to make hosting and deploying open-weight AI models easier for developers.",
-   "tags": [
-    "models",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://huggingface.co/blog/assets/openrouter/thumbnail.jpg"
-  },
-  {
-   "source": "OpenAI",
-   "title": "The King’s Trust and OpenAI launch £1m partnership",
-   "url": "https://openai.com/index/the-kings-trust-and-openai",
-   "date": "2026-11-16T00:00:00.000Z",
-   "summary": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/56F7tT9829W28yYUsIwxk0/fa52b7a1f91fc5b65a70ac92be2150c9/the-king-s-trust-and-openai-launch-1m-partnership-seo.png?w=1600&h=900&fit=fill",
-   "viaBrowser": true
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-maplibre 0.1a0",
-   "url": "https://simonwillison.net/2026/Nov/15/datasette-maplibre/",
-   "date": "2026-11-15T23:58:36.000Z",
-   "summary": "Release: datasette-maplibre 0.1a0 The first new Datasette geospatial plugin in quite a while! This one combines the excellent MapLibre GL library with OpenFreeMap , the free vector map server operated by Zsolt Ero (you should sponsor Zsolt on GitHub .) I built most of this with a single prompt to Claude Fable 5.2: Look at datasette-cluster-map and datasette-leaflet-geojson plugins, then look at ~/",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://static.simonwillison.net/static/cors-allow/2026/datasette-maplibre.webp"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette 1.0a43",
-   "url": "https://simonwillison.net/2026/Nov/15/datasette/",
-   "date": "2026-11-15T23:20:27.000Z",
-   "summary": "Release: datasette 1.0a43 I've been leaning hard into Claude Fable 5.2 to help knock things off the 1.0 milestone , which is now 53% complete. The biggest 1.0 item in this release is streaming support for output renderers - the built-in TSV and CSV export mechanisms now use this as well, and plugins can register themselves as capable of streaming every row in a table in one go via the new Response",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "OpenAI",
-   "title": "A step toward defining the Standard Model on a lattice",
-   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-   "date": "2026-11-15T22:00:01.000Z",
-   "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1RdsG8XilINGFZUscLvAnj/b3bfb7912b44166e8075581574a7b777/toward-defining-the-standard-model-social.png?w=1600&h=900&fit=fill",
-   "viaBrowser": true
-  },
-  {
-   "source": "OpenAI",
-   "title": "Our new blog for science",
-   "url": "https://openai.com/index/our-new-blog-for-science",
-   "date": "2026-11-15T22:00:00.000Z",
-   "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/ZyKta7ePADbiaWqX3EARs/81a2a593e66096fb001987910330e24e/our-new-blog-for-science-social.png?w=1600&h=900&fit=fill",
-   "viaBrowser": true
-  },
-  {
-   "source": "Hacker News",
-   "title": "All AI-generated code should be Open Source",
-   "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
-   "date": "2026-11-15T14:46:58Z",
-   "discuss": "https://news.ycombinator.com/item?id=50507303",
-   "summary": "A community debate discussing whether all AI-generated code should be open source.",
-   "tags": [
-    "coding",
-    "business"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://jakub.jankiewicz.org/img/en/ai-code-open-source.png"
   }
  ]
 }

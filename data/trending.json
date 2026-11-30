@@ -1,82 +1,18 @@
 {
- "updated": "2026-11-30T08:36:37.614Z",
+ "updated": "2026-11-30T16:08:11.729Z",
  "items": [
   {
-   "repo": "clipy-recorder/clipy",
-   "stars": 1535,
-   "desc": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-   "created": "2026-11-22T16:08:49Z",
+   "repo": "jackson-cmd/zeus-options-terminal",
+   "stars": 399,
+   "desc": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端",
+   "created": "2026-11-12T07:16:02Z",
    "topics": [
-    "agent-readable",
-    "ai-agents",
-    "arec",
-    "claude-code"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "jackson-cmd/risk-aware-trading-agents",
-   "stars": 506,
-   "desc": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (prices, VIX, news), a look-ahead check on every run, LLM agents over MCP, and paper/live trading on 10 brokers. 风险感知美股交易智能体 · 新闻回测 · LLM 榜单",
-   "created": "2026-11-12T02:29:31Z",
-   "topics": [
-    "ai-trading",
-    "algorithmic-trading",
     "alpaca",
-    "backtesting"
+    "benzinga",
+    "fastapi",
+    "financial-news"
    ],
    "lang": "Python",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "Enzoo404/gravitybox",
-   "stars": 135,
-   "desc": "Local companion for Google Antigravity — In-IDE Telemetry HUD, 5h/weekly quotas, API cost analytics, safe account switching & zero-patch UI (macOS & Windows).",
-   "created": "2026-11-05T15:37:03Z",
-   "topics": [
-    "ai-coding",
-    "antigravity",
-    "claude",
-    "developer-tools"
-   ],
-   "lang": "JavaScript",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "shifulegend/claude-ready",
-   "stars": 105,
-   "desc": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
-   "created": "2026-11-28T20:31:38Z",
-   "topics": [
-    "ai-agent",
-    "ai-agents",
-    "ai-coding",
-    "ai-engineering"
-   ],
-   "lang": "Shell",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "Chromadera/nib",
-   "stars": 52,
-   "desc": "Native zero-framework AMD RDNA3 & RDNA4 HIP inference engine for Inkling 2 Mini — NVFP4, 262k context, Q8_0/Q4_1 KV, lossless DSpark MTP, Vision, and multi-slot batching on 16–24 GiB GPUs",
-   "created": "2026-11-24T21:23:02Z",
-   "topics": [
-    "amd",
-    "gfx1100",
-    "gfx1101",
-    "gfx1200"
-   ],
-   "lang": "HIP",
    "sources": [
     "new on GitHub"
    ]
