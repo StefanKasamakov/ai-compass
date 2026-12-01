@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T02:43:35.400Z",
+ "updated": "2026-12-01T23:29:45.052Z",
  "scanned": "2026-11-30T18:24:43.915Z",
  "claudeVersion": "2.1.332",
- "total": 9443,
+ "total": 9441,
  "categories": [
   [
    "builtin",
@@ -2274,11 +2274,27 @@
    "plain": "A hand-drawn pixel ninja above the prompt, any of 20 from Naruto, who casts their jutsu at a training post while Claude works, summons for subagents, cheers when a turn ends and sleeps when you step away, drawn locally with no model calls or network.",
    "cat": "fun",
    "by": "Harsha Reddy",
-   "reach": 2,
-   "reachLabels": [],
-   "sees": [],
-   "surfaces": [],
-   "validated": "unknown",
+   "reach": 1,
+   "reachLabels": [
+    "writes the prompt box",
+    "reads env vars",
+    "reads settings",
+    "reads mod state",
+    "persists state",
+    "draws"
+   ],
+   "sees": [
+    "every prompt",
+    "every tool call",
+    "classic hooks"
+   ],
+   "surfaces": [
+    "ToolProgress",
+    "Spinner",
+    "TurnDuration",
+    "AbovePrompt"
+   ],
+   "validated": "warnings",
    "stars": 4,
    "license": "MIT",
    "pushed": "2026-10-10T19:14:45Z",
@@ -3983,10 +3999,31 @@
    "cat": "agents",
    "by": "Lorenz Hilpert",
    "reach": 2,
-   "reachLabels": [],
-   "sees": [],
-   "surfaces": [],
-   "validated": "unknown",
+   "reachLabels": [
+    "runs processes",
+    "drives Claude",
+    "writes the clipboard",
+    "reads files",
+    "reads env vars",
+    "reads mod state",
+    "persists state",
+    "draws"
+   ],
+   "sees": [
+    "subagent spawns",
+    "classic hooks",
+    "Edit|Write calls",
+    "Bash calls",
+    "Workflow calls",
+    "every prompt"
+   ],
+   "surfaces": [
+    "AbovePrompt",
+    "Pane",
+    "PromptHint",
+    "TurnDuration"
+   ],
+   "validated": "warnings",
    "stars": 3,
    "license": "MIT",
    "pushed": "2026-11-29T02:43:13Z",
@@ -4652,10 +4689,37 @@
    "cat": "agents",
    "by": "Project Sentinel contributors",
    "reach": 2,
-   "reachLabels": [],
-   "sees": [],
-   "surfaces": [],
-   "validated": "unknown",
+   "reachLabels": [
+    "runs processes",
+    "drives Claude",
+    "writes the prompt box",
+    "writes the clipboard",
+    "reads files",
+    "reads env vars",
+    "reads settings",
+    "reads the prompt box",
+    "reads mod state",
+    "persists state",
+    "draws"
+   ],
+   "sees": [
+    "classic hooks",
+    "compaction",
+    "every prompt",
+    "the system prompt",
+    "/\"^mcp__project-sentinel__milestones$\"/ calls",
+    "/\"^mcp__project-sentinel__decision_request$\"/ calls"
+   ],
+   "surfaces": [
+    "AbovePrompt",
+    "Pane",
+    "ToolUse",
+    "ToolResult",
+    "ToolGroup",
+    "Spinner",
+    "SessionMode"
+   ],
+   "validated": "passed",
    "stars": 59,
    "license": "MIT",
    "pushed": "2026-11-16T18:27:47Z",

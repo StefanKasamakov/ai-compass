@@ -1,6 +1,119 @@
 {
- "updated": "2026-12-01T02:26:21.768Z",
+ "updated": "2026-12-01T23:07:02.663Z",
  "items": [
+  {
+   "source": "GitHub release",
+   "title": "Claude Code v2.1.334",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+   "date": "2026-12-01T22:12:28Z",
+   "summary": "GitHub release notes show an update for Claude Code version 2.1.334.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/042c634aedb3b79b87a554f1c5a41349ea04b39106f7925a307a745f7b888f58/anthropics/claude-code/releases/tag/v2.1.334"
+  },
+  {
+   "source": "GitHub",
+   "title": "Targeted organization model rules are closing down",
+   "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+   "date": "2026-12-01T22:10:45.000Z",
+   "summary": "GitHub is ending the preview of targeted organization model rules for Copilot Business and Enterprise.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/changelog-social/deprecations.jpg"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "ty 1.0",
+   "url": "https://simonwillison.net/2026/Dec/1/ty/",
+   "date": "2026-12-01T21:53:09.000Z",
+   "summary": "Astral released ty 1.0, a fast Python type checker now widely deployed at OpenAI for performance gains.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Latent Space",
+   "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+   "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+   "date": "2026-12-01T20:18:12.000Z",
+   "summary": "Google DeepMind discussed how Gemini 4 enables models to handle software engineering tasks.",
+   "tags": [
+    "models",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/feaf1129008c3ec1dad9e92e1d3ad5b1f749970e1f135d50d847cc81bdf48ef2.png"
+  },
+  {
+   "source": "DeepMind",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "date": "2026-12-01T17:01:46.000Z",
+   "summary": "Google DeepMind announced CellGemma to predict cell responses and accelerate cancer research.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png"
+  },
+  {
+   "source": "DeepMind",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "date": "2026-12-01T16:58:29.000Z",
+   "summary": "Google DeepMind introduced scientific literature customizations to convert research papers into verified datasets.",
+   "tags": [
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w1200-h630-n-nu-rw",
+   "viaBrowser": true
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "date": "2026-12-01T16:27:59Z",
+   "discuss": "https://news.ycombinator.com/item?id=50717029",
+   "summary": "Users discuss the cost differences between Claude's 5-minute prompt cache and GPT's 30-minute cache.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "date": "2026-12-01T15:56:55.000Z",
+   "summary": "Hugging Face introduced DR Tulu 2, an open deep research agent trained in simulated environments.",
+   "tags": [
+    "agents",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png"
+  },
   {
    "source": "GitHub release",
    "title": "Claude Code v2.1.333",
@@ -19,6 +132,20 @@
   {
    "source": "GitHub",
    "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+   "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+   "date": "2026-11-30T21:12:27.000Z",
+   "summary": "GitHub deprecated Claude Opus 4.8 (fast) across all GitHub Copilot features.",
+   "tags": [
+    "coding",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/changelog-social/deprecations.jpg"
+  },
+  {
+   "source": "GitHub",
+   "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
    "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
    "date": "2026-11-30T21:12:27.000Z",
    "summary": "GitHub deprecated the Claude Opus 4.8 (fast) model across all GitHub Copilot tools and chat modes.",
@@ -33,6 +160,19 @@
   {
    "source": "GitHub",
    "title": "Automation and more in GitHub Copilot for JetBrains",
+   "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+   "date": "2026-11-30T19:59:59.000Z",
+   "summary": "GitHub updated Copilot for JetBrains with better automation, model options, and more reliable chat sessions.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg"
+  },
+  {
+   "source": "GitHub",
+   "title": "Automation and more in GitHub Copilot for JetBrains",
    "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
    "date": "2026-11-30T19:59:59.000Z",
    "summary": "GitHub updated Copilot for JetBrains IDEs with workflow automation, expanded code review features, and additional model choices.",
@@ -43,6 +183,20 @@
    "big": false,
    "ai": true,
    "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-new-releases.jpg"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "Week Progress",
+   "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+   "date": "2026-11-30T19:57:27.000Z",
+   "summary": "A developer created a custom tool to track Anthropic subscription limits against weekly progress.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://static.simonwillison.net/static/2026-11-30/image_crop_1896x888_w1896_q1.0.webp",
+   "viaBrowser": true
   },
   {
    "source": "Google",
@@ -113,6 +267,20 @@
    "big": false,
    "ai": true,
    "image": "https://latent.space/og/card/post/canva/426b879a91da9daf6c4b329d6b5844f389ea0593dab12ed88d54786b5b09c91f.png"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "date": "2026-11-30T13:56:10.000Z",
+   "summary": "Hugging Face released AutoFA to support targeted AI model improvements.",
+   "tags": [
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png"
   },
   {
    "source": "Hacker News",
@@ -1965,171 +2133,6 @@
    "big": false,
    "ai": true,
    "image": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/og.png"
-  },
-  {
-   "source": "Latent Space",
-   "title": "[AINews] Perplexity hits a $1B revenue run rate, up 4x in 2026",
-   "url": "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/",
-   "date": "2026-11-17T09:24:56.000Z",
-   "summary": "Perplexity launched a new Monitor API while expanding its Computer platform with multi-agent Teammates capabilities.",
-   "tags": [
-    "product",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://latent.space/og/card/post/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/2627049380666217b18fbe35046e68da8e58cd8f8b30f47fa7c60b73ece9e2fd.png"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Introducing ChatGPT for Sales",
-   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-   "date": "2026-11-17T08:00:00.000Z",
-   "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5RAGjSlTriroeiI3udypQ4/ae6ec1acddc323df91930bd63f30ddd4/introducing-chatgpt-for-sales-social.png?w=1600&h=900&fit=fill",
-   "viaBrowser": true
-  },
-  {
-   "source": "OpenAI",
-   "title": "Strengthening NATO and allied cyber defenses with AI",
-   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-   "date": "2026-11-17T00:00:00.000Z",
-   "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4AvTdfi4XgE0hchiQH8UhY/6c9c5278cafc000de19c0892beecbf8c/strengthening-nato-and-allied-cyber-defences-with-ai-seo.png?w=1600&h=900&fit=fill",
-   "viaBrowser": true
-  },
-  {
-   "source": "OpenAI",
-   "title": "Astra for Law leads in legal intelligence",
-   "url": "https://openai.com/index/astra-law-6-2",
-   "date": "2026-11-17T00:00:00.000Z",
-   "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3MwSwa1GcJHdJGeOy7u0LZ/7ecfaba7da6555bc46c1e85f50c13bdb/astra-law-legal-intelligence-social-smooth.png?w=1600&h=900&fit=fill",
-   "viaBrowser": true
-  },
-  {
-   "source": "OpenAI",
-   "title": "Introducing OpenAI for Chile",
-   "url": "https://openai.com/index/introducing-openai-for-chile",
-   "date": "2026-11-17T00:00:00.000Z",
-   "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1rTLbF8FhSFEoyiGB0lTYU/418dfbea2c146e27e301a9f85869eb12/introducing-openai-for-chile-social.png?w=1600&h=900&fit=fill",
-   "viaBrowser": true
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
-   "date": "2026-11-17",
-   "title": "Linked billing on the Claude Platform",
-   "summary": "Anthropic launched linked billing on the Claude Platform, enabling third-party tools to let users pay for API usage directly without sharing API keys.",
-   "tags": [
-    "product",
-    "business"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/linked-billing-on-claude-platform/opengraph-image/og"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "llm 0.37.3",
-   "url": "https://simonwillison.net/2026/Nov/16/llm/",
-   "date": "2026-11-16T23:57:26.000Z",
-   "summary": "Simon Willison released version 0.37.3 of the llm command-line utility, patching a logging bug caused by Homebrew's latest SQLite update. Users running llm via Homebrew should update to prevent database write errors.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.326",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
-   "date": "2026-11-16T22:11:05Z",
-   "summary": "Anthropic updated Claude Code to version 2.1.326, introducing minor fixes and enhancements to its terminal AI coding agent.",
-   "tags": [
-    "coding",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/3040c3eaaedb0b2acd5bd42cdca9f7589df49c04f85cc0eeac6e357c6c6e8013/anthropics/claude-code/releases/tag/v2.1.326"
-  },
-  {
-   "source": "Latent Space",
-   "title": "Building Visual Intelligence — Andreas Blattmann & Dustin Podell, Black Forest Labs",
-   "url": "https://latent.space/p/bfl/",
-   "date": "2026-11-16T21:38:03.000Z",
-   "summary": "Black Forest Labs researchers discussed their approach to training visual intelligence models on pixels, motion, and sound.",
-   "tags": [
-    "research",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://i.ytimg.com/vi/8cGfJOU3AlQ/maxresdefault.jpg"
-  },
-  {
-   "source": "GitHub",
-   "title": "GitHub Copilot weekly releases — November 9",
-   "url": "https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9",
-   "date": "2026-11-16T21:34:53.000Z",
-   "summary": "GitHub Copilot added support for GitHub Enterprise Server, agent session tracking in VS Code, and access to new Claude models.",
-   "tags": [
-    "coding",
-    "agents",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://github.blog/wp-content/uploads/2026/11/704388312-a81cb7a4-689b-4708-8038-6441ed0b733c.jpg"
-  },
-  {
-   "source": "GitHub",
-   "title": "GitHub Copilot models deprecated on November 16, 2026",
-   "url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026",
-   "date": "2026-11-16T20:25:20.000Z",
-   "summary": "GitHub deprecated several legacy AI models across Copilot Chat, inline edits, and agent modes.",
-   "tags": [
-    "coding",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://github.blog/wp-content/uploads/2026/11/708090845-dba83c99-f90a-44f8-b5dc-ea4d634a8dee.jpg"
-  },
-  {
-   "source": "GitHub",
-   "title": "VS Code retires the Local harness in February 2027",
-   "url": "https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027",
-   "date": "2026-11-16T19:22:56.000Z",
-   "summary": "GitHub announced that VS Code will retire its legacy Local harness for Copilot in February 2027. Developers building Copilot agent extensions should migrate to the updated context and tool coordination APIs.",
-   "tags": [
-    "coding",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://github.blog/wp-content/uploads/2026/11/704252268-e600c177-84f0-438a-adfa-2b71cd22ea43.png"
   }
  ]
 }

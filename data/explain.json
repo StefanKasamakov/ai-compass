@@ -26552,5 +26552,106 @@
   "repo": "axelered/papyrus",
   "at": "2026-12-01",
   "source": "trending"
+ },
+ "blotato/contentskills": {
+  "cat": "harness",
+  "kind": "Video editing skills pack",
+  "what": "A set of agent skills and a local web studio that lets coding agents write scripts, edit videos, and automate social media posts.",
+  "why": "Creating and editing videos using AI agents can be tedious without structured templates and preview interfaces. Reach for this when you want your terminal agent to script, render, and polish social media videos locally.",
+  "level": "setup",
+  "start": "setup https://github.com/blotato/contentskills",
+  "caution": "",
+  "alts": [
+   "addyosmani/agent-skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "A tool that helps your AI helper write scripts, edit videos, and post to social media from your computer.",
+  "tags": [
+   "media",
+   "supercharge",
+   "automate"
+  ],
+  "useFor": [
+   "Script and generate AI video reels",
+   "Apply video themes and visual effects",
+   "Automate social media posts and DMs"
+  ],
+  "steps": [
+   "Tell your AI helper: `setup https://github.com/blotato/contentskills`",
+   "Open your web browser and go to http://localhost:4600/dashboard/",
+   "Ask your agent to write a script or edit a video with your chosen style"
+  ],
+  "repo": "blotato/contentskills",
+  "at": "2026-12-01",
+  "source": "trending"
+ },
+ "sresarehumantoo/ARTEX-CC": {
+  "cat": "harness",
+  "kind": "Pentest tool server",
+  "what": "A server and web dashboard that gives Claude Code 71 specialized tools for tracking security testing tasks, traffic, and vulnerability reports.",
+  "why": "It keeps track of targets, findings, and web traffic during security audits so your AI assistant can run long tests without forgetting context. Reach for it when conducting authorized penetration testing or red team lab work.",
+  "level": "setup",
+  "start": "brew install --cask sresarehumantoo/tap/artex-cc",
+  "caution": "Use only on authorized systems. Using consumer subscriptions (such as Claude Code account logins) for automated tasks or third-party wrappers may violate the provider's terms of service and risk account suspension.",
+  "alts": [
+   "anthropics/claude-code",
+   "ZeroDayEvil/ai-security-tool"
+  ],
+  "packages": [],
+  "plain": "An extension that helps your AI assistant perform authorized security tests on your network and write reports.",
+  "tags": [
+   "automate",
+   "supercharge",
+   "code"
+  ],
+  "useFor": [
+   "Track target assets and findings during security testing",
+   "Record and inspect traffic captured during penetration tests",
+   "Generate automated penetration test reports with evidence"
+  ],
+  "steps": [
+   "Install ARTEX-CC with `brew install --cask sresarehumantoo/tap/artex-cc`.",
+   "Initialize a local PostgreSQL database and start ARTEX with your pentest goal.",
+   "Add the server definition to your Claude Code configuration file."
+  ],
+  "repo": "sresarehumantoo/ARTEX-CC",
+  "at": "2026-12-01",
+  "source": "trending"
+ },
+ "EnesKeremAYDIN/SeniorMode": {
+  "cat": "harness",
+  "kind": "Agent engineering skills",
+  "what": "A skill library that equips AI coding agents with real-world software architecture rules, design decisions, and verification workflows.",
+  "why": "AI assistants often generate basic code that breaks on edge cases or ignores system design. Reach for this to guide coding agents toward robust, production-tested decisions in projects.",
+  "level": "setup",
+  "start": "npx skills@1.9.0 add EnesKeremAYDIN/SeniorMode --skill seniormode --agent claude-code --copy -y",
+  "caution": "Requires Node.js 22.20 or newer if using the CLI skill installer.",
+  "alts": [
+   "addyosmani/agent-skills",
+   "obra/superpowers",
+   "mattpocock/skills"
+  ],
+  "packages": [
+   "skills"
+  ],
+  "plain": "Teaches AI coding assistants to think and design software like an experienced senior engineer.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Guide coding agents through structured architecture decisions",
+   "Avoid common implementation bugs and edge-case pitfalls",
+   "Apply consistent software engineering standards across multiple agents"
+  ],
+  "steps": [
+   "Ensure you have Node.js 22.20 or newer installed on your machine.",
+   "Run `npx skills@1.9.0 add EnesKeremAYDIN/SeniorMode --skill seniormode --agent claude-code --copy -y` in your project directory.",
+   "Prompt your agent to use SeniorMode when designing features or reviewing changes."
+  ],
+  "repo": "EnesKeremAYDIN/SeniorMode",
+  "at": "2026-12-01",
+  "source": "trending"
  }
 }
