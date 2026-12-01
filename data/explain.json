@@ -26448,5 +26448,109 @@
   "repo": "jackson-cmd/zeus-options-terminal",
   "at": "2026-11-30",
   "source": "trending"
+ },
+ "nishant-Tiwari24/cracked": {
+  "cat": "harness",
+  "kind": "interview skills collection",
+  "what": "A collection of agent skills for Claude Code, Codex, and Cursor that run mock technical interviews, simulate online assessments, and roast resumes.",
+  "why": "Standard interview prep lacks real-time feedback and company-specific pressure. Reach for this to practice timed coding rounds with hidden test cases and get brutal resume roasts inside your AI coding assistant.",
+  "level": "setup",
+  "start": "`claude plugin marketplace add nishant-Tiwari24/cracked`",
+  "caution": "",
+  "alts": [
+   "addyosmani/agent-skills",
+   "anthropics/claude-code",
+   "openai/codex"
+  ],
+  "packages": [
+   "skills"
+  ],
+  "plain": "A set of tools for AI assistants [tools for code agents] that helps you practice coding interviews and fix resumes.",
+  "tags": [
+   "code",
+   "supercharge",
+   "docs"
+  ],
+  "useFor": [
+   "Practice company-specific mock DSA interviews",
+   "Simulate timed online coding assessments",
+   "Evaluate resumes with ATS scoring"
+  ],
+  "steps": [
+   "Install the plugin with `claude plugin marketplace add nishant-Tiwari24/cracked`",
+   "Complete setup with `claude plugin install cracked@cracked`",
+   "Run `/setup-cracked` in your agent to configure target companies and roles"
+  ],
+  "repo": "nishant-Tiwari24/cracked",
+  "at": "2026-12-01",
+  "source": "trending"
+ },
+ "LemonFace0309/charles-skills": {
+  "cat": "harness",
+  "kind": "Agent skill collection",
+  "what": "LemonFace0309/charles-skills is a set of design, video editing, and utility add-ons for Claude Code, Codex, and compatible AI agents.",
+  "why": "It replaces generic AI design patterns with polished UI animations, store screenshots, and structured reel plans. Reach for it when your AI coding assistant outputs bland user interfaces or when you need workflows for video production.",
+  "level": "easy",
+  "start": "`npx skills add LemonFace0309/charles-skills --skill '*'`",
+  "caution": "",
+  "alts": [
+   "addyosmani/agent-skills"
+  ],
+  "packages": [],
+  "plain": "A set of design and video tools that help your AI assistant build better-looking apps.",
+  "tags": [
+   "supercharge",
+   "code",
+   "media"
+  ],
+  "useFor": [
+   "Refine generic AI user interface designs into polished layouts",
+   "Create App Store screenshots rendered at exact Apple dimensions",
+   "Plan video reel scripts and visual explainer graphics"
+  ],
+  "steps": [
+   "Install the full skill set using `npx skills add LemonFace0309/charles-skills --skill '*'`.",
+   "Start a new session with your AI coding assistant.",
+   "Invoke any skill directly by asking for it by name like `/charles-unslop`."
+  ],
+  "repo": "LemonFace0309/charles-skills",
+  "at": "2026-12-01",
+  "source": "trending"
+ },
+ "axelered/papyrus": {
+  "cat": "memory",
+  "kind": "Document parsing server",
+  "what": "Reads, converts, and renders any file or web page behind a single self-hosted API.",
+  "why": "Handling diverse file formats, security risks, and OCR in your app is complex. Use this when you want a single service to turn documents into Markdown or chunks for your database.",
+  "level": "setup",
+  "start": "docker run --rm -p 8000:8000 -e PAPYRUS_API_KEY=dev ghcr.io/axelered/papyrus:latest",
+  "caution": "",
+  "alts": [
+   "docling-project/docling",
+   "microsoft/markitdown",
+   "infiniflow/ragflow"
+  ],
+  "packages": [
+   "papyrus-sdk",
+   "@axelered/papyrus"
+  ],
+  "plain": "A server that turns files or web pages into clean text or chunks for your app.",
+  "tags": [
+   "knowledge",
+   "docs",
+   "private"
+  ],
+  "useFor": [
+   "Convert PDF, Word, and Excel files into Markdown",
+   "Extract text from scanned documents using OCR",
+   "Take screenshots or generate thumbnails of web pages"
+  ],
+  "steps": [
+   "Run the Papyrus service using Docker with a command like `docker run --rm -p 8000:8000 -e PAPYRUS_API_KEY=dev ghcr.io/axelered/papyrus:latest`.",
+   "Send a document or URL to the local service endpoint to convert it into text or chunks."
+  ],
+  "repo": "axelered/papyrus",
+  "at": "2026-12-01",
+  "source": "trending"
  }
 }
