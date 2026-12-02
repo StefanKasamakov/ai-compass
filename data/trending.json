@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-01T23:07:02.663Z",
+ "updated": "2026-12-02T02:53:04.540Z",
  "items": [
   {
-   "repo": "blotato/contentskills",
-   "stars": 419,
-   "desc": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
-   "created": "2026-11-21T17:15:13Z",
+   "repo": "mocasus/unprompted",
+   "stars": 504,
+   "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+   "created": "2026-11-29T15:09:21Z",
    "topics": [
+    "accessibility",
     "agent-skills",
-    "ai-video-editing",
-    "claude-code",
-    "claude-skills"
+    "ai-agents",
+    "anti-slop"
    ],
    "lang": "JavaScript",
    "sources": [
@@ -18,33 +18,49 @@
    ]
   },
   {
-   "repo": "sresarehumantoo/ARTEX-CC",
-   "stars": 417,
-   "desc": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
-   "created": "2026-11-21T15:59:34Z",
+   "repo": "scrolltide/ai-studio-skill",
+   "stars": 420,
+   "desc": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+   "created": "2026-11-23T15:23:25Z",
    "topics": [
-    "ai-security",
-    "autonomous-pentesting",
-    "claude-code",
-    "cybersecurity"
+    "agent-skills",
+    "ai-website-builder",
+    "anthropic",
+    "claude-code"
    ],
-   "lang": "Go",
+   "lang": "JavaScript",
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "EnesKeremAYDIN/SeniorMode",
-   "stars": 215,
-   "desc": "Real-world engineering knowledge for AI coding agents.",
-   "created": "2026-11-26T23:39:40Z",
+   "repo": "abundantbeing/sourcebook",
+   "stars": 85,
+   "desc": "SourceBook: source-grounded research notebooks, hybrid retrieval, Claim Ledger, and 8-format interactive Studio for Hermes Desktop.",
+   "created": "2026-11-24T00:50:55Z",
    "topics": [
-    "agent-skills",
-    "ai-coding",
-    "claude-code",
-    "claude-skills"
+    "audio-overview",
+    "citations",
+    "hermes-desktop",
+    "hermes-plugin"
    ],
    "lang": "JavaScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "anandapurva55/agentic-claims-adjudication-aws",
+   "stars": 80,
+   "desc": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
+   "created": "2026-11-15T09:32:06Z",
+   "topics": [
+    "agentic-ai",
+    "amazon-bedrock",
+    "aws",
+    "aws-bedrock"
+   ],
+   "lang": "Python",
    "sources": [
     "new on GitHub"
    ]

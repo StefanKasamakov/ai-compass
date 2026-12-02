@@ -26653,5 +26653,144 @@
   "repo": "EnesKeremAYDIN/SeniorMode",
   "at": "2026-12-01",
   "source": "trending"
+ },
+ "mocasus/unprompted": {
+  "cat": "harness",
+  "kind": "Design rule suite",
+  "what": "Unprompted is an anti-slop rules engine and design system exporter that forces AI coding agents to produce clean, accessible, and human-quality web interfaces.",
+  "why": "AI agents frequently default to generic neon gradients, fake metric cards, and clichéd copy when writing UI code. Reach for this tool when you want your AI coding assistants to follow strict accessibility standards and customizable design rules.",
+  "level": "setup",
+  "start": "npx github:mocasus/unprompted",
+  "caution": "",
+  "alts": [
+   "addyosmani/agent-skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "A quality checker that stops your AI assistant from building ugly, generic-looking websites.",
+  "tags": [
+   "code",
+   "apps",
+   "supercharge"
+  ],
+  "useFor": [
+   "Clean up AI-generated website layouts, copy, and source code",
+   "Export accessible web themes for Tailwind CSS or shadcn UI",
+   "Audit web pages for color contrast and layout issues"
+  ],
+  "steps": [
+   "Scaffold a design theme by running `npx github:mocasus/unprompted init-design --archetype atelier`.",
+   "Pick one of six built-in design archetypes or export directly to Tailwind CSS.",
+   "Scan and automatically repair visual and code issues using the audit tools."
+  ],
+  "repo": "mocasus/unprompted",
+  "at": "2026-12-02",
+  "source": "trending"
+ },
+ "scrolltide/ai-studio-skill": {
+  "cat": "harness",
+  "kind": "Scroll animation skill",
+  "what": "A Claude skill that helps build websites with interactive scroll animations, WebGL effects, and multi-layer parallax.",
+  "why": "Standard AI page generators produce static layouts that look like basic documents. Reach for this tool when you want Claude to build cinematic landing pages with scroll-driven animations, frame sequences, and responsive layout checks.",
+  "level": "setup",
+  "start": "/plugin marketplace add scrolltide/ai-studio-skill",
+  "caution": "Includes nine free website templates, but accessing the broader library of 370+ components requires a paid Scrolltide subscription.",
+  "alts": [
+   "howseen-ai/claude-motion-design",
+   "elayadesign/ai-design-skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [
+   "playwright"
+  ],
+  "plain": "A free add-on for Claude that helps design websites with smooth animations that react as you scroll down.",
+  "tags": [
+   "apps",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Build scroll-animated landing pages using Claude",
+   "Create parallax motion and frame sequence scroll films",
+   "Generate ready-to-use prompts for web builders"
+  ],
+  "steps": [
+   "Add the plugin in Claude Code using `/plugin marketplace add scrolltide/ai-studio-skill`",
+   "Run `/plugin install ai-studio@scrolltide` to complete the installation",
+   "Install Playwright using `npm i -D playwright && npx playwright install chromium` for screenshot checks",
+   "Ask Claude to create a landing page with custom scroll animations"
+  ],
+  "repo": "scrolltide/ai-studio-skill",
+  "at": "2026-12-02",
+  "source": "trending"
+ },
+ "abundantbeing/sourcebook": {
+  "cat": "memory",
+  "kind": "Local research workspace",
+  "what": "A local research notebook plugin for Hermes Desktop that indexes documents, audits factual claims, and turns research into interactive notes and podcasts.",
+  "why": "It solves the problem of analyzing multiple documents accurately with verifiable citations. Reach for it when you want to study complex topics, cross-check source facts, or turn notes into presentations and podcasts.",
+  "level": "setup",
+  "start": "/sourcebook use <nb_id>",
+  "caution": "Reusing consumer subscription logins like Claude Subscription or ChatGPT OAuth through third-party tools may violate provider terms and risk account suspension.",
+  "alts": [
+   "infiniflow/ragflow",
+   "open-webui/open-webui",
+   "docling-project/docling"
+  ],
+  "packages": [],
+  "plain": "A research tool that lets you organize documents, check facts, and turn notes into podcasts and slides.",
+  "tags": [
+   "knowledge",
+   "research",
+   "docs"
+  ],
+  "useFor": [
+   "Index files and web links into source-cited research notebooks",
+   "Audit claims and cross-source contradictions across multiple files",
+   "Generate study guides, podcasts, mind maps, and presentation decks"
+  ],
+  "steps": [
+   "Install SourceBook as a plugin inside Hermes Desktop",
+   "Import your documents, web links, or YouTube videos into a notebook",
+   "Ask questions with direct source quotes or generate interactive study tools"
+  ],
+  "repo": "abundantbeing/sourcebook",
+  "at": "2026-12-02",
+  "source": "trending"
+ },
+ "anandapurva55/agentic-claims-adjudication-aws": {
+  "cat": "frameworks",
+  "kind": "Insurance claims agent architecture",
+  "what": "A full-stack reference system on AWS that uses AI agents to process car insurance claims and present recommendations to adjusters.",
+  "why": "Manual claims evaluation is slow and error-prone across photos, forms, and complex policy terms. Use this reference project to build an audit-traceable AI workflow on AWS where human adjusters maintain final decision control.",
+  "level": "dev",
+  "start": "",
+  "caution": "Requires an active AWS account with Amazon Bedrock model access and complex infrastructure deployment using AWS CDK.",
+  "alts": [
+   "aws/agent-toolkit-for-aws",
+   "langchain-ai/langgraph",
+   "crewAIInc/crewAI"
+  ],
+  "packages": [],
+  "plain": "An automated system that helps insurance teams evaluate car damage claims using AI assistants on Amazon Web Services.",
+  "tags": [
+   "automate",
+   "apps",
+   "knowledge"
+  ],
+  "useFor": [
+   "Automate insurance claim evaluations with AI agents and human review gates",
+   "Analyze car damage photos, claim forms, and policy rules automatically",
+   "Deploy a multi-agent workflow on AWS using Bedrock and FastAPI"
+  ],
+  "steps": [
+   "Try the zero-cost interactive demo in your web browser without setting up AWS",
+   "Sign in to the demo using any valid username and password meeting complexity rules",
+   "Select a claim, run the AI agent workflow, and review the automated recommendations",
+   "Deploy to AWS using AWS CDK, FastAPI, and Amazon Bedrock for production use"
+  ],
+  "repo": "anandapurva55/agentic-claims-adjudication-aws",
+  "at": "2026-12-02",
+  "source": "trending"
  }
 }
