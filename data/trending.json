@@ -1,66 +1,114 @@
 {
- "updated": "2026-12-02T02:53:04.540Z",
+ "updated": "2026-12-03T07:41:09.131Z",
  "items": [
   {
-   "repo": "mocasus/unprompted",
-   "stars": 504,
-   "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-   "created": "2026-11-29T15:09:21Z",
+   "repo": "wrong-nebula/forma",
+   "stars": 2042,
+   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "created": "2026-12-02T18:09:07Z",
    "topics": [
-    "accessibility",
-    "agent-skills",
+    "3d",
+    "3mf",
     "ai-agents",
-    "anti-slop"
+    "cad"
    ],
-   "lang": "JavaScript",
+   "lang": "Rust",
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "scrolltide/ai-studio-skill",
-   "stars": 420,
-   "desc": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
-   "created": "2026-11-23T15:23:25Z",
+   "repo": "fengyiqicoder/awesome-fable-5.2",
+   "stars": 1841,
+   "desc": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 279 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.",
+   "created": "2026-11-10T13:56:30Z",
    "topics": [
-    "agent-skills",
-    "ai-website-builder",
+    "ai-games",
+    "ai-generated",
     "anthropic",
-    "claude-code"
+    "awesome"
    ],
-   "lang": "JavaScript",
+   "lang": null,
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "abundantbeing/sourcebook",
-   "stars": 85,
-   "desc": "SourceBook: source-grounded research notebooks, hybrid retrieval, Claim Ledger, and 8-format interactive Studio for Hermes Desktop.",
-   "created": "2026-11-24T00:50:55Z",
+   "repo": "erkamyaman/safe-anything",
+   "stars": 980,
+   "desc": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+   "created": "2026-11-22T16:44:10Z",
    "topics": [
-    "audio-overview",
-    "citations",
-    "hermes-desktop",
-    "hermes-plugin"
+    "ai-agents",
+    "claude-code",
+    "claude-code-plugin",
+    "cli"
    ],
-   "lang": "JavaScript",
+   "lang": "Rust",
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "anandapurva55/agentic-claims-adjudication-aws",
-   "stars": 80,
-   "desc": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
-   "created": "2026-11-15T09:32:06Z",
+   "repo": "logitcai/tinybrain",
+   "stars": 603,
+   "desc": "A Chinese-first small language model built from scratch: open 60B-token dataset, tokenizer, mHC + Engram + MoE model, pretraining through RL, all in PyTorch. 从零做中文小模型，数据和代码全部开源",
+   "created": "2026-11-13T06:56:52Z",
    "topics": [
-    "agentic-ai",
-    "amazon-bedrock",
-    "aws",
-    "aws-bedrock"
+    "chinese",
+    "dataset",
+    "from-scratch",
+    "language-model"
    ],
    "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "biTQ-m/awesome-antigravity-plugins",
+   "stars": 121,
+   "desc": "🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI statuslines, MCP bundles, Skills & Marketplace extensions (English / 中文)",
+   "created": "2026-11-23T01:47:25Z",
+   "topics": [
+    "agent-skills",
+    "agy",
+    "ai-agents",
+    "ai-coding"
+   ],
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "PyModel/verdict",
+   "stars": 118,
+   "desc": "macOS menu bar app that runs the Decider v1.3 decision model locally on Apple silicon and serves the Decisions API on localhost.",
+   "created": "2026-11-30T21:45:46Z",
+   "topics": [
+    "apple-silicon",
+    "classification",
+    "decider",
+    "decision-model"
+   ],
+   "lang": "Swift",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "minhdevtry/agy-byom",
+   "stars": 113,
+   "desc": "BYOM / BYOK for Google Antigravity — add custom OpenAI-compatible & Anthropic models (OpenRouter, DeepSeek, Ollama, vLLM) to the model picker and Executor slot, side-by-side with native Gemini/Claude/GPT. Local gateway, zero OAuth interference. Linux/macOS/Windows.",
+   "created": "2026-11-29T17:45:21Z",
+   "topics": [
+    "ai-coding",
+    "anthropic",
+    "antigravity",
+    "bring-your-own-key"
+   ],
+   "lang": "Go",
    "sources": [
     "new on GitHub"
    ]

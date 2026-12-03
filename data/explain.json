@@ -26792,5 +26792,241 @@
   "repo": "anandapurva55/agentic-claims-adjudication-aws",
   "at": "2026-12-02",
   "source": "trending"
+ },
+ "wrong-nebula/forma": {
+  "cat": "harness",
+  "kind": "3D CAD engine",
+  "what": "A pure-Rust headless 3D polyhedral modeling engine built specifically for AI agents, offering a declarative pipe language, semantic selectors, and an MCP server.",
+  "why": "Headless Blender scripts are slow, bloated, and prone to breaking on fragile vertex indices; Forma replaces them with a compact, fast, watertight 3D kernel that uses fewer tokens and succeeds more often.",
+  "level": "setup",
+  "start": "npx -y forma-3d eval --strict --out flange.glb <<'EOF'",
+  "caution": "",
+  "alts": [],
+  "packages": [
+   "forma-3d"
+  ],
+  "plain": "A tiny 3D design program made for artificial intelligence assistants to build shapes without needing a heavy graphics program.",
+  "tags": [
+   "code",
+   "media",
+   "supercharge"
+  ],
+  "useFor": [
+   "Design 3D models using text commands",
+   "Export 3D files to GLB, STL, and STEP formats",
+   "Render zero-graphics-card previews and blueprints"
+  ],
+  "steps": [
+   "Install the package using node package manager with `npm install forma-3d`.",
+   "Write your shapes using the declarative pipe language.",
+   "Evaluate the script to generate 3D files and previews."
+  ],
+  "repo": "wrong-nebula/forma",
+  "at": "2026-12-03",
+  "source": "trending"
+ },
+ "fengyiqicoder/awesome-fable-5.2": {
+  "cat": "media",
+  "kind": "curated gallery list",
+  "what": "A curated list of games, 3D worlds, and web pages built with Claude Fable 5.2.",
+  "why": "To discover what people are building with the Claude Fable 5.2 model and find working browser-playable examples.",
+  "level": "easy",
+  "start": "",
+  "caution": "Links point to third-party sites and user-submitted Claude artifacts whose uptime and safety cannot be guaranteed.",
+  "alts": [],
+  "packages": [],
+  "plain": "A directory of games and 3D scenes created with an AI model, with links you can click to play right in your web browser.",
+  "tags": [
+   "media",
+   "apps",
+   "research"
+  ],
+  "useFor": [
+   "Play browser games made with AI",
+   "Explore 3D worlds and demos",
+   "View prompts used to generate web projects"
+  ],
+  "steps": [
+   "Visit the online directory web page.",
+   "Browse the categories like games, 3D worlds, and video demos.",
+   "Click any link to open a live project or watch a preview GIF."
+  ],
+  "repo": "fengyiqicoder/awesome-fable-5.2",
+  "at": "2026-12-03",
+  "source": "trending"
+ },
+ "erkamyaman/safe-anything": {
+  "cat": "coding",
+  "kind": "Security Scanner CLI",
+  "what": "One command finds vulnerabilities, leaked secrets, risky configurations, and dangerous AI agent setups in your code.",
+  "why": "Catches security holes, exposed API keys, and misconfigured coding assistants locally before they reach production.",
+  "level": "easy",
+  "start": "cargo install safe-anything",
+  "caution": "Requires trusting a static analysis tool; false positives or missed complex logic vulnerabilities are still possible.",
+  "alts": [
+   "anomalyco/opencode",
+   "cline/cline",
+   "Aider-AI/aider"
+  ],
+  "packages": [
+   "safe-anything"
+  ],
+  "plain": "A tool that scans your files and folders to find security flaws and leaked passwords.",
+  "tags": [
+   "code",
+   "private",
+   "supercharge"
+  ],
+  "useFor": [
+   "Scan code for security vulnerabilities and injection risks",
+   "Find leaked API keys and sensitive passwords",
+   "Audit AI agent configuration files for risky permissions"
+  ],
+  "steps": [
+   "Open your terminal in the project folder.",
+   "Run `safe-anything .` to scan your codebase."
+  ],
+  "repo": "erkamyaman/safe-anything",
+  "at": "2026-12-03",
+  "source": "trending"
+ },
+ "logitcai/tinybrain": {
+  "cat": "local",
+  "kind": "Chinese Small Model",
+  "what": "An open-source Chinese small language model built completely from scratch in PyTorch, including its dataset, tokenizer, training, and reinforcement learning code.",
+  "why": "To study and experiment with building a custom language model entirely from the ground up, including pretraining, SFT, and reinforcement learning on consumer hardware.",
+  "level": "setup",
+  "start": "git clone https://github.com/logitcai/tinybrain && cd tinybrain",
+  "caution": "This model is intended for research and educational purposes. Small models at this scale (500M parameters or less) frequently hallucinate facts and make arithmetic errors.",
+  "alts": [
+   "jingyaogong/minimind",
+   "karpathy/nanochat",
+   "ollama/ollama"
+  ],
+  "packages": [
+   "torch",
+   "sentencepiece",
+   "numpy",
+   "safetensors",
+   "modelscope"
+  ],
+  "plain": "A tiny, custom-built language model project you can run, train, and study on your own computer.",
+  "tags": [
+   "code",
+   "private",
+   "knowledge",
+   "save"
+  ],
+  "useFor": [
+   "Train a small language model from scratch",
+   "Run command line and web chat demos",
+   "Explore pretraining, SFT, and reinforcement learning pipelines"
+  ],
+  "steps": [
+   "Clone the repository and install dependencies using pip install -e \".[artifact]\" and pip install modelscope.",
+   "Download the pretrained model weights and dataset files via modelscope download.",
+   "Run tinybrain chat to test the model locally from the command line.",
+   "Run tinybrain serve to launch a web interface and compatible local server."
+  ],
+  "repo": "logitcai/tinybrain",
+  "at": "2026-12-03",
+  "source": "trending"
+ },
+ "biTQ-m/awesome-antigravity-plugins": {
+  "cat": "harness",
+  "kind": "Antigravity plugin directory",
+  "what": "A curated directory of plugins, UI sidecars, desktop heads-up displays, status lines, and skill bundles for Google Antigravity and the agy command-line tool.",
+  "why": "To discover community-made extensions, interface sidecars, and automation add-ons for the Antigravity developer environment.",
+  "level": "easy",
+  "start": "",
+  "caution": "Extensions downloaded from third-party repositories run code locally; review individual plugin configurations and security tiers before installation.",
+  "alts": [],
+  "packages": [],
+  "plain": "A collection of extra tools, side panels, and visual themes that add features to your Google Antigravity developer workspace.",
+  "tags": [
+   "supercharge",
+   "code",
+   "connect"
+  ],
+  "useFor": [
+   "Browse security-audited plugins for the Antigravity workspace",
+   "Find desktop status bars and heads-up displays",
+   "Discover pre-packaged skills and side panels for coding"
+  ],
+  "steps": [
+   "Visit the project repository or web directory to explore available plugins.",
+   "Check the security tier badge on each plugin before installing.",
+   "Install selected plugins into your Antigravity workspace or editor configuration."
+  ],
+  "repo": "biTQ-m/awesome-antigravity-plugins",
+  "at": "2026-12-03",
+  "source": "trending"
+ },
+ "PyModel/verdict": {
+  "cat": "local",
+  "kind": "macOS menu bar app",
+  "what": "A macOS menu bar application that runs Perplexity's Decider decision model locally on Apple silicon and provides a local decisions programming interface.",
+  "why": "Provides a private, local way to run specialized decision models without sending data to external servers, and sets up a local access point for other applications.",
+  "level": "easy",
+  "start": "Download the disk image from the releases page, open it, and drag the application to the Applications folder.",
+  "caution": "Requires an Apple silicon Mac and a significant amount of unified memory (16 GB or more recommended depending on the model size).",
+  "alts": [
+   "ollama/ollama",
+   "janhq/jan",
+   "nomic-ai/gpt4all"
+  ],
+  "packages": [],
+  "plain": "A small menu bar app that runs an advanced decision-making model directly on your Apple computer's graphics card.",
+  "tags": [
+   "private",
+   "media"
+  ],
+  "useFor": [
+   "Run Perplexity Decider models locally on Apple silicon",
+   "Serve a local decisions interface for other apps",
+   "Process text and images privately on your Mac"
+  ],
+  "steps": [
+   "Download the disk image from the official repository releases page.",
+   "Drag the application into your Applications folder and launch it.",
+   "Follow the welcome window prompts to download the model files."
+  ],
+  "repo": "PyModel/verdict",
+  "at": "2026-12-03",
+  "source": "trending"
+ },
+ "minhdevtry/agy-byom": {
+  "cat": "harness",
+  "kind": "Antigravity Model Addon",
+  "what": "A local gateway and sidecar plugin for Google Antigravity that lets you use your own API keys, local models, and ChatGPT subscription accounts.",
+  "why": "Use custom or local language models directly inside the official Google Antigravity app alongside native models without modifying the app binary.",
+  "level": "setup",
+  "start": "curl -fsSL https://raw.githubusercontent.com/minhdevtry/agy-byom/main/get.sh | bash",
+  "caution": "Reuses consumer ChatGPT subscription logins as an API backend, which may violate provider terms and risk account suspension.",
+  "alts": [
+   "anthropic/claude-code",
+   "openai/codex"
+  ],
+  "packages": [],
+  "plain": "Adds custom models and local artificial intelligence [machine learning models] to your Google Antigravity app.",
+  "tags": [
+   "code",
+   "supercharge",
+   "private"
+  ],
+  "useFor": [
+   "Add custom AI models to Antigravity",
+   "Run local models alongside native tools",
+   "Rotate multiple ChatGPT subscription accounts"
+  ],
+  "steps": [
+   "Run the installer script for your operating system in your terminal.",
+   "Open the BYOM Studio panel inside Antigravity.",
+   "Go to the Connect tab to add an API provider, detect a local server, or sign in with a ChatGPT account.",
+   "Click Save and Apply to sync your models."
+  ],
+  "repo": "minhdevtry/agy-byom",
+  "at": "2026-12-03",
+  "source": "trending"
  }
 }
