@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "providers": {
   "anthropic": {
    "name": "Anthropic",
@@ -250,12 +250,14 @@
   {
    "id": "glm",
    "p": "open",
-   "name": "GLM-5.3",
+   "name": "GLM-5.4",
    "tier": "Open",
-   "best": "Strongest open-weight model for coding. At about 753B parameters it needs a server with several graphics cards.",
+   "best": "Strongest open-weight model for coding. Needs a server with several graphics cards.",
+   "in": 1.4,
+   "out": 4.4,
    "price": "free*",
-   "src": "https://huggingface.co/zai-org/GLM-5.3",
-   "released": "2026-08-18"
+   "ctx": "1M",
+   "released": "2026-12-02"
   },
   {
    "id": "deepseek",

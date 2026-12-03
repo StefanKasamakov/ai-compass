@@ -403,48 +403,6 @@
     "src": "https://artificialanalysis.ai/models/qwen3-8-2-4t-a95b",
     "note": "\"Qwen3.8 2.4T A95B\", the open-weight model; other tests not published yet, read 2026-10-16. (The closed Qwen3.8 Max scores 45.)"
    }
-  },
-  "glm": {
-   "aa": {
-    "v": 44.8,
-    "src": "https://artificialanalysis.ai/leaderboards/models",
-    "note": "\"GLM-5.3 (max)\" (max effort)"
-   },
-   "agents": {
-    "v": 62.2,
-    "src": "https://artificialanalysis.ai/leaderboards/models",
-    "note": "\"GLM-5.3 (max)\" (max effort)"
-   },
-   "tb40": {
-    "v": 41.9,
-    "src": "https://artificialanalysis.ai/leaderboards/models",
-    "note": "\"GLM-5.3 (max)\" (max effort)"
-   },
-   "longctx": {
-    "v": 79.7,
-    "src": "https://artificialanalysis.ai/leaderboards/models",
-    "note": "\"GLM-5.3 (max)\" (max effort)"
-   },
-   "hle": {
-    "v": 42.3,
-    "src": "https://artificialanalysis.ai/leaderboards/models",
-    "note": "\"GLM-5.3 (max)\" (max effort)"
-   },
-   "science": {
-    "v": 19.1,
-    "src": "https://artificialanalysis.ai/leaderboards/models",
-    "note": "\"GLM-5.3 (max)\" (max effort)"
-   },
-   "scicode": {
-    "v": 59,
-    "src": "https://artificialanalysis.ai/leaderboards/models",
-    "note": "\"GLM-5.3 (max)\" (max effort)"
-   },
-   "arena": {
-    "v": 1480,
-    "src": "https://arena.ai/leaderboard/text",
-    "note": "glm-5.3-max, text overall (style control), rank 24, snapshot read 2026-09-29"
-   }
   }
  },
  "hosted": {
@@ -452,11 +410,6 @@
    "in": 2,
    "out": 6,
    "note": "Qwen3.8 2.4T A95B via OpenRouter"
-  },
-  "glm": {
-   "in": 0.08,
-   "out": 4.8,
-   "note": "via OpenRouter"
   }
  }
 }
