@@ -27028,5 +27028,180 @@
   "repo": "minhdevtry/agy-byom",
   "at": "2026-12-03",
   "source": "trending"
+ },
+ "microsoft/FreeHand": {
+  "cat": "coding",
+  "kind": "Minimalist coding agent",
+  "what": "Freehand is a coding agent that gives the model a tiny instruction prompt, a single shell command tool, and direct control over its own working memory.",
+  "why": "Heavy agent frameworks clutter conversations with complex pre-built tools and strict workflow rules that slow down advanced frontier models. Freehand strips away those constraints so top-tier models can write scripts and manage their own context directly.",
+  "level": "setup",
+  "start": "freehand login",
+  "caution": "Reusing consumer subscription logins like ChatGPT Plus or Pro as an access method may violate provider terms and risk account suspension. Freehand has no sandbox: AI commands run with your full local permissions without asking for confirmation.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "anomalyco/opencode"
+  ],
+  "packages": [
+   "freehand-ai"
+  ],
+  "plain": "A lean coding helper that gives smart models complete freedom to inspect files, edit code, and fix bugs.",
+  "tags": [
+   "code",
+   "save",
+   "automate"
+  ],
+  "useFor": [
+   "Fix failing software tests and debug complex projects autonomously",
+   "Generate new functions, documentation, and automated test suites across files",
+   "Run interactive coding sessions via terminal, browser, or desktop app"
+  ],
+  "steps": [
+   "Install the tool with `curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh` or using pip.",
+   "Authenticate with your OpenAI or Anthropic credentials by typing `freehand login`.",
+   "Navigate to your code directory and run `freehand` to begin an interactive coding session."
+  ],
+  "repo": "microsoft/FreeHand",
+  "at": "2026-12-04",
+  "source": "trending"
+ },
+ "ysunyang4/Nexus": {
+  "cat": "harness",
+  "kind": "local agent runtime",
+  "what": "Nexus is an open-source local execution layer and desktop control center that gives web AI chats, coding tools, and local models persistent access to your files, terminal, apps, and checkpoints.",
+  "why": "Web-based AI chats and coding assistants usually cannot execute tools directly or safely on your local computer. Nexus bridges them to local apps (like Blender, ComfyUI, terminals) with checkpoints, rollbacks, and permission controls.",
+  "level": "setup",
+  "start": "Download the latest installer from GitHub Releases and launch Nexus Control Center.",
+  "caution": "Connecting web chats (DeepSeek, Gemini, etc.) through the companion extension forwards local file contents to those commercial web providers during conversations. Reusing browser sessions may also conflict with provider terms.",
+  "alts": [
+   "openinterpreter/openinterpreter",
+   "OpenHands/OpenHands",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "A desktop app letting web AI chats and coding tools safely run programs and edit files on your computer.",
+  "tags": [
+   "connect",
+   "automate",
+   "code"
+  ],
+  "useFor": [
+   "Connect web AI chats to your local folders and apps safely",
+   "Run terminal commands and external tools with checkpoint rollback",
+   "Expose local creative apps like Blender and ComfyUI to AI agents"
+  ],
+  "steps": [
+   "Download and launch the Nexus Control Center installer for your operating system.",
+   "Authorize a project folder under Workspace and pick an access scope like Read-Only.",
+   "Copy your access token from Settings to connect Claude Code, Cursor, or your browser extension."
+  ],
+  "repo": "ysunyang4/Nexus",
+  "at": "2026-12-04",
+  "source": "trending"
+ },
+ "yasakani-dev/yasakani": {
+  "cat": "local",
+  "kind": "GPU inference engine",
+  "what": "YASAKANI is an inference engine designed to run quantized models like Qwen3.8-27B, Inkling-2 Mini, and Gemma 4 31B locally on modern GPUs with a built-in browser UI and OpenAI-compatible server.",
+  "why": "Run large 27B-31B parameter models at high speed on consumer GPUs (NVIDIA RTX and AMD ROCm) without cloud subscriptions or sending your data outside your computer.",
+  "level": "setup",
+  "start": "START.cmd",
+  "caution": "The developer explicitly notes testing was conducted only on an RTX 5090, meaning performance and compatibility on other hardware or dual-GPU setups rely heavily on community reports.",
+  "alts": [
+   "vllm-project/vllm",
+   "sgl-project/sglang",
+   "ggml-org/llama.cpp"
+  ],
+  "packages": [],
+  "plain": "Run large AI models directly on your graphics card with a fast web chat interface and zero cloud fees.",
+  "tags": [
+   "private",
+   "code",
+   "apps"
+  ],
+  "useFor": [
+   "Chat and edit code offline in a web browser",
+   "Power coding tools like Cursor via an OpenAI-compatible local server",
+   "Run large 27B models on consumer graphics cards using 4-bit memory"
+  ],
+  "steps": [
+   "Download the release package from the GitHub releases page and extract it.",
+   "Launch the engine by running `START.cmd` on Windows or `./START.sh` on Linux.",
+   "Open your web browser to chat offline or connect your coding apps to http://127.0.0.1:8765/v1."
+  ],
+  "repo": "yasakani-dev/yasakani",
+  "at": "2026-12-04",
+  "source": "trending"
+ },
+ "punit2911/meridian-multimodal-rag": {
+  "cat": "memory",
+  "kind": "multimodal rag system",
+  "what": "Meridian is an evidence-grounded search and question-answering tool designed for industrial manuals, logs, charts, and diagrams.",
+  "why": "It prevents AI hallucinations on technical manuals by verifying claims line by line, citing exact page regions, and refusing to guess when data is missing.",
+  "level": "setup",
+  "start": "python -m meridian --load-demo",
+  "caution": "",
+  "alts": [
+   "run-llama/llama_index",
+   "infiniflow/ragflow",
+   "docling-project/docling"
+  ],
+  "packages": [],
+  "plain": "Ask questions about equipment manuals, charts, and scanned documents, receiving verified answers with highlighted source page regions.",
+  "tags": [
+   "knowledge",
+   "docs",
+   "private"
+  ],
+  "useFor": [
+   "Find exact machine torque specs across conflicting service bulletins",
+   "Extract numbers directly from technical line and bar charts",
+   "Run precise calculations over uploaded maintenance logs"
+  ],
+  "steps": [
+   "Install the system Tesseract OCR package for your operating system.",
+   "Set up a Python virtual environment and run `pip install -r requirements.txt`.",
+   "Start the application using `python -m meridian --load-demo`.",
+   "Open http://127.0.0.1:8000 in your browser to ask questions."
+  ],
+  "repo": "punit2911/meridian-multimodal-rag",
+  "at": "2026-12-04",
+  "source": "trending"
+ },
+ "SANTHAN-KUMAR/kllm": {
+  "cat": "gateway",
+  "kind": "Free GPU relay",
+  "what": "A local gateway that runs open-weight AI models on Kaggle's free graphics hardware and exposes them to coding agents.",
+  "why": "It lets you run large open AI models for coding tools like Claude Code without paying token fees or having a powerful graphics card. Reach for it when you want free hardware hosting for open models.",
+  "level": "setup",
+  "start": "pipx install kllm-gateway",
+  "caution": "Automating Kaggle notebooks to host AI models pools free tier resources and may violate Kaggle's terms of service, risking account suspension.",
+  "alts": [
+   "router-for-me/CLIProxyAPI",
+   "BerriAI/litellm",
+   "songquanpeng/one-api"
+  ],
+  "packages": [
+   "kllm-gateway"
+  ],
+  "plain": "Runs free AI models on cloud computers so your coding assistants work without buying an expensive graphics card.",
+  "tags": [
+   "save",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Run free AI models using Kaggle hardware",
+   "Connect Claude Code without paying token fees",
+   "Automate background start and stop of notebooks"
+  ],
+  "steps": [
+   "Install the gateway by running `pipx install kllm-gateway`",
+   "Run `kllm` in your terminal and paste your Kaggle account token into the browser page",
+   "Start your coding session by running `claude-kllm`"
+  ],
+  "repo": "SANTHAN-KUMAR/kllm",
+  "at": "2026-12-04",
+  "source": "trending"
  }
 }

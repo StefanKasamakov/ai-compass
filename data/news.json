@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-03T07:41:09.131Z",
+ "updated": "2026-12-04T05:32:51.436Z",
  "items": [
+  {
+   "source": "GitHub",
+   "title": "GitHub Copilot server-to-server authentication is now generally available",
+   "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+   "date": "2026-12-04T01:29:34.000Z",
+   "summary": "GitHub made server-to-server authentication generally available for Copilot, letting automated agents and back-end services interact directly with Copilot SDKs.",
+   "tags": [
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/changelog-social/improvements.jpg"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "Alibaba released Qwen 4, an open-weight model family designed to deliver frontier-grade reasoning and intelligence locally on edge devices.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
+  },
+  {
+   "source": "GitHub",
+   "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+   "date": "2026-12-03T20:05:47.000Z",
+   "summary": "GitHub Copilot added 17 official MCP connectors, enabling developers to connect services like Azure DevOps, Trello, and Cypress directly to the assistant.",
+   "tags": [
+    "mcp",
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/changelog-social/improvements.jpg"
+  },
+  {
+   "source": "Google",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "date": "2026-12-03T18:00:00.000Z",
+   "summary": "Google updated the Gemini API to support modifying system instructions and tool definitions mid-chat without invalidating cached prompts.",
+   "tags": [
+    "models",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "date": "2026-12-03T15:55:32.000Z",
+   "summary": "Allen Institute for AI released Molmo 3, an open vision-language model featuring native 3D spatial understanding and point grounding.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
+  },
   {
    "source": "Hugging Face",
    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -2084,65 +2154,6 @@
    "big": false,
    "ai": true,
    "image": "https://huggingface.co/blog/assets/moe-expert-streaming/thumbnail.png"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-   "url": "https://huggingface.co/blog/rumble-2-flash",
-   "date": "2026-11-18T00:00:00.000Z",
-   "summary": "Rumble-2-Flash, a lightweight 0.5B open speech model supporting over 40 languages, was released on Hugging Face.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://huggingface.co/blog/assets/rumble-2-flash/thumbnail.png"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-   "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-   "date": "2026-11-18T00:00:00.000Z",
-   "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6oojxLpPBP1EqJiCFQof6r/868dca9f2befad4a1cfa21aeaa7d1cdb/le-groupe-figaro-and-openai-announce-partnership-seo.png?w=1600&h=900&fit=fill",
-   "viaBrowser": true
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.327",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327",
-   "date": "2026-11-17T23:17:45Z",
-   "summary": "New release of Claude Code.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/e467c19d450f45943c4d319e53b510cb01287ebdee8b1040cccc0ee10f915458/anthropics/claude-code/releases/tag/v2.1.327"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "External sandboxes for coding agents",
-   "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/",
-   "date": "2026-11-17T22:52:29.000Z",
-   "summary": "External sandboxes for coding agents I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a machine. I worked on this project with Prime Radiant , the AI research lab behind Superpowers and other projects . My post on th",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://static.simonwillison.net/static/2026/sandbox-proxy.png"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
-   "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
-   "date": "2026-11-17T22:38:52.000Z",
-   "summary": "GPT‑6.2 Astra and GPT‑6.2 Sol OpenAI: We’re introducing GPT‑6.2 Astra, our new frontier model for your hardest projects, and GPT‑6.2 Sol, our efficient, versatile model for everyday work. They're available in the API as gpt-6.2-astra and gpt-6.2-sol . I shipped LLM 0.38 with support for the new models. 6.2 Astra is 80% of the price of 6 Astra - $8/MTok input and $40/MTok output, the same price as ",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://static.simonwillison.net/static/2026/astra-6-2-max.webp"
   }
  ]
 }

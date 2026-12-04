@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-03T07:41:09.131Z",
+ "updated": "2026-12-04T05:32:51.436Z",
  "items": [
   {
-   "repo": "wrong-nebula/forma",
-   "stars": 2042,
-   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "created": "2026-12-02T18:09:07Z",
+   "repo": "microsoft/FreeHand",
+   "stars": 1289,
+   "desc": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+   "created": "2026-11-17T09:07:41Z",
    "topics": [
-    "3d",
-    "3mf",
+    "agent-harness",
+    "agentopt",
     "ai-agents",
-    "cad"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "fengyiqicoder/awesome-fable-5.2",
-   "stars": 1841,
-   "desc": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 279 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.",
-   "created": "2026-11-10T13:56:30Z",
-   "topics": [
-    "ai-games",
-    "ai-generated",
-    "anthropic",
-    "awesome"
-   ],
-   "lang": null,
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "erkamyaman/safe-anything",
-   "stars": 980,
-   "desc": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-   "created": "2026-11-22T16:44:10Z",
-   "topics": [
-    "ai-agents",
-    "claude-code",
-    "claude-code-plugin",
     "cli"
    ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "logitcai/tinybrain",
-   "stars": 603,
-   "desc": "A Chinese-first small language model built from scratch: open 60B-token dataset, tokenizer, mHC + Engram + MoE model, pretraining through RL, all in PyTorch. 从零做中文小模型，数据和代码全部开源",
-   "created": "2026-11-13T06:56:52Z",
-   "topics": [
-    "chinese",
-    "dataset",
-    "from-scratch",
-    "language-model"
-   ],
    "lang": "Python",
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "biTQ-m/awesome-antigravity-plugins",
-   "stars": 121,
-   "desc": "🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI statuslines, MCP bundles, Skills & Marketplace extensions (English / 中文)",
-   "created": "2026-11-23T01:47:25Z",
+   "repo": "JimLiu/open-artifact",
+   "stars": 982,
+   "desc": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+   "created": "2026-11-17T02:25:25Z",
    "topics": [
     "agent-skills",
-    "agy",
     "ai-agents",
-    "ai-coding"
+    "artifacts",
+    "claude-artifacts"
+   ],
+   "lang": "TypeScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "molly554/whiteboard-ai-tutor",
+   "stars": 590,
+   "desc": "Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare Claude, Gemini & DeepSeek across 288 generation runs and 64 blind-reviewed boards.",
+   "created": "2026-11-11T11:22:21Z",
+   "topics": [
+    "ai-teacher",
+    "ai-teaching",
+    "ai-tutor",
+    "ai-tutoring"
+   ],
+   "lang": "HTML",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "ysunyang4/Nexus",
+   "stars": 530,
+   "desc": "A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine.",
+   "created": "2026-11-13T13:46:21Z",
+   "topics": [
+    "ai-agent",
+    "coding-agents",
+    "desktop-app",
+    "llm"
+   ],
+   "lang": "TypeScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "yasakani-dev/yasakani",
+   "stars": 164,
+   "desc": "Fast local LLM engine for Qwen3.8-27B, Inkling-2 Mini & Gemma 4 31B: 4-bit RotG4 KV, 2-GPU TP=2, browser GUI, OpenAI API, Windows CUDA + Linux/V100/AMD ROCm HIP source builds",
+   "created": "2026-11-12T13:12:17Z",
+   "topics": [
+    "cuda",
+    "hip",
+    "inference-engine",
+    "llm"
    ],
    "lang": "Python",
    "sources": [
@@ -82,33 +82,49 @@
    ]
   },
   {
-   "repo": "PyModel/verdict",
-   "stars": 118,
-   "desc": "macOS menu bar app that runs the Decider v1.3 decision model locally on Apple silicon and serves the Decisions API on localhost.",
-   "created": "2026-11-30T21:45:46Z",
+   "repo": "punit2911/meridian-multimodal-rag",
+   "stars": 74,
+   "desc": "Evidence-grounded multimodal RAG for industrial maintenance documentation, with hybrid retrieval, citations, conflict resolution, claim verification and abstention. Includes an optional tool-using LLM agent and deterministic offline mode.",
+   "created": "2026-11-16T12:11:22Z",
    "topics": [
-    "apple-silicon",
-    "classification",
-    "decider",
-    "decision-model"
+    "document-processing",
+    "fastapi",
+    "hybrid-search",
+    "industrial-maintenance"
    ],
-   "lang": "Swift",
+   "lang": "Python",
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "minhdevtry/agy-byom",
-   "stars": 113,
-   "desc": "BYOM / BYOK for Google Antigravity — add custom OpenAI-compatible & Anthropic models (OpenRouter, DeepSeek, Ollama, vLLM) to the model picker and Executor slot, side-by-side with native Gemini/Claude/GPT. Local gateway, zero OAuth interference. Linux/macOS/Windows.",
-   "created": "2026-11-29T17:45:21Z",
+   "repo": "prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast",
+   "stars": 55,
+   "desc": "Qwen3.8-Flash-Next at 144 tok/s on one NVIDIA DGX Spark (GB10), 3.1× the typical 46.6 tok/s recipe. 164 tok/s on code, 109 sampled, 337 tok/s total with 4 requests, plus image input. Hibana engine, MTP speculative decoding, Docker Compose, OpenAI/Anthropic API.",
+   "created": "2026-11-20T17:24:41Z",
    "topics": [
-    "ai-coding",
-    "anthropic",
-    "antigravity",
-    "bring-your-own-key"
+    "blackwell",
+    "dgx-spark",
+    "docker-compose",
+    "flash-next"
    ],
-   "lang": "Go",
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "SANTHAN-KUMAR/kllm",
+   "stars": 51,
+   "desc": "Free GPU backend for Claude Code, opencode and any OpenAI client: runs Qwen or any GGUF on Kaggle's free T4s behind a local OpenAI + Anthropic API. Starts, rotates and stops the notebooks for you. No local GPU.",
+   "created": "2026-11-18T09:26:41Z",
+   "topics": [
+    "abliterated",
+    "ai-agents",
+    "anthropic-api",
+    "claude-code"
+   ],
+   "lang": "Python",
    "sources": [
     "new on GitHub"
    ]
