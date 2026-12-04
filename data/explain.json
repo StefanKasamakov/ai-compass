@@ -27203,5 +27203,38 @@
   "repo": "SANTHAN-KUMAR/kllm",
   "at": "2026-12-04",
   "source": "trending"
+ },
+ "molly554/whiteboard-ai-tutor": {
+  "cat": "evals",
+  "kind": "Whiteboard tutor benchmark",
+  "what": "An open-source whiteboard player and benchmark that evaluates how major models draw, write, and explain educational lessons.",
+  "why": "AI tutors often give accurate spoken explanations but draw contradictory diagrams or misplaced visual labels. Reach for this to compare how different models handle multi-step visual reasoning and board layouts.",
+  "level": "setup",
+  "start": "",
+  "caution": "The benchmark uses a small sample size of 11 boards per model, and generating new lessons requires running scripts with your own paid model credentials.",
+  "alts": [
+   "promptfoo/promptfoo",
+   "comet-ml/opik",
+   "confident-ai/deepeval"
+  ],
+  "packages": [],
+  "plain": "An interactive whiteboard that shows AI drawing diagrams and teaching lessons step by step.",
+  "tags": [
+   "monitor",
+   "research"
+  ],
+  "useFor": [
+   "Compare how different AI models draw diagrams and explain concepts",
+   "Replay and inspect step-by-step whiteboard lessons in a browser",
+   "Export generated visual lessons and board states to PDF"
+  ],
+  "steps": [
+   "Open the online comparison viewer to inspect boards from different models side by side.",
+   "Select any lesson scenario to watch stroke-by-stroke playback of the handwriting.",
+   "Export complete lesson boards and written explanations as landscape PDF documents in your browser."
+  ],
+  "repo": "molly554/whiteboard-ai-tutor",
+  "at": "2026-12-04",
+  "source": "trending"
  }
 }
