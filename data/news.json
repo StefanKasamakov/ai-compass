@@ -1,6 +1,95 @@
 {
- "updated": "2026-12-04T07:59:54.837Z",
+ "updated": "2026-12-04T20:56:53.534Z",
  "items": [
+  {
+   "source": "GitHub release",
+   "title": "Claude Code v2.1.337",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+   "date": "2026-12-04T19:25:32Z",
+   "summary": "Anthropic issued a new update for Claude Code, its command-line coding agent tool.",
+   "tags": [
+    "coding",
+    "agents",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/87cd073b77aa139aeeecd3fe6e183b208f05bd5e5960ba125470011076e9f9bb/anthropics/claude-code/releases/tag/v2.1.337"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "November sponsors-only newsletter",
+   "url": "https://simonwillison.net/2026/Dec/4/november/",
+   "date": "2026-12-04T18:48:52.000Z",
+   "summary": "Simon Willison summarized developments in external sandboxing for coding agents and updates across major model releases.",
+   "tags": [
+    "coding",
+    "agents",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "date": "2026-12-04T18:03:19Z",
+   "discuss": "https://news.ycombinator.com/item?id=50764475",
+   "summary": "Hacker News discussion analyzing prompt injection tests showing Claude remains susceptible to older jailbreak techniques.",
+   "tags": [
+    "safety",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "date": "2026-12-04T16:00:00.000Z",
+   "summary": "OpenAI is offering ChatGPT Enterprise with no per-user platform fee and 50% discounted usage for eligible California public agencies.",
+   "tags": [
+    "product",
+    "business"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "date": "2026-12-04T15:30:06.000Z",
+   "summary": "Hugging Face released Ash, an open physical AI foundation model designed to run directly on edge devices.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
+  },
+  {
+   "source": "Latent Space",
+   "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+   "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+   "date": "2026-12-04T04:16:07.000Z",
+   "summary": "An engineering deep-dive into Grok Bot 1.0, detailing how autonomous agents ingest company documentation and execute tasks inside Cursor.",
+   "tags": [
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/169a23e5c5df9fdf55c2e0afbf3aa21c8ac1e6ac93a6a278d2d7392881db37a3.png"
+  },
   {
    "source": "GitHub release",
    "title": "Codex CLI rust-v0.174.0",
@@ -2038,87 +2127,6 @@
    "big": false,
    "ai": true,
    "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-improvements.jpg"
-  },
-  {
-   "source": "GitHub",
-   "title": "Gemini 4 Neon in GitHub Copilot",
-   "url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
-   "date": "2026-11-18T21:49:21.000Z",
-   "summary": "GitHub integrated Gemini 4 Neon into Copilot as an available model choice for coding and agent workflows.",
-   "tags": [
-    "models",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://github.blog/wp-content/uploads/2026/11/710810976-7eb80d08-78b7-4fbe-b584-0995e1de504f.png"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-   "date": "2026-11-18T21:35:43.000Z",
-   "summary": "Google DeepMind released Gemini 4 Live and Gemini 4 Live Translate for real-time voice interaction and multi-language translation. Users can speak naturally with the model and receive low-latency speech translations.",
-   "tags": [
-    "models",
-    "product"
-   ],
-   "big": true,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Introducing Gemini 4 Neon",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "date": "2026-11-18T21:35:43.000Z",
-   "summary": "Google DeepMind launched Gemini 4 Neon, a model optimized for agentic coding, multi-step tool usage, and complex reasoning tasks.",
-   "tags": [
-    "models"
-   ],
-   "big": true,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini 4 Neon",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-   "date": "2026-11-18T21:34:07Z",
-   "discuss": "https://news.ycombinator.com/item?id=50552424",
-   "summary": "900 points, 709 comments",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-   "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-   "date": "2026-11-18T19:54:56.000Z",
-   "summary": "DaisyRose-27B was released, pushing new efficiency frontiers in post-training techniques for open models.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6aeabf9f2efd990530425e58/faP4Su889q_DIgN3wmU9M.png"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Why your fine-tuning job takes longer than the FLOPs say",
-   "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-   "date": "2026-11-18T18:53:43.000Z",
-   "summary": "Hugging Face published an analysis detailing hardware bottlenecks and communication overheads that affect actual model fine-tuning speeds.",
-   "tags": [
-    "research",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/J6DIf4Len_31Tj-CQlQXY.png"
   }
  ]
 }

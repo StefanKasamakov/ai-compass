@@ -27236,5 +27236,209 @@
   "repo": "molly554/whiteboard-ai-tutor",
   "at": "2026-12-04",
   "source": "trending"
+ },
+ "thesysdev/openui": {
+  "cat": "frameworks",
+  "kind": "Generative UI framework",
+  "what": "OpenUI is a framework-agnostic tool for streaming AI-generated interactive user interface components to web applications.",
+  "why": "Standard AI model outputs are limited to plain text or token-heavy JSON structures. Reach for OpenUI when building web applications that need AI models to stream interactive charts, tables, forms, and custom components directly into your frontend.",
+  "level": "dev",
+  "start": "npx @openuidev/cli@latest create --name genui-chat-app",
+  "caution": "",
+  "alts": [
+   "thesysdev/open-intelligent-ui",
+   "vercel/ai"
+  ],
+  "packages": [
+   "@openuidev/cli"
+  ],
+  "plain": "A toolkit that helps web developers create apps where artificial intelligence builds interactive forms and charts live.",
+  "tags": [
+   "apps",
+   "code"
+  ],
+  "useFor": [
+   "Build AI chat interfaces with interactive forms and charts",
+   "Stream dynamic UI components from models into web applications",
+   "Generate system instructions directly from standard component libraries"
+  ],
+  "steps": [
+   "Scaffold a project using `npx @openuidev/cli@latest create --name genui-chat-app`.",
+   "Define the UI components your model is allowed to generate.",
+   "Stream interactive UI components back to client frameworks like React or Vue."
+  ],
+  "repo": "thesysdev/openui",
+  "at": "2026-12-04",
+  "source": "trending"
+ },
+ "yc-software/qm": {
+  "cat": "harness",
+  "kind": "Team agent harness",
+  "what": "A multiplayer AI agent harness that runs persistent, collaborative AI assistants on your own cloud infrastructure across Slack and the web.",
+  "why": "Standard AI agents are built for single users and struggle with shared team context and security. Reach for this when your team needs always-on, collaborative agents with isolated user permissions and scheduled background tasks.",
+  "level": "setup",
+  "start": "npm exec --yes --package=@yc-software/qm@latest -- qm init . --org <slug> --target <aws|render|fly>",
+  "caution": "Requires configuring your own cloud hosting, model provider keys, and Postgres database infrastructure.",
+  "alts": [
+   "smtg-ai/claude-squad",
+   "OpenHands/OpenHands",
+   "anthropics/claude-code"
+  ],
+  "packages": [
+   "@yc-software/qm"
+  ],
+  "plain": "A shared AI assistant for team chat apps and websites that runs on your own company server.",
+  "tags": [
+   "automate",
+   "connect",
+   "private"
+  ],
+  "useFor": [
+   "Deploy persistent AI assistants for team collaboration in Slack",
+   "Automate background tasks using scheduled crons and webhooks",
+   "Search across internal team notes, documents, and databases safely"
+  ],
+  "steps": [
+   "Tell your coding agent to deploy the repository or follow the deployment guide.",
+   "Run `npm exec --yes --package=@yc-software/qm@latest -- qm init . --org <slug> --target <aws|render|fly>` to initialize.",
+   "Configure your database connection and model provider credentials to complete deployment."
+  ],
+  "repo": "yc-software/qm",
+  "at": "2026-12-04",
+  "source": "trending"
+ },
+ "JimLiu/open-artifact": {
+  "cat": "harness",
+  "kind": "Local artifact plugin",
+  "what": "Open Artifact allows coding agents to generate interactive, editable visual files like slides, UI designs, whiteboards, spreadsheets, and documents stored locally.",
+  "why": "AI coding assistants typically output raw text or code instead of rich, visual media. Reach for this tool when you want agents to produce interactive visual documents that you can edit, comment on, and export.",
+  "level": "setup",
+  "start": "Download and extract open-artifact-plugins.zip from GitHub Releases.",
+  "caution": "Requires Node.js 22.18 or higher and manual plugin configuration for your specific AI agent app.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "thedotmack/claude-mem"
+  ],
+  "packages": [
+   "@open-artifact/harness-kit"
+  ],
+  "plain": "Lets your AI helper create interactive slides, designs, spreadsheets, and documents saved directly on your computer.",
+  "tags": [
+   "supercharge",
+   "docs",
+   "code"
+  ],
+  "useFor": [
+   "Generate editable presentation slides and UI designs with AI",
+   "Create interactive spreadsheets and data dashboards locally",
+   "Send visual feedback back to your AI coding agent"
+  ],
+  "steps": [
+   "Install Node.js 22.18 or higher on your computer.",
+   "Download and extract `open-artifact-plugins.zip` from GitHub Releases.",
+   "Install the plugin into your preferred agent app like Claude Code, Codex, or Cursor."
+  ],
+  "repo": "JimLiu/open-artifact",
+  "at": "2026-12-04",
+  "source": "trending"
+ },
+ "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning": {
+  "cat": "evals",
+  "kind": "Research experiment framework",
+  "what": "A research codebase that feeds recorded brain cell signals into a small language model to study AI agent survival behavior in a Godot game environment.",
+  "why": "It helps researchers measure whether biological neural activity influences how an AI agent explores maps and manages resources over time. Reach for it when studying biological neural signal integration with reinforcement learning agents.",
+  "level": "dev",
+  "start": "",
+  "caution": "",
+  "alts": [
+   "huggingface/transformers"
+  ],
+  "packages": [],
+  "plain": "This project lets scientists test whether recorded brain cell signals change how an AI character makes game decisions.",
+  "tags": [
+   "research",
+   "monitor"
+  ],
+  "useFor": [
+   "Test AI agent behavior with organoid recordings",
+   "Replicate survival game decision experiments",
+   "Analyze agent step counts and health metrics"
+  ],
+  "steps": [
+   "Download the repository source files and research artifacts",
+   "Get the raw neural recording files and check their file digests",
+   "Follow the reproduction guide to run the game evaluations"
+  ],
+  "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "at": "2026-12-04",
+  "source": "trending"
+ },
+ "allswebtech/hoprig": {
+  "cat": "harness",
+  "kind": "AI coding session manager",
+  "what": "Hoprig sets up your computer for Claude Code and OpenCode, managing AI coding sessions from a unified desktop or mobile web dashboard.",
+  "why": "Managing AI coding assistants across multiple computers or handling rate limits manually can interrupt work. Reach for Hoprig to centralize session monitoring, sync rules across machines, and switch AI providers when reaching usage limits.",
+  "level": "setup",
+  "start": "`curl -fsSL https://raw.githubusercontent.com/allswebtech/hoprig/main/install.sh | sh`",
+  "caution": "Automatically switching consumer subscription logins or pooling free tiers when reaching usage limits may violate provider terms of service and risk account suspension.",
+  "alts": [
+   "anthropics/claude-code",
+   "anomalyco/opencode",
+   "diegosouzapw/OmniRoute"
+  ],
+  "packages": [],
+  "plain": "Control and track your automated AI programming tools from a web page on your phone or computer.",
+  "tags": [
+   "code",
+   "automate",
+   "supercharge"
+  ],
+  "useFor": [
+   "Monitor AI coding sessions from a single dashboard or phone",
+   "Switch AI providers automatically when reaching usage limits",
+   "Synchronize AI coding rules and skills across multiple computers"
+  ],
+  "steps": [
+   "Run the install command in your terminal: `curl -fsSL https://raw.githubusercontent.com/allswebtech/hoprig/main/install.sh | sh`",
+   "Open the automatically generated web dashboard in your browser",
+   "Sign in with your AI provider account and create a project"
+  ],
+  "repo": "allswebtech/hoprig",
+  "at": "2026-12-04",
+  "source": "trending"
+ },
+ "prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast": {
+  "cat": "local",
+  "kind": "Fast local model server",
+  "what": "An optimized Docker configuration for running the Qwen3.8-Flash-Next model with image support on NVIDIA DGX Spark systems.",
+  "why": "Default recipes for running Qwen3.8 on DGX Spark systems process text slowly. Reach for this project if you own DGX Spark hardware and want faster output speeds, image inputs, and a local server for your tools.",
+  "level": "setup",
+  "start": "docker compose up -d --wait",
+  "caution": "Requires specific high-end hardware (an NVIDIA DGX Spark GB10 system) and Docker installed on the host machine.",
+  "alts": [
+   "vllm-project/vllm",
+   "sgl-project/sglang",
+   "ggml-org/llama.cpp"
+  ],
+  "packages": [],
+  "plain": "Runs a fast text and image AI assistant directly on your computer's high-end graphics card [GPU].",
+  "tags": [
+   "private",
+   "code"
+  ],
+  "useFor": [
+   "Host local Qwen models on DGX hardware",
+   "Serve image and text AI requests locally",
+   "Stream faster AI responses over an API"
+  ],
+  "steps": [
+   "Download the project using git to your local machine",
+   "Start the server using `docker compose up -d --wait`",
+   "Connect your tools to the local service running on port 8888"
+  ],
+  "repo": "prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast",
+  "at": "2026-12-04",
+  "source": "trending"
  }
 }
