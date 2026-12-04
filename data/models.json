@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "providers": {
   "anthropic": {
    "name": "Anthropic",
@@ -73,13 +73,13 @@
   {
    "id": "mythos",
    "p": "anthropic",
-   "name": "Claude Mythos 5.1",
+   "name": "Claude Mythos 5.2",
    "tier": "Restricted",
-   "best": "Same model as Fable 5.1 with different safeguards, for cyber defense and life sciences. Vetted orgs only.",
-   "in": 10,
-   "out": 50,
+   "best": "Same model as Fable 5.2 with different safeguards, for cyber defense and life sciences. Vetted orgs only.",
+   "in": 8,
+   "out": 40,
    "ctx": "1M",
-   "released": "2026-09-01"
+   "released": "2026-11-09"
   },
   {
    "id": "astra",
