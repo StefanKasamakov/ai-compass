@@ -1,41 +1,25 @@
 {
- "updated": "2026-12-04T20:56:53.534Z",
+ "updated": "2026-12-05T07:57:45.135Z",
  "items": [
   {
-   "repo": "thesysdev/openui",
-   "stars": 17077,
-   "desc": "The Open Standard for Generative UI",
-   "created": "2024-12-02T10:40:06Z",
+   "repo": "BitterSecurity/Decepticon",
+   "stars": 7340,
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "created": "2025-06-06T12:55:02Z",
    "topics": [
-    "ag-ui",
     "agent",
-    "agents",
-    "ai"
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing"
    ],
-   "lang": "TypeScript",
+   "lang": "Python",
    "sources": [
     "GitHub Trending (daily)"
    ]
   },
   {
-   "repo": "yc-software/qm",
-   "stars": 16255,
-   "desc": "Multiplayer agent harness for teams",
-   "created": "2026-07-29T20:03:08Z",
-   "topics": [
-    "ai",
-    "assistant",
-    "harness",
-    "qm"
-   ],
-   "lang": "TypeScript",
-   "sources": [
-    "GitHub Trending (weekly)"
-   ]
-  },
-  {
-   "repo": "JimLiu/open-artifact",
-   "stars": 1001,
+   "repo": "openartifactsai/open-artifacts",
+   "stars": 1008,
    "desc": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
    "created": "2026-11-17T02:25:25Z",
    "topics": [
@@ -50,49 +34,33 @@
    ]
   },
   {
-   "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-   "stars": 555,
-   "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-   "created": "2026-11-24T02:39:01Z",
+   "repo": "Aaryan1524/Visualize",
+   "stars": 400,
+   "desc": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+   "created": "2026-11-11T00:46:03Z",
    "topics": [
-    "biosignals",
-    "electrophysiology",
-    "godot",
-    "language-models"
+    "3d",
+    "agent-skill",
+    "agent-skills",
+    "algorithms"
    ],
-   "lang": "Python",
+   "lang": "TypeScript",
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "allswebtech/hoprig",
-   "stars": 255,
-   "desc": "Hoprig sets up a computer for Claude Code and OpenCode, puts every session on one dashboard, also on a phone, and moves it to another provider at a usage limit.",
-   "created": "2026-11-14T15:18:37Z",
+   "repo": "hiruhiru2005/sync-strata",
+   "stars": 141,
+   "desc": "A one-click local LLM app for Windows and Linux: Qwen3.8-Flash-Next with the Sync quantizations (XS, S, M), based on Strata.",
+   "created": "2026-11-16T13:05:32Z",
    "topics": [
-    "agent-skills",
-    "ai-coding",
-    "claude",
-    "claude-code"
+    "cuda",
+    "linux",
+    "llm",
+    "local-llm"
    ],
    "lang": "JavaScript",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast",
-   "stars": 56,
-   "desc": "Qwen3.8-Flash-Next at 144 tok/s on one NVIDIA DGX Spark (GB10), 3.1× the typical 46.6 tok/s recipe. 164 tok/s on code, 109 sampled, 337 tok/s total with 4 requests, plus image input. Hibana engine, MTP speculative decoding, Docker Compose, OpenAI/Anthropic API.",
-   "created": "2026-11-20T17:24:41Z",
-   "topics": [
-    "blackwell",
-    "dgx-spark",
-    "docker-compose",
-    "flash-next"
-   ],
-   "lang": "Python",
    "sources": [
     "new on GitHub"
    ]

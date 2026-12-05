@@ -27440,5 +27440,144 @@
   "repo": "prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast",
   "at": "2026-12-04",
   "source": "trending"
+ },
+ "BitterSecurity/Decepticon": {
+  "cat": "coding",
+  "kind": "autonomous pentesting agent",
+  "what": "An autonomous security agent and command-line tool that conducts offensive red-team penetration testing using specialized tools and an isolated sandbox environment.",
+  "why": "Automates multi-step vulnerability discovery and exploit simulation so cybersecurity teams can probe systems for weaknesses beyond basic port scans.",
+  "level": "setup",
+  "start": "curl -fsSL https://decepticon.red/install | bash",
+  "caution": "Spawns actual offensive security tools and attack payloads; only run against authorized targets and environments you own or have explicit permission to test.",
+  "alts": [
+   "vxcontrol/pentagi",
+   "ZeroDayEvil/ai-security-tool",
+   "shinthink/blitzstrike"
+  ],
+  "packages": [
+   "decepticon"
+  ],
+  "plain": "An autonomous helper that tests your network and applications for security flaws by simulating realistic cyberattacks.",
+  "tags": [
+   "automate",
+   "research"
+  ],
+  "useFor": [
+   "Simulate automated offensive penetration tests on test environments",
+   "Identify security weaknesses across networks and web apps",
+   "Connect to coding assistants via MCP to audit code and systems"
+  ],
+  "steps": [
+   "Install Docker and Docker Compose v2 on your machine.",
+   "Run the install script with `curl -fsSL https://decepticon.red/install | bash`.",
+   "Run `decepticon onboard` to set up your credentials, providers, and models.",
+   "Start the platform and interactive shell with `decepticon`."
+  ],
+  "repo": "BitterSecurity/Decepticon",
+  "at": "2026-12-05",
+  "source": "trending"
+ },
+ "openartifactsai/open-artifacts": {
+  "cat": "harness",
+  "kind": "Agent artifact system",
+  "what": "Enables coding agents to generate interactive, editable slides, UI canvases, whiteboards, spreadsheets, and docs stored as local files.",
+  "why": "Coding agents typically only produce raw code or text. Use this when you want visual, interactive deliverables like pitch decks or dashboards that you can tweak and send feedback back to the agent.",
+  "level": "setup",
+  "start": "Download open-artifacts-plugins.zip from GitHub Releases",
+  "caution": "Requires Node.js 22.18 or newer to run the local daemon and editors.",
+  "alts": [
+   "JimLiu/open-artifact",
+   "anthropics/claude-code",
+   "openai/codex"
+  ],
+  "packages": [
+   "@openartifactsai/harness-kit"
+  ],
+  "plain": "Let your AI assistant build interactive slides, spreadsheets, and designs you can visually edit on your computer.",
+  "tags": [
+   "docs",
+   "apps",
+   "supercharge"
+  ],
+  "useFor": [
+   "Generate editable pitch decks and export them to PDF or PowerPoint",
+   "Create interactive UI mockups and canvas prototypes with live previews",
+   "Produce spreadsheets and data dashboards that accept feedback comments"
+  ],
+  "steps": [
+   "Install Node.js version 22.18 or newer on your computer.",
+   "Download and extract open-artifacts-plugins.zip from GitHub Releases.",
+   "Install the plugin into your preferred agent app like Claude Code, Codex, or Cursor."
+  ],
+  "repo": "openartifactsai/open-artifacts",
+  "at": "2026-12-05",
+  "source": "trending"
+ },
+ "Aaryan1524/Visualize": {
+  "cat": "harness",
+  "kind": "Interactive explainer agent skill",
+  "what": "An agent skill that turns single-line prompts into interactive, voice-guided 3D cutaways and tactile technical explainers.",
+  "why": "Explaining complex machines or computer algorithms using plain text is difficult and hard to follow. Reach for this when you want your coding assistant to generate verified, standalone interactive web pages with simulated physics and narration.",
+  "level": "setup",
+  "start": "git clone https://github.com/Aaryan1524/Visualize.git ~/.claude/skills/visualize && cd ~/.claude/skills/visualize && npm install",
+  "caution": "Requires Node.js 24 or newer to run.",
+  "alts": [
+   "addyosmani/agent-skills",
+   "google/skills",
+   "obra/superpowers"
+  ],
+  "packages": [],
+  "plain": "Creates interactive 3D models and animated diagrams from a simple text description to explain how things work.",
+  "tags": [
+   "supercharge",
+   "knowledge",
+   "media"
+  ],
+  "useFor": [
+   "Generate interactive 3D cutaway models for mechanical devices and engines",
+   "Create step-by-step visual explainers for algorithms and systems",
+   "Produce voice-guided standalone educational web pages from simple prompts"
+  ],
+  "steps": [
+   "Ensure Node.js version 24 or newer is installed on your computer.",
+   "Clone the repository into your agent's skills folder and run `npm install`.",
+   "Open your AI agent and run `/visualize explain how a jet engine works` to generate an interactive page."
+  ],
+  "repo": "Aaryan1524/Visualize",
+  "at": "2026-12-05",
+  "source": "trending"
+ },
+ "hiruhiru2005/sync-strata": {
+  "cat": "local",
+  "kind": "local model runner",
+  "what": "Sync-Strata is a local desktop application and engine for running quantized Qwen3.8-Flash-Next 125B MoE models on consumer Windows and Linux PCs.",
+  "why": "It lets you run a massive 125B AI model locally on a standard home PC without cloud subscriptions or manual command-line dependency setups.",
+  "level": "easy",
+  "start": "./setup.sh",
+  "caution": "Requires at least 8 GB of dedicated graphics card memory (integrated graphics and Macs are unsupported) and over 60 GB of disk space. Model files are incompatible with standard llama.cpp formats.",
+  "alts": [
+   "ollama/ollama",
+   "janhq/jan",
+   "LostRuins/koboldcpp"
+  ],
+  "packages": [],
+  "plain": "Run a massive AI model privately on your home computer with a desktop chat app and phone access.",
+  "tags": [
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Chat with a large language model entirely offline on your computer",
+   "Access your local model from your phone over local Wi-Fi",
+   "Serve an OpenAI-compatible local AI address for other apps"
+  ],
+  "steps": [
+   "Download the SyncStrata zip archive from the repository Releases page and unzip it.",
+   "Run `setup.cmd` on Windows or `./setup.sh` on Linux to install engine dependencies.",
+   "Launch the desktop app, follow the setup screen to download your recommended model, and start chatting."
+  ],
+  "repo": "hiruhiru2005/sync-strata",
+  "at": "2026-12-05",
+  "source": "trending"
  }
 }
