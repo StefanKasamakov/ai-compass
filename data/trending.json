@@ -1,77 +1,34 @@
 {
- "updated": "2026-12-05T13:43:20.001Z",
+ "updated": "2026-12-05T20:38:14.441Z",
  "items": [
   {
-   "repo": "unslothai/unsloth",
-   "stars": 80994,
-   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "created": "2023-11-29T16:50:09Z",
+   "repo": "GuyOnWifi/vllm-ladder",
+   "stars": 125,
+   "desc": "An LLM inference engine built from scratch, one optimization at a time: KV cache, continuous batching, paged attention, CUDA graphs, overlap scheduling. Reaches ~98% of vLLM's throughput.",
+   "created": "2026-11-07T04:58:49Z",
    "topics": [
-    "agent",
-    "ai",
-    "chatgpt",
-    "deepseek"
+    "continuous-batching",
+    "cuda-graphs",
+    "flash-attention",
+    "inference-engine"
    ],
    "lang": "Python",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "Niko1221/Strata",
-   "stars": 51535,
-   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-   "created": "2026-09-24T16:40:20Z",
-   "topics": [],
-   "lang": "C++",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "jundot/omlx",
-   "stars": 24333,
-   "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-   "created": "2026-02-13T14:13:27Z",
-   "topics": [
-    "apple-silicon",
-    "inference-server",
-    "llm",
-    "macos"
-   ],
-   "lang": "Python",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "okimesem1983/blender-ai-mcp-addon",
-   "stars": 637,
-   "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-   "created": "2026-12-04T15:18:15Z",
-   "topics": [
-    "ai-agents",
-    "ai-assistant",
-    "blender",
-    "blender-addon"
-   ],
-   "lang": null,
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "itstxl/arcangel",
-   "stars": 44,
-   "desc": "Fast local LLMs for Intel Arc GPUs (B570/B580/B50/B60/B70, Lunar Lake 140V): SYCL engine with kernels tuned per model, expert offloading, speculative decoding, OpenAI-compatible server, one-command installer (native or Docker)",
-   "created": "2026-11-24T14:42:18Z",
+   "repo": "Megla123/Scream-P100",
+   "stars": 47,
+   "desc": "😱 Scream P100: big MoE models on two old Tesla P100 cards. Qwen4-35B-A3B at 121 tok/s writing, 1,594 reading, 768k context; Inkling 2 Mini on ink2, an engine written from scratch (97 / 1,031); Qwen3.8-Flash-Next 125B and Edge0-145B at 512k on a P100 port of Strata's split engine. Exact answers, OpenAI-compatible API.",
+   "created": "2026-11-12T17:32:33Z",
    "topics": [
-    "battlemage",
-    "intel-arc",
-    "llm-inference",
-    "local-llm"
+    "cuda",
+    "gguf",
+    "homelab",
+    "inkling"
    ],
-   "lang": "C++",
+   "lang": "Cuda",
    "sources": [
     "new on GitHub"
    ]

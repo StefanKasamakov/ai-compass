@@ -27753,5 +27753,71 @@
   "repo": "itstxl/arcangel",
   "at": "2026-12-05",
   "source": "trending"
+ },
+ "GuyOnWifi/vllm-ladder": {
+  "cat": "local",
+  "kind": "Educational inference engine",
+  "what": "An open-source text model engine built from scratch across ten milestone stages to demonstrate modern serving optimizations.",
+  "why": "Production engines like vLLM are massive and difficult to learn from. Reach for this to see how continuous batching, memory paging, and hardware graphs work through small, isolated code diffs.",
+  "level": "dev",
+  "start": "",
+  "caution": "This is an educational reference implementation tested specifically on Qwen3-0.6B and an RTX 3060, not a plug-and-play production server for arbitrary models.",
+  "alts": [
+   "vllm-project/vllm",
+   "sgl-project/sglang",
+   "ggml-org/llama.cpp"
+  ],
+  "packages": [],
+  "plain": "Learn how modern AI systems run fast on graphics cards by exploring step-by-step code checkpoints.",
+  "tags": [
+   "research",
+   "save",
+   "code"
+  ],
+  "useFor": [
+   "Study how memory caching and continuous batching accelerate generation",
+   "Compare latency and throughput metrics across ten optimization steps",
+   "Inspect minimal implementations of paged attention and execution graphs"
+  ],
+  "steps": [
+   "Read the companion blog writeup to understand the underlying architecture and benchmark setup.",
+   "Inspect the baseline code by checking out the first tag with `git checkout rung-00-qwen`.",
+   "Diff consecutive rung tags to study how each acceleration technique was introduced."
+  ],
+  "repo": "GuyOnWifi/vllm-ladder",
+  "at": "2026-12-05",
+  "source": "trending"
+ },
+ "Megla123/Scream-P100": {
+  "cat": "local",
+  "kind": "GPU inference engine",
+  "what": "An open-source GPU inference engine optimized to run large mixture-of-experts AI models on older NVIDIA graphics cards.",
+  "why": "Running huge AI models locally usually requires expensive modern GPUs. Reach for this project if you have older server hardware like twin Tesla P100 cards and want high-speed local model inference.",
+  "level": "setup",
+  "start": "git clone https://github.com/Megla123/Scream-P100.git && cd Scream-P100",
+  "caution": "Requires specific legacy hardware (two NVIDIA Tesla P100 16GB GPUs), CUDA 12 setup, and up to 96GB of system memory.",
+  "alts": [
+   "ggml-org/llama.cpp",
+   "ollama/ollama",
+   "vllm-project/vllm"
+  ],
+  "packages": [],
+  "plain": "A program that lets older server graphics cards [GPUs] run large AI assistants fast on your computer.",
+  "tags": [
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Run large mixture-of-experts models on older dual Tesla P100 GPUs",
+   "Host a fast local web service compatible with OpenAI software"
+  ],
+  "steps": [
+   "Clone the project and build the inference engine: `MODEL=q35 bash build.sh`",
+   "Download the model files and initialize setup: `bash setup.sh /data/qwen4-35b --model qwen4_35b`",
+   "Launch the local API server: `bash run.sh /data/qwen4-35b`"
+  ],
+  "repo": "Megla123/Scream-P100",
+  "at": "2026-12-05",
+  "source": "trending"
  }
 }
