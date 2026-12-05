@@ -27579,5 +27579,179 @@
   "repo": "hiruhiru2005/sync-strata",
   "at": "2026-12-05",
   "source": "trending"
+ },
+ "unslothai/unsloth": {
+  "cat": "local",
+  "kind": "Model runner and trainer",
+  "what": "A desktop and web application to run, train, and fine-tune open-source language and diffusion models on your own hardware.",
+  "why": "Lets you run open-source AI locally with low memory usage and provides built-in tools to train models without writing boilerplate code.",
+  "level": "easy",
+  "start": "brew install --cask unsloth",
+  "caution": "Connecting consumer subscriptions (like ChatGPT or Claude) through unofficial connectors may violate provider terms and risk account suspension. Training models also demands capable graphics hardware.",
+  "alts": [
+   "ollama/ollama",
+   "janhq/jan",
+   "vllm-project/vllm"
+  ],
+  "packages": [],
+  "plain": "An all-in-one desktop app to run, train, and chat with AI models completely on your own computer.",
+  "tags": [
+   "private",
+   "save",
+   "code"
+  ],
+  "useFor": [
+   "Run open-source AI models privately on your personal computer",
+   "Fine-tune and train language and image models with reduced memory",
+   "Connect local models to coding agents like Claude Code or Codex"
+  ],
+  "steps": [
+   "Download the desktop app for Windows, macOS, or Linux from the project releases.",
+   "Open the application or install via terminal with `brew install --cask unsloth`.",
+   "Select an open-weight model to download, chat locally, or load data to start fine-tuning."
+  ],
+  "repo": "unslothai/unsloth",
+  "at": "2026-12-05",
+  "source": "trending"
+ },
+ "Niko1221/Strata": {
+  "cat": "local",
+  "kind": "local model runner",
+  "what": "An open-source inference engine and desktop or terminal app designed to run large AI models efficiently on consumer hardware.",
+  "why": "It lets you run capable AI models locally across Nvidia, AMD, Apple, or Intel hardware without paying for cloud subscriptions or exposing private data. Reach for it when you want to chat, write code, or hook local models into coding tools.",
+  "level": "easy",
+  "start": "strata launch",
+  "caution": "Large models still demand significant system memory or a dedicated graphics card with enough VRAM to run smoothly.",
+  "alts": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp",
+   "janhq/jan"
+  ],
+  "packages": [],
+  "plain": "Run big AI models directly on your own computer and chat or code with complete privacy.",
+  "tags": [
+   "private",
+   "code",
+   "save"
+  ],
+  "useFor": [
+   "Run large AI models locally across consumer graphics cards",
+   "Connect local models to coding tools like Claude Code",
+   "Chat privately and view live code previews on your desktop"
+  ],
+  "steps": [
+   "Download the desktop installer for your system from the releases page, or run the installer script.",
+   "Open the app or run `strata launch` in your terminal to download your chosen model.",
+   "Start chatting or run `strata connect` to hook it up to external coding tools."
+  ],
+  "repo": "Niko1221/Strata",
+  "at": "2026-12-05",
+  "source": "trending"
+ },
+ "jundot/omlx": {
+  "cat": "local",
+  "kind": "macOS model server",
+  "what": "oMLX is a local AI model inference server and menu bar app optimized for Apple Silicon Macs.",
+  "why": "Local models often consume excessive memory and discard context between prompts. Reach for this when you want fast Mac-native model serving with disk-backed context caching and zero-terminal controls.",
+  "level": "easy",
+  "start": "brew tap jundot/omlx https://github.com/jundot/omlx && brew install jundot/omlx/omlx",
+  "caution": "Requires macOS 15.0+ and Apple Silicon; compiling custom acceleration kernels requires the full Xcode application instead of just Command Line Tools.",
+  "alts": [
+   "ml-explore/mlx-lm",
+   "ollama/ollama",
+   "vllm-project/vllm"
+  ],
+  "packages": [
+   "mcp"
+  ],
+  "plain": "Run private AI models smoothly on your Mac directly from your top menu bar.",
+  "tags": [
+   "private",
+   "code",
+   "save"
+  ],
+  "useFor": [
+   "Run open models locally on Apple Silicon Macs",
+   "Keep conversation memory cached to SSD across coding prompts",
+   "Connect coding assistants to an OpenAI-compatible local model server"
+  ],
+  "steps": [
+   "Download the DMG installer from Releases and move the app into Applications.",
+   "Open oMLX and follow the welcome screen to choose your models directory.",
+   "Start the background service anytime from the menu bar or by running `omlx start`."
+  ],
+  "repo": "jundot/omlx",
+  "at": "2026-12-05",
+  "source": "trending"
+ },
+ "okimesem1983/blender-ai-mcp-addon": {
+  "cat": "media",
+  "kind": "Blender AI copilot",
+  "what": "An AI assistant and Model Context Protocol server for Blender that inspects scenes, generates 3D objects, edits materials, and automates workflows.",
+  "why": "Manual 3D scene assembly and Python scripting can be tedious. Reach for this when you want to control Blender, create setups, or import assets using natural language instructions.",
+  "level": "setup",
+  "start": "Download mcp-for-blender-pro.zip from Releases and install via Blender Preferences",
+  "caution": "The release bundle targets Windows x64 only, and Python script execution is validated but not run in a full security sandbox.",
+  "alts": [
+   "anujasid/mcp-for-blender-pro",
+   "anujasid/blender-ai-mcp-addon",
+   "LiCinCan/blender-ai-mcp-addon"
+  ],
+  "packages": [],
+  "plain": "A Blender add-on that lets you build, inspect, and modify 3D scenes using AI chat and automated tools.",
+  "tags": [
+   "media",
+   "automate",
+   "connect"
+  ],
+  "useFor": [
+   "Generate 3D objects and lighting setups using conversational text prompts",
+   "Inspect scene hierarchies and assign materials automatically",
+   "Connect external agents to Blender through an authenticated MCP server"
+  ],
+  "steps": [
+   "Download mcp-for-blender-pro.zip from the latest GitHub releases page.",
+   "In Blender 4.2+, go to Edit > Preferences > Get Extensions and choose Install from Disk.",
+   "Open the 3D Viewport sidebar, navigate to MCP Pro, and configure your model provider API key.",
+   "Start chatting in Blender or click Open Studio Window to manage scene tasks."
+  ],
+  "repo": "okimesem1983/blender-ai-mcp-addon",
+  "at": "2026-12-05",
+  "source": "trending"
+ },
+ "itstxl/arcangel": {
+  "cat": "local",
+  "kind": "Intel GPU AI engine",
+  "what": "ArcAngel is an inference engine and local server tuned to run coding models fast on Intel Arc GPUs.",
+  "why": "Running AI models locally on Intel graphics cards is often sluggish; use this for tuned speeds on Intel Arc or Lunar Lake chips.",
+  "level": "setup",
+  "start": "git clone https://github.com/itstxl/arcangel && cd arcangel",
+  "caution": "Requires specific Intel Xe2 hardware (such as Arc B-series GPUs or Lunar Lake chips) and up to 32 GB to 48 GB of system RAM.",
+  "alts": [
+   "ggml-org/llama.cpp",
+   "openvinotoolkit/openvino",
+   "ollama/ollama"
+  ],
+  "packages": [],
+  "plain": "Run fast coding AI models privately on your own computer using supported Intel graphics cards.",
+  "tags": [
+   "code",
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Run coding AI locally on Intel Arc hardware",
+   "Serve an OpenAI-compatible local AI server",
+   "Power coding agents like OpenCode completely offline"
+  ],
+  "steps": [
+   "Clone the repository with `git clone https://github.com/itstxl/arcangel && cd arcangel`.",
+   "Run `./install.sh` and pick your preferred model and configuration.",
+   "Start the background service using `systemctl --user start arcangel`.",
+   "Point your coding agent or client to http://127.0.0.1:8082/v1."
+  ],
+  "repo": "itstxl/arcangel",
+  "at": "2026-12-05",
+  "source": "trending"
  }
 }

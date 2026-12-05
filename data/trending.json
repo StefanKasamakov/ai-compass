@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-05T07:57:45.135Z",
+ "updated": "2026-12-05T13:43:20.001Z",
  "items": [
   {
-   "repo": "BitterSecurity/Decepticon",
-   "stars": 7340,
-   "desc": "Autonomous Hacking Agent for Red Team",
-   "created": "2025-06-06T12:55:02Z",
+   "repo": "unslothai/unsloth",
+   "stars": 80994,
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "created": "2023-11-29T16:50:09Z",
    "topics": [
     "agent",
     "ai",
-    "ai-penetration-testing",
-    "autonomous-exploit-testing"
+    "chatgpt",
+    "deepseek"
    ],
    "lang": "Python",
    "sources": [
@@ -18,49 +18,60 @@
    ]
   },
   {
-   "repo": "openartifactsai/open-artifacts",
-   "stars": 1008,
-   "desc": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-   "created": "2026-11-17T02:25:25Z",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "artifacts",
-    "claude-artifacts"
-   ],
-   "lang": "TypeScript",
+   "repo": "Niko1221/Strata",
+   "stars": 51535,
+   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "created": "2026-09-24T16:40:20Z",
+   "topics": [],
+   "lang": "C++",
    "sources": [
-    "new on GitHub"
+    "GitHub Trending (daily)"
    ]
   },
   {
-   "repo": "Aaryan1524/Visualize",
-   "stars": 400,
-   "desc": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-   "created": "2026-11-11T00:46:03Z",
+   "repo": "jundot/omlx",
+   "stars": 24333,
+   "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "created": "2026-02-13T14:13:27Z",
    "topics": [
-    "3d",
-    "agent-skill",
-    "agent-skills",
-    "algorithms"
-   ],
-   "lang": "TypeScript",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "hiruhiru2005/sync-strata",
-   "stars": 141,
-   "desc": "A one-click local LLM app for Windows and Linux: Qwen3.8-Flash-Next with the Sync quantizations (XS, S, M), based on Strata.",
-   "created": "2026-11-16T13:05:32Z",
-   "topics": [
-    "cuda",
-    "linux",
+    "apple-silicon",
+    "inference-server",
     "llm",
+    "macos"
+   ],
+   "lang": "Python",
+   "sources": [
+    "GitHub Trending (daily)"
+   ]
+  },
+  {
+   "repo": "okimesem1983/blender-ai-mcp-addon",
+   "stars": 637,
+   "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+   "created": "2026-12-04T15:18:15Z",
+   "topics": [
+    "ai-agents",
+    "ai-assistant",
+    "blender",
+    "blender-addon"
+   ],
+   "lang": null,
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "itstxl/arcangel",
+   "stars": 44,
+   "desc": "Fast local LLMs for Intel Arc GPUs (B570/B580/B50/B60/B70, Lunar Lake 140V): SYCL engine with kernels tuned per model, expert offloading, speculative decoding, OpenAI-compatible server, one-command installer (native or Docker)",
+   "created": "2026-11-24T14:42:18Z",
+   "topics": [
+    "battlemage",
+    "intel-arc",
+    "llm-inference",
     "local-llm"
    ],
-   "lang": "JavaScript",
+   "lang": "C++",
    "sources": [
     "new on GitHub"
    ]
