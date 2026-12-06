@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-05T20:38:14.441Z",
+ "updated": "2026-12-06T07:44:39.152Z",
  "items": [
+  {
+   "source": "Simon Willison",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "date": "2026-12-05T23:57:34.000Z",
+   "summary": "Simon Willison introduced Datasette Agent, an AI tool for querying, analyzing, and charting SQLite databases conversationally. Developers and analysts can explore and annotate relational database charts using natural language prompts.",
+   "tags": [
+    "agents",
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://img.youtube.com/vi/K3cf-0cBg9A/maxresdefault.jpg"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "datasette-llm 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "date": "2026-12-05T23:12:52.000Z",
+   "summary": "The datasette-llm plugin was updated to version 0.2a0, adding native CLI commands to manage LLM API keys directly within Datasette. This simplifies configuring model providers for developers using LLM integrations in SQLite.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "",
+   "viaBrowser": true
+  },
   {
    "source": "Hacker News",
    "title": "Mistral Vibe: The coding agent for chonky codebases",
@@ -2104,30 +2135,6 @@
    "big": false,
    "ai": true,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6pUIP8aRHn6eGeRGBWd0B0/c447f22952fcb14b3c43104989c1e739/pr-scans-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Explore the Codex Security Plugin",
-   "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-   "date": "2026-11-19T00:00:00.000Z",
-   "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5v8vfxgtSsA7NgJTT3kzqU/5c217881e8568e2b342dc59a8e69d7e1/codex-security-social.png?w=1600&h=900&fit=fill",
-   "viaBrowser": true
-  },
-  {
-   "source": "Simon Willison",
-   "title": "llm-gemini 0.38",
-   "url": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-   "date": "2026-11-18T23:59:20.000Z",
-   "summary": "Release: llm-gemini 0.38 Today Google introduced Gemini 4 Neon . I wrote recently about how confusing the pricing for the Gemini 4 series was - Neon has somehow made this even worse. Previously the Gemini 4 lineup was Hydrogen, Argon, and Carbon - where Argon and Carbon were the same price , and Hydrogen was 3/4 of that price now but will be 1/4 of that price when the other two double an 1st Decem",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://static.simonwillison.net/static/2026/gemini-grid-updated.webp"
   }
  ]
 }
