@@ -27819,5 +27819,39 @@
   "repo": "Megla123/Scream-P100",
   "at": "2026-12-05",
   "source": "trending"
+ },
+ "RinDig/icm-architect": {
+  "cat": "harness",
+  "kind": "Agent workflow skill",
+  "what": "An agent skill that structures complex workflows or existing folders into transparent, file-based workspaces using numbered folders and markdown files.",
+  "why": "It replaces complex multi-agent orchestration code with simple directory structures. Reach for it when you want any AI assistant to reliably navigate, execute, and verify multi-stage tasks without losing context.",
+  "level": "easy",
+  "start": "Copy the icm-architect folder into your agent's skills directory, such as ~/.agents/skills/.",
+  "caution": "",
+  "alts": [
+   "addyosmani/agent-skills",
+   "bmad-code-org/BMAD-METHOD",
+   "github/spec-kit"
+  ],
+  "packages": [],
+  "plain": "An assistant skill that organizes complex tasks into clear, step-by-step folders and notes that any AI can follow.",
+  "tags": [
+   "supercharge",
+   "automate",
+   "knowledge"
+  ],
+  "useFor": [
+   "Design structured step-by-step folders for multi-stage AI workflows",
+   "Restructure messy project folders into organized markdown-guided architectures",
+   "Audit existing directories and classify files before automated migration"
+  ],
+  "steps": [
+   "Download or clone the project and keep the folder named `icm-architect`.",
+   "Place the folder inside your assistant's skills directory, such as `~/.agents/skills/`.",
+   "Ask your AI assistant to 'ICM this' or 'build me a workspace' for your task."
+  ],
+  "repo": "RinDig/icm-architect",
+  "at": "2026-12-06",
+  "source": "trending"
  }
 }

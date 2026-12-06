@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:44:39.152Z",
+ "updated": "2026-12-06T13:55:05.023Z",
  "window": "last 30 days",
  "repos": {
   "ruvnet/ruflo": {
@@ -976,6 +976,23 @@
     "npm:@moritzwilksch/diffle"
    ]
   },
+  "Sev7eEn7/dsh-sieve": {
+   "npm": 680,
+   "pypi": 0,
+   "total": 680,
+   "packages": [
+    "npm:dsh-sieve",
+    "npm:dsh-sieve-web"
+   ]
+  },
+  "vercel-labs/skills": {
+   "npm": 22108810,
+   "pypi": 0,
+   "total": 22108810,
+   "packages": [
+    "npm:skills"
+   ]
+  },
   "crow-hq/llm-wiki-v2": {
    "npm": 0,
    "pypi": 1470,
@@ -1089,10 +1106,18 @@
     "pypi:voxcpm"
    ]
   },
+  "TauricResearch/TradingAgents": {
+   "npm": 333,
+   "pypi": 0,
+   "total": 333,
+   "packages": [
+    "npm:tradingagents"
+   ]
+  },
   "YOLOW92/pagesift": {
-   "npm": 0,
+   "npm": 5685,
    "pypi": 7377,
-   "total": 7377,
+   "total": 13062,
    "packages": [
     "npm:pagesift",
     "npm:@pagesift/node",
@@ -1108,9 +1133,9 @@
    ]
   },
   "KnifeLemon/Droidline": {
-   "npm": 372,
+   "npm": 0,
    "pypi": 252,
-   "total": 624,
+   "total": 252,
    "packages": [
     "npm:droidline",
     "pypi:droidline"
@@ -1130,14 +1155,6 @@
    "total": 43899,
    "packages": [
     "npm:openmausbot"
-   ]
-  },
-  "outcrawlai/scout": {
-   "npm": 80,
-   "pypi": 0,
-   "total": 80,
-   "packages": [
-    "npm:@outcrawl/scout"
    ]
   },
   "ComputerUseAgent/AutoCua": {
@@ -1321,14 +1338,6 @@
     "npm:@astryxdesign/cli"
    ]
   },
-  "Ebony-Vinyl/EAC-design-world": {
-   "npm": 11132,
-   "pypi": 0,
-   "total": 11132,
-   "packages": [
-    "npm:eac-design-world"
-   ]
-  },
   "Dongbumlee/ontosmith": {
    "npm": 0,
    "pypi": 1243,
@@ -1443,40 +1452,6 @@
     "npm:modern-web-guidance"
    ]
   },
-  "vercel-labs/ui": {
-   "npm": 3608381,
-   "pypi": 0,
-   "total": 3608381,
-   "packages": [
-    "npm:@ui-sdk/core",
-    "npm:@ui-sdk/react"
-   ]
-  },
-  "Parcha-ai/agentrun": {
-   "npm": 61754,
-   "pypi": 0,
-   "total": 61754,
-   "packages": [
-    "npm:@parcha/agentrun"
-   ]
-  },
-  "ag-ui-protocol/ag-ui": {
-   "npm": 32210715,
-   "pypi": 0,
-   "total": 32210715,
-   "packages": [
-    "npm:@ag-ui/core",
-    "npm:create-ag-ui-app"
-   ]
-  },
-  "Tencent/LoopForge": {
-   "npm": 1629,
-   "pypi": 0,
-   "total": 1629,
-   "packages": [
-    "npm:loopforge-cli"
-   ]
-  },
   "NVIDIA/SkillEvaluator": {
    "npm": 0,
    "pypi": 21221,
@@ -1493,20 +1468,23 @@
     "npm:ffmpeg-skill"
    ]
   },
-  "AI4XE/Parallax": {
-   "npm": 1426,
-   "pypi": 0,
-   "total": 1426,
-   "packages": [
-    "npm:parallax-dsh"
-   ]
-  },
   "Leonccaa/ReVolta": {
    "npm": 0,
    "pypi": 1348,
    "total": 1348,
    "packages": [
     "pypi:revolta"
+   ]
+  },
+  "kubai087/kubai-icons": {
+   "npm": 40088,
+   "pypi": 0,
+   "total": 40088,
+   "packages": [
+    "npm:kubai-icons-react",
+    "npm:kubai-icons-vue",
+    "npm:kubai-icons",
+    "npm:kubai-icons-static"
    ]
   },
   "openvinotoolkit/openvino": {
@@ -1525,14 +1503,6 @@
     "pypi:tamserve"
    ]
   },
-  "oriliz/agent-crop": {
-   "npm": 2603,
-   "pypi": 0,
-   "total": 2603,
-   "packages": [
-    "npm:agent-crop-dsh"
-   ]
-  },
   "Tracer-Cloud/opensre": {
    "npm": 0,
    "pypi": 196,
@@ -1547,16 +1517,6 @@
    "total": 9790,
    "packages": [
     "pypi:autoclip-mcp"
-   ]
-  },
-  "XinaTian/MROffice": {
-   "npm": 1047,
-   "pypi": 0,
-   "total": 1047,
-   "packages": [
-    "npm:mroffice-mcp",
-    "npm:mroffice-docs",
-    "npm:mroffice-core"
    ]
   },
   "sous-labs/songe": {
@@ -1672,20 +1632,20 @@
     "npm:@yc-software/qm"
    ]
   },
+  "JimLiu/open-artifact": {
+   "npm": 5461,
+   "pypi": 0,
+   "total": 5461,
+   "packages": [
+    "npm:@open-artifact/harness-kit"
+   ]
+  },
   "BitterSecurity/Decepticon": {
    "npm": 0,
    "pypi": 818,
    "total": 818,
    "packages": [
     "pypi:decepticon"
-   ]
-  },
-  "openartifactsai/open-artifacts": {
-   "npm": 729,
-   "pypi": 0,
-   "total": 729,
-   "packages": [
-    "npm:@openartifactsai/harness-kit"
    ]
   },
   "unslothai/unsloth": {
