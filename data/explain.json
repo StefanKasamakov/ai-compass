@@ -27853,5 +27853,108 @@
   "repo": "RinDig/icm-architect",
   "at": "2026-12-06",
   "source": "trending"
+ },
+ "VoltAgent/awesome-design-md": {
+  "cat": "harness",
+  "kind": "Design markdown collection",
+  "what": "A curated collection of plain-text DESIGN.md documents that break down popular web designs so AI coding assistants can generate consistent user interfaces.",
+  "why": "AI assistants often generate bland or inconsistent visuals when writing web pages. Use these pre-made design guides to force your coding tool to match specific brand colors, layouts, and typography.",
+  "level": "easy",
+  "start": "Copy the desired DESIGN.md file from getdesign.md into your project root folder.",
+  "caution": "Many links route to an external website (getdesign.md) offering custom or private design requests, and the guide format relies on your assistant adhering to markdown context instructions.",
+  "alts": [
+   "pbakaus/impeccable",
+   "thesysdev/openui",
+   "davila7/claude-code-templates"
+  ],
+  "packages": [],
+  "plain": "A library of style guide files you drop into projects so AI assistants build matching, cohesive web pages.",
+  "tags": [
+   "apps",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Guide AI coding agents to match specific brand aesthetics",
+   "Maintain consistent fonts and color tokens in generated interfaces",
+   "Define UI rules without exporting complex design assets"
+  ],
+  "steps": [
+   "Pick a brand aesthetic from the repository list.",
+   "Copy the corresponding DESIGN.md file content.",
+   "Save DESIGN.md in your project root directory.",
+   "Prompt your AI coding tool to build a page following the design rules."
+  ],
+  "repo": "VoltAgent/awesome-design-md",
+  "at": "2026-12-06",
+  "source": "trending"
+ },
+ "andrewyng/openworker": {
+  "cat": "coding",
+  "kind": "Desktop agent and SDK",
+  "what": "OpenWorker is a local desktop assistant and harness SDK that runs tasks across local files and connected tools with explicit human-in-the-loop approvals and sandboxing.",
+  "why": "Use it when you want an AI coworker on your computer to research, write docs, review code, or automate routines without letting the AI run dangerous commands unchecked.",
+  "level": "easy",
+  "start": "Download the app for macOS or Windows, configure your model keys or local server, and select a working folder.",
+  "caution": "The desktop application is currently in open beta, and Windows builds are not yet code-signed (which triggers SmartScreen warnings).",
+  "alts": [
+   "OpenHands/OpenHands",
+   "openinterpreter/openinterpreter",
+   "NVIDIA/OpenShell"
+  ],
+  "packages": [
+   "@openworkerai/harness-sdk"
+  ],
+  "plain": "A desktop assistant that researches, edits files, and reviews code on your computer under your approval.",
+  "tags": [
+   "automate",
+   "docs",
+   "code"
+  ],
+  "useFor": [
+   "Summarize notes into briefs or reports",
+   "Audit code and cloud configurations for security risks",
+   "Automate recurring desktop workflows and Slack tasks"
+  ],
+  "steps": [
+   "Download and install the OpenWorker Desktop App for your OS.",
+   "Open Settings to connect your cloud provider or local Ollama model.",
+   "Select a working folder and type your task prompt with required approvals."
+  ],
+  "repo": "andrewyng/openworker",
+  "at": "2026-12-06",
+  "source": "trending"
+ },
+ "anthropics/formal-math": {
+  "cat": "evals",
+  "kind": "Formal proof collection",
+  "what": "A collection of machine-checked Lean 4 mathematical proofs published by Anthropic for the Palomar registry.",
+  "why": "It provides independently verifiable Lean 4 theorem formalizations for complex mathematical and algorithmic claims. Reach for it when studying computer-verified mathematics or reviewing automated theorem-proving proofs.",
+  "level": "dev",
+  "start": "cd zeta23 && lake build",
+  "caution": "Requires specific pinned versions of Lean 4 and Mathlib for each folder; mathematical claims are complex and require domain expertise to interpret.",
+  "alts": [
+   "TIGER-AI-Lab/WebsiteBench"
+  ],
+  "packages": [],
+  "plain": "A collection of computer-verified math proofs published by Anthropic using the Lean programming language.",
+  "tags": [
+   "research",
+   "code"
+  ],
+  "useFor": [
+   "Inspect machine-checked Lean 4 proofs and theorems",
+   "Build and verify theorem proofs using Lake and Mathlib",
+   "Validate formal proof solutions against the Palomar comparator"
+  ],
+  "steps": [
+   "Install the Lean 4 version listed in the project folder",
+   "Navigate into a specific subproject such as `cd zeta23`",
+   "Compile and check the proof by running `lake build`",
+   "Run verification tests with `bash ../.github/scripts/comparator-check.sh`"
+  ],
+  "repo": "anthropics/formal-math",
+  "at": "2026-12-06",
+  "source": "trending"
  }
 }
