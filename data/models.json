@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "providers": {
   "anthropic": {
    "name": "Anthropic",
@@ -250,7 +250,7 @@
   {
    "id": "glm",
    "p": "open",
-   "name": "GLM-5.4",
+   "name": "GLM 5.4",
    "tier": "Open",
    "best": "Strongest open-weight model for coding. Needs a server with several graphics cards.",
    "in": 1.4,
@@ -278,7 +278,7 @@
    "tier": "Open",
    "best": "Strong all-rounder, good for agents.",
    "in": 0.25,
-   "out": 8.8,
+   "out": 8.1,
    "ctx": "1M",
    "released": "2026-10-23"
   },
