@@ -396,20 +396,7 @@
     "src": "https://arena.ai/leaderboard/text",
     "note": "gemini-3.5-flash-lite, text overall (style control), rank 65, snapshot read 2026-09-29"
    }
-  },
-  "qwen": {
-   "aa": {
-    "v": 40,
-    "src": "https://artificialanalysis.ai/models/qwen3-8-2-4t-a95b",
-    "note": "\"Qwen3.8 2.4T A95B\", the open-weight model; other tests not published yet, read 2026-10-16. (The closed Qwen3.8 Max scores 45.)"
-   }
   }
  },
- "hosted": {
-  "qwen": {
-   "in": 2,
-   "out": 6,
-   "note": "Qwen3.8 2.4T A95B via OpenRouter"
-  }
- }
+ "hosted": {}
 }
