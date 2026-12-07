@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-06T20:39:37.545Z",
+ "updated": "2026-12-07T16:12:38.436Z",
  "items": [
+  {
+   "source": "GitHub release",
+   "title": "Gemini CLI v0.72.1",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+   "date": "2026-12-07T09:17:40Z",
+   "summary": "New release of Gemini CLI.",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/a2b7a79314c61125d3cc4f19446f64a62dea1e580fa40b38656447aaf4bbcb78/google-gemini/gemini-cli/releases/tag/v0.72.1"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "date": "2026-12-07T05:33:18.000Z",
+   "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in m",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+   "date": "2026-12-07",
+   "title": "How Anthropic's engineers turn ideas into AI agents",
+   "summary": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/opengraph-image/og"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "date": "2026-12-06T22:53:09Z",
+   "discuss": "https://news.ycombinator.com/item?id=50788769",
+   "summary": "530 points, 156 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large"
+  },
+  {
+   "source": "Latent Space",
+   "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+   "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+   "date": "2026-12-06T05:37:01.000Z",
+   "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://latent.space/og/card/post/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/b2e288b2266a38ea42abf6d1b5e92318262d239362178f8aeb214184c607d4e0.png"
+  },
   {
    "source": "Simon Willison",
    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
@@ -15,6 +73,19 @@
    "big": false,
    "ai": true,
    "image": "https://img.youtube.com/vi/K3cf-0cBg9A/maxresdefault.jpg"
+  },
+  {
+   "source": "Hacker News",
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "date": "2026-12-05T23:13:03Z",
+   "discuss": "https://news.ycombinator.com/item?id=50778976",
+   "summary": "324 points, 120 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://oleksgorpynich.com/blog/claude-drone/02.png",
+   "viaBrowser": true
   },
   {
    "source": "Simon Willison",
@@ -33,6 +104,18 @@
    "viaBrowser": true
   },
   {
+   "source": "Simon Willison",
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "date": "2026-12-05T18:13:53.000Z",
+   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s ca",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "",
+   "viaBrowser": true
+  },
+  {
    "source": "Hacker News",
    "title": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://mistral.ai/products/vibe/",
@@ -46,6 +129,89 @@
    "big": false,
    "ai": true,
    "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude refuses to share information on Dario Amodei's wife",
+   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+   "date": "2026-12-05T14:04:26Z",
+   "discuss": "https://news.ycombinator.com/item?id=50773686",
+   "summary": "163 points, 82 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "OpenAI",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "date": "2026-12-05T09:00:00.000Z",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "Latent Space",
+   "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+   "date": "2026-12-05T02:53:58.000Z",
+   "summary": "December 4, 2026 — Is this loss?",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "audience": "dev",
+   "image": "https://latent.space/og/card/post/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/3eb35d7b08f7ecc9afa3883c9d7250632d5f218073b4c897eb0e2d5406c25af8.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "date": "2026-12-05T00:32:42Z",
+   "discuss": "https://news.ycombinator.com/item?id=50768834",
+   "summary": "814 points, 431 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://echo.ls/dots-cwc/dot-conversation.png",
+   "viaBrowser": true
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "date": "2026-12-05T00:00:00.000Z",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "date": "2026-12-04T23:54:46.000Z",
+   "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for P",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Latent Space",
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+   "date": "2026-12-04T19:48:56.000Z",
+   "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://latent.space/og/card/post/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/3a8b3f0e63b542162fc670a6a80933ed11eaa62c43a5246e8f23b3ca7996bc42.png"
   },
   {
    "source": "GitHub release",
@@ -79,6 +245,17 @@
    "audience": "dev",
    "image": "",
    "viaBrowser": true
+  },
+  {
+   "source": "Latent Space",
+   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+   "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+   "date": "2026-12-04T18:24:42.000Z",
+   "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://latent.space/og/card/post/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/fb6240406d464fa9547d1c28b80aa499d92f3246e8e77b891599bd933e106fd1.png"
   },
   {
    "source": "Hacker News",
@@ -149,6 +326,19 @@
    "image": "https://opengraph.githubassets.com/0a9b5721666cf34ae864a78095834ef0b229bdd97c5258885a437cccc52c4697/openai/codex/releases/tag/rust-v0.174.0"
   },
   {
+   "source": "Hacker News",
+   "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+   "date": "2026-12-04T01:36:36Z",
+   "discuss": "https://news.ycombinator.com/item?id=50755200",
+   "summary": "255 points, 88 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "",
+   "viaBrowser": true
+  },
+  {
    "source": "GitHub",
    "title": "GitHub Copilot server-to-server authentication is now generally available",
    "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
@@ -173,6 +363,17 @@
    "big": false,
    "ai": false,
    "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill"
   },
   {
    "source": "Hugging Face",
@@ -1908,234 +2109,6 @@
    "big": false,
    "ai": true,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/70gWqYyqb096it9EoD7OqI/5df8cad1c7fdf2a4e942c3183a10f405/hebbia-smoked-depth-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-   "url": "https://huggingface.co/blog/inkling2mini",
-   "date": "2026-11-20T00:00:00.000Z",
-   "summary": "Inkling 2 Mini was released on Hugging Face as a compact open model for local deployment.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-   "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-   "date": "2026-11-20T00:00:00.000Z",
-   "summary": "Hugging Face released harness adapters to help developers connect AI models to testing benchmarks to compare model performance and efficiency.",
-   "tags": [
-    "product",
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://huggingface.co/blog/assets/harness-adapters-at-scale/thumbnail.png"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "date": "2026-11-20T00:00:00.000Z",
-   "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-   "summary": "Anthropic completed its initial public offering, raising public market funds to expand its operations.",
-   "tags": [
-    "business"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-  },
-  {
-   "source": "Latent Space",
-   "title": "Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO",
-   "url": "https://latent.space/p/linear-scaling/",
-   "date": "2026-11-19T23:58:21.000Z",
-   "summary": ">50% of tickets written by agents, the AI budgets behind $100M-in-months ARR, and selling without SDRs or FDEs",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://i.ytimg.com/vi/x0VSm6IjcDQ/maxresdefault.jpg"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
-   "url": "https://git-aarvin.github.io/mei/",
-   "date": "2026-11-19T23:35:35Z",
-   "discuss": "https://news.ycombinator.com/item?id=50568130",
-   "summary": "335 points, 209 comments",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://git-aarvin.github.io/mei/scatter/cost.png"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.329",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
-   "date": "2026-11-19T22:14:41Z",
-   "summary": "New release of Claude Code.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/5b42bee5d440f0e84ecda22947f89cf6c4fa8ccb21c7ee3aac2297099480c966/anthropics/claude-code/releases/tag/v2.1.329"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Gemini CLI v0.70.0",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.70.0",
-   "date": "2026-11-19T21:08:05Z",
-   "summary": "New release of Gemini CLI.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/588b1a64bf568b065d139fe636324428cd66b3a002fafefb2e051a623c3d4f54/google-gemini/gemini-cli/releases/tag/v0.70.0"
-  },
-  {
-   "source": "Google",
-   "title": "Introducing Tool Retrieval in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-   "date": "2026-11-19T18:00:00.000Z",
-   "summary": "Google introduced Tool Retrieval in preview for the Gemini API, enabling agents to dynamically select from hundreds of tools while cutting token usage.",
-   "tags": [
-    "agents",
-    "skills",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.width-1300.png"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Claude solves two open problems in the physics of black holes",
-   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-   "date": "2026-11-19T17:30:44Z",
-   "discuss": "https://news.ycombinator.com/item?id=50563148",
-   "summary": "Researchers demonstrated that Anthropic's Claude successfully solved two open theoretical physics problems related to black holes.",
-   "tags": [
-    "models",
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://assets.claude.com/57a443b51d13727573b7c1290130d09c5f434b2c.jpg"
-  },
-  {
-   "source": "OpenAI",
-   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-   "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-   "date": "2026-11-19T08:00:00.000Z",
-   "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1GmNPxrS3qwhYU0t43dsaa/0df53811b9acf8f9699ace630362f112/performance-factory-social.png?w=1600&h=900&fit=fill",
-   "viaBrowser": true
-  },
-  {
-   "source": "GitHub release",
-   "title": "Gemini CLI v0.69.0",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.69.0",
-   "date": "2026-11-19T01:45:47Z",
-   "summary": "Google released Gemini CLI v0.69.0, updating its terminal tool for interacting with Gemini models.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/eda2c1a0c40c70c1e6adf05f66d1968aebbc216f6ee2495545d9815609ce6905/google-gemini/gemini-cli/releases/tag/v0.69.0"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.328",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328",
-   "date": "2026-11-19T01:14:04Z",
-   "summary": "Anthropic released Claude Code v2.1.328 with performance improvements and bug fixes for its terminal AI assistant.",
-   "tags": [
-    "coding",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/cb956e0313e453d1ba5080e2bb2510ad156dcebf68610b6ec5e7618b48f0d4e6/anthropics/claude-code/releases/tag/v2.1.328"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
-   "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
-   "date": "2026-11-19T00:29:45Z",
-   "discuss": "https://news.ycombinator.com/item?id=50554374",
-   "summary": "239 points, 74 comments",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://micjm.com/images/gemini-4-neon-looks-like-a-top-model/calibration.png",
-   "viaBrowser": true
-  },
-  {
-   "source": "GitHub",
-   "title": "Wait for pull request events with GitHub CLI",
-   "url": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli",
-   "date": "2026-11-19T00:00:13.000Z",
-   "summary": "GitHub CLI v2.105.0 added event streams, letting developer agents wait on pull request updates directly without polling.",
-   "tags": [
-    "coding",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-new-releases.jpg"
-  },
-  {
-   "source": "OpenAI",
-   "title": "See PR scans in action",
-   "url": "https://openai.com/business/learn/pr-scans-demo",
-   "date": "2026-11-19T00:00:00.000Z",
-   "summary": "OpenAI demonstrated PR scans, an automated tool that flags issues directly within developer pull request workflows.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6pUIP8aRHn6eGeRGBWd0B0/c447f22952fcb14b3c43104989c1e739/pr-scans-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Explore the Codex Security Plugin",
-   "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-   "date": "2026-11-19T00:00:00.000Z",
-   "summary": "OpenAI released a security plugin for Codex that scans codebases for vulnerabilities directly within the developer workflow.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5v8vfxgtSsA7NgJTT3kzqU/5c217881e8568e2b342dc59a8e69d7e1/codex-security-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Deploying Daybreak Red",
-   "url": "https://openai.com/business/learn/deploying-daybreak-red",
-   "date": "2026-11-19T00:00:00.000Z",
-   "summary": "OpenAI detailed a reference architecture for Daybreak Red, showing enterprise security teams how to run supervised AI investigations with built-in safety controls.",
-   "tags": [
-    "product",
-    "safety"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3oYqbsFOI2UIoDU3S2uqWu/0611437db2ca3c09777cb5ef36c2a812/deploying-daybreak-red-social.png?w=1600&h=900&fit=fill"
   }
  ]
 }
