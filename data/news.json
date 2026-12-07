@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:12:38.436Z",
+ "updated": "2026-12-07T20:41:46.630Z",
  "items": [
   {
    "source": "GitHub release",
@@ -863,6 +863,20 @@
    "ai": true,
    "audience": "dev",
    "image": "https://opengraph.githubassets.com/8774c9f3dfc09aba6055837a61bda2df4254cc54092ca4c4d47b95932c28a27f/anthropics/claude-code/releases/tag/v2.1.333"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "date": "2026-11-30T22:15:02.000Z",
+   "summary": "Hugging Face published its Fall 2026 report analyzing open-source AI ecosystem trends, model adoption, and community usage data.",
+   "tags": [
+    "models",
+    "business"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png"
   },
   {
    "source": "GitHub",
@@ -2086,29 +2100,18 @@
    "image": "https://opengraph.githubassets.com/073a65751744d9bcb748b6930fec8f225ffd3daef997fc2da7cc378b7fe32f3d/openai/codex/releases/tag/rust-v0.171.0"
   },
   {
-   "source": "OpenAI",
-   "title": "Can AI help scientists identify promising drug candidates?",
-   "url": "https://openai.com/index/introducing-medchembench",
+   "source": "Hugging Face",
+   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "url": "https://huggingface.co/blog/inkling2mini",
    "date": "2026-11-20T00:00:00.000Z",
-   "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/37ZvKdwVigsgJ7G3FMr4Nb/12854063a79d19d63278704bf54e3010/introducing-medchembench-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-   "url": "https://openai.com/business/customer-stories/hebbia",
-   "date": "2026-11-20T00:00:00.000Z",
-   "summary": "Hebbia previewed GPT-6 Astra for financial research, showing improved citation relevance.",
+   "summary": "Inkling 2 Mini, a compact open-weights model designed for high performance on local hardware, is now available on Hugging Face.",
    "tags": [
     "models",
-    "business"
+    "product"
    ],
    "big": false,
    "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/70gWqYyqb096it9EoD7OqI/5df8cad1c7fdf2a4e942c3183a10f405/hebbia-smoked-depth-social.png?w=1600&h=900&fit=fill"
+   "image": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png"
   }
  ]
 }

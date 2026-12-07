@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T16:12:38.436Z",
+ "updated": "2026-12-07T20:41:46.630Z",
  "items": [
   {
    "repo": "tt-a1i/archify",
-   "stars": 105090,
+   "stars": 105278,
    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "created": "2026-04-15T05:27:37Z",
    "topics": [
@@ -18,24 +18,8 @@
    ]
   },
   {
-   "repo": "Infisical/infisical",
-   "stars": 32928,
-   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "created": "2022-08-05T13:50:00Z",
-   "topics": [
-    "acme",
-    "agents",
-    "ai-agents",
-    "certificate-management"
-   ],
-   "lang": "TypeScript",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
    "repo": "jackwener/OpenCLI",
-   "stars": 32043,
+   "stars": 32125,
    "desc": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
    "created": "2026-03-14T22:10:23Z",
    "topics": [
@@ -51,7 +35,7 @@
   },
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 12392,
+   "stars": 12561,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "created": "2026-12-02T18:09:07Z",
    "topics": [
@@ -67,7 +51,7 @@
   },
   {
    "repo": "magnitudedev/magnitude",
-   "stars": 11371,
+   "stars": 11603,
    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
    "created": "2026-06-12T09:06:26Z",
    "topics": [],
@@ -78,7 +62,7 @@
   },
   {
    "repo": "jesdga95/basalt",
-   "stars": 3881,
+   "stars": 3959,
    "desc": "Local inference engine optimized for NVIDIA Blackwell",
    "created": "2026-10-06T22:17:02Z",
    "topics": [],
@@ -88,45 +72,8 @@
    ]
   },
   {
-   "repo": "weavon/weavon",
-   "stars": 851,
-   "desc": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
-   "created": "2026-11-09T20:51:25Z",
-   "topics": [
-    "better-pandoc",
-    "citeproc",
-    "document-converter",
-    "docx"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub",
-    "Show HN"
-   ],
-   "hn": {
-    "points": 348,
-    "url": "https://news.ycombinator.com/item?id=50762625"
-   }
-  },
-  {
-   "repo": "sol1560/Captae",
-   "stars": 2134,
-   "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-   "created": "2026-11-26T17:28:47Z",
-   "topics": [
-    "browser-extension",
-    "downloader",
-    "mcp",
-    "media-library"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
    "repo": "HKUDS/Game-Anything",
-   "stars": 1969,
+   "stars": 2198,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "created": "2026-12-06T05:12:35Z",
    "topics": [
@@ -141,8 +88,24 @@
    ]
   },
   {
+   "repo": "sol1560/Captae",
+   "stars": 2138,
+   "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+   "created": "2026-11-26T17:28:47Z",
+   "topics": [
+    "browser-extension",
+    "downloader",
+    "mcp",
+    "media-library"
+   ],
+   "lang": "Rust",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 560,
+   "stars": 675,
    "desc": "Blender MCP, in Rust. 20x faster tool calls.",
    "created": "2026-12-03T19:33:16Z",
    "topics": [
@@ -158,7 +121,7 @@
   },
   {
    "repo": "sidharthrajaram/walle",
-   "stars": 493,
+   "stars": 522,
    "desc": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
    "created": "2026-12-01T21:06:56Z",
    "topics": [
@@ -174,7 +137,7 @@
   },
   {
    "repo": "liebridunin1973/meshmuse",
-   "stars": 233,
+   "stars": 309,
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "created": "2026-12-07T01:16:07Z",
    "topics": [
@@ -189,24 +152,8 @@
    ]
   },
   {
-   "repo": "magicapple123/workbuddy-shift",
-   "stars": 148,
-   "desc": "WorkBuddy / CodeBuddy 多账号管理与用量统计（非官方）：一键切换账号、会话复制与跨账号同步、积分到期与限额提醒、Token 与请求用量统计、存储清理、设置同步、桌面悬浮窗。macOS / Windows / Linux 桌面版，另提供 npm/WebUI 与 Docker。MIT 开源，Multi-account switcher & usage analytics.",
-   "created": "2026-11-15T16:19:11Z",
-   "topics": [
-    "account-switcher",
-    "ai-coding",
-    "ai-tools",
-    "codebuddy"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
    "repo": "wiseaser/qwen4-35b-on-8gb-vram-80toks",
-   "stars": 145,
+   "stars": 155,
    "desc": "Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak decode, ~70 tok/s daily, 1483 tok/s prefill. Measured config and data.",
    "created": "2026-12-05T18:08:48Z",
    "topics": [
@@ -221,8 +168,24 @@
    ]
   },
   {
+   "repo": "magicapple123/workbuddy-shift",
+   "stars": 150,
+   "desc": "WorkBuddy / CodeBuddy 多账号管理与用量统计（非官方）：一键切换账号、会话复制与跨账号同步、积分到期与限额提醒、Token 与请求用量统计、存储清理、设置同步、桌面悬浮窗。macOS / Windows / Linux 桌面版，另提供 npm/WebUI 与 Docker。MIT 开源，Multi-account switcher & usage analytics.",
+   "created": "2026-11-15T16:19:11Z",
+   "topics": [
+    "account-switcher",
+    "ai-coding",
+    "ai-tools",
+    "codebuddy"
+   ],
+   "lang": "Rust",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
    "repo": "dialectmaterial/extensa",
-   "stars": 116,
+   "stars": 130,
    "desc": "Run a 35B model at 125+ tok/s on an 8 GB laptop GPU with 128K context.",
    "created": "2026-12-04T14:53:03Z",
    "topics": [

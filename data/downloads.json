@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:12:38.436Z",
+ "updated": "2026-12-07T20:41:46.630Z",
  "window": "last 30 days",
  "repos": {
   "ruvnet/ruflo": {
@@ -789,14 +789,6 @@
     "npm:context-mode"
    ]
   },
-  "Avinash-jetwani/jevmem": {
-   "npm": 2099,
-   "pypi": 0,
-   "total": 2099,
-   "packages": [
-    "npm:jevmem"
-   ]
-  },
   "IvenKooLab/loci": {
    "npm": 0,
    "pypi": 514,
@@ -846,44 +838,12 @@
     "npm:jevcore"
    ]
   },
-  "Ying-Kai-Liao/jev-browser": {
-   "npm": 3224,
-   "pypi": 0,
-   "total": 3224,
-   "packages": [
-    "npm:jev-browser"
-   ]
-  },
-  "affaan-m/ECC": {
-   "npm": 68458,
-   "pypi": 0,
-   "total": 68458,
-   "packages": [
-    "npm:ecc-universal"
-   ]
-  },
   "earthtojake/text-to-cad": {
    "npm": 0,
    "pypi": 37340,
    "total": 37340,
    "packages": [
     "pypi:cadgen"
-   ]
-  },
-  "qybaihe/mu": {
-   "npm": 2140,
-   "pypi": 0,
-   "total": 2140,
-   "packages": [
-    "npm:mu-agent"
-   ]
-  },
-  "morluto/rea": {
-   "npm": 1342344,
-   "pypi": 0,
-   "total": 1342344,
-   "packages": [
-    "npm:rea-agents"
    ]
   },
   "alanhuangyoo/OpenJev": {
@@ -901,30 +861,6 @@
    "packages": [
     "npm:cmux",
     "pypi:cmux"
-   ]
-  },
-  "openqodex/openqodex": {
-   "npm": 8348,
-   "pypi": 0,
-   "total": 8348,
-   "packages": [
-    "npm:openqodex"
-   ]
-  },
-  "alibaba/open-code-review": {
-   "npm": 890866,
-   "pypi": 0,
-   "total": 890866,
-   "packages": [
-    "npm:@alibaba-group/open-code-review"
-   ]
-  },
-  "VinkyDev/vibestart": {
-   "npm": 1262,
-   "pypi": 0,
-   "total": 1262,
-   "packages": [
-    "npm:vibestart-cli"
    ]
   },
   "huggingface/transformers": {
@@ -985,14 +921,6 @@
     "npm:dsh-sieve-web"
    ]
   },
-  "vercel-labs/skills": {
-   "npm": 21926139,
-   "pypi": 0,
-   "total": 21926139,
-   "packages": [
-    "npm:skills"
-   ]
-  },
   "crow-hq/llm-wiki-v2": {
    "npm": 0,
    "pypi": 1477,
@@ -1007,14 +935,6 @@
    "total": 1118,
    "packages": [
     "pypi:new-term-radar"
-   ]
-  },
-  "techysy/CreditDaddy": {
-   "npm": 2071,
-   "pypi": 0,
-   "total": 2071,
-   "packages": [
-    "npm:creditdaddy"
    ]
   },
   "ifixai-ai/iFixAi": {
@@ -1106,18 +1026,10 @@
     "pypi:voxcpm"
    ]
   },
-  "TauricResearch/TradingAgents": {
-   "npm": 333,
-   "pypi": 0,
-   "total": 333,
-   "packages": [
-    "npm:tradingagents"
-   ]
-  },
   "YOLOW92/pagesift": {
-   "npm": 5783,
+   "npm": 0,
    "pypi": 7340,
-   "total": 13123,
+   "total": 7340,
    "packages": [
     "npm:pagesift",
     "npm:@pagesift/node",
@@ -1165,14 +1077,6 @@
     "npm:@outcrawl/scout"
    ]
   },
-  "ZiChuanLan/agent-purge": {
-   "npm": 6839,
-   "pypi": 0,
-   "total": 6839,
-   "packages": [
-    "npm:agent-purge"
-   ]
-  },
   "ComputerUseAgent/AutoCua": {
    "npm": 0,
    "pypi": 1300,
@@ -1205,6 +1109,14 @@
    "total": 7271,
    "packages": [
     "npm:@openmaic/generation"
+   ]
+  },
+  "EL4CTEO/blender-skills": {
+   "npm": 1919,
+   "pypi": 0,
+   "total": 1919,
+   "packages": [
+    "npm:@el4cteo/blender-skills"
    ]
   },
   "FlashML-org/FreeToken": {
@@ -1485,15 +1397,6 @@
     "npm:@parcha/agentrun"
    ]
   },
-  "ag-ui-protocol/ag-ui": {
-   "npm": 32228536,
-   "pypi": 0,
-   "total": 32228536,
-   "packages": [
-    "npm:@ag-ui/core",
-    "npm:create-ag-ui-app"
-   ]
-  },
   "NVIDIA/SkillEvaluator": {
    "npm": 0,
    "pypi": 22249,
@@ -1502,12 +1405,31 @@
     "pypi:skillevaluator"
    ]
   },
+  "kajisho5/ffmpeg-skill": {
+   "npm": 75993,
+   "pypi": 0,
+   "total": 75993,
+   "packages": [
+    "npm:ffmpeg-skill"
+   ]
+  },
   "Leonccaa/ReVolta": {
    "npm": 0,
    "pypi": 1355,
    "total": 1355,
    "packages": [
     "pypi:revolta"
+   ]
+  },
+  "kubai087/kubai-icons": {
+   "npm": 41826,
+   "pypi": 0,
+   "total": 41826,
+   "packages": [
+    "npm:kubai-icons-react",
+    "npm:kubai-icons-vue",
+    "npm:kubai-icons",
+    "npm:kubai-icons-static"
    ]
   },
   "openvinotoolkit/openvino": {
@@ -1526,14 +1448,6 @@
     "pypi:tamserve"
    ]
   },
-  "oriliz/agent-crop": {
-   "npm": 2638,
-   "pypi": 0,
-   "total": 2638,
-   "packages": [
-    "npm:agent-crop-dsh"
-   ]
-  },
   "Tracer-Cloud/opensre": {
    "npm": 0,
    "pypi": 191,
@@ -1550,22 +1464,20 @@
     "pypi:autoclip-mcp"
    ]
   },
-  "XinaTian/MROffice": {
-   "npm": 1063,
-   "pypi": 0,
-   "total": 1063,
-   "packages": [
-    "npm:mroffice-mcp",
-    "npm:mroffice-docs",
-    "npm:mroffice-core"
-   ]
-  },
   "sous-labs/songe": {
    "npm": 0,
    "pypi": 2117,
    "total": 2117,
    "packages": [
     "pypi:songe"
+   ]
+  },
+  "Domush/antigravity-plugin-context-mode": {
+   "npm": 4780,
+   "pypi": 0,
+   "total": 4780,
+   "packages": [
+    "npm:antigravity-plugin-context-mode"
    ]
   },
   "TIGER-AI-Lab/WebsiteBench": {
@@ -1623,14 +1535,6 @@
    "total": 26528,
    "packages": [
     "npm:forma-3d"
-   ]
-  },
-  "erkamyaman/safe-anything": {
-   "npm": 2405,
-   "pypi": 0,
-   "total": 2405,
-   "packages": [
-    "npm:safe-anything"
    ]
   },
   "microsoft/FreeHand": {
@@ -1704,6 +1608,30 @@
    "packages": [
     "npm:@openworkerai/harness-sdk",
     "pypi:openworker"
+   ]
+  },
+  "jackwener/OpenCLI": {
+   "npm": 178761,
+   "pypi": 0,
+   "total": 178761,
+   "packages": [
+    "npm:@jackwener/opencli"
+   ]
+  },
+  "EL4CTEO/rust-blender-mcp": {
+   "npm": 1063,
+   "pypi": 0,
+   "total": 1063,
+   "packages": [
+    "npm:@el4cteo/rust-blender-mcp"
+   ]
+  },
+  "magicapple123/workbuddy-shift": {
+   "npm": 7352,
+   "pypi": 0,
+   "total": 7352,
+   "packages": [
+    "npm:workbuddy-shift"
    ]
   }
  }

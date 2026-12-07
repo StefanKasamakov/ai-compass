@@ -27956,5 +27956,405 @@
   "repo": "anthropics/formal-math",
   "at": "2026-12-06",
   "source": "trending"
+ },
+ "tt-a1i/archify": {
+  "cat": "harness",
+  "kind": "Agent diagram skill",
+  "what": "Archify is an agent skill that turns ideas, plans, and codebases into interactive HTML diagrams, explainer documents, and walkthrough videos.",
+  "why": "Understanding complex software architectures or troubleshooting system flows through raw code can be tedious. Reach for it when you want your AI coding assistant to quickly map and visualize your project.",
+  "level": "easy",
+  "start": "Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt",
+  "caution": "This repository contains affiliate referral links for third-party services.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "An add-on for AI coding assistants that turns your code or ideas into interactive visual diagrams.",
+  "tags": [
+   "code",
+   "docs",
+   "supercharge"
+  ],
+  "useFor": [
+   "Generate interactive HTML diagrams from code or prompts",
+   "Create single-page explainer reports for complex code issues",
+   "Build visual walkthroughs for pull requests and system architectures"
+  ],
+  "steps": [
+   "Tell your AI agent to install Archify using its `llms.txt` URL",
+   "Ask your AI agent to diagram a feature or system architecture",
+   "Open the generated HTML file in your browser to inspect the diagram"
+  ],
+  "repo": "tt-a1i/archify",
+  "at": "2026-12-07",
+  "source": "trending"
+ },
+ "jackwener/OpenCLI": {
+  "cat": "harness",
+  "kind": "Browser automation interface",
+  "what": "OpenCLI is a command-line tool and browser extension that lets AI agents control your logged-in web browser.",
+  "why": "It turns websites into structured commands so AI agents can navigate, fill forms, and extract data using your standard browser sessions. Reach for it when your AI assistant needs to interact with web pages directly without writing custom scrapers.",
+  "level": "setup",
+  "start": "`npm install -g @jackwener/opencli`",
+  "caution": "Includes sponsor links for NiuProxy. Automating actions on logged-in website accounts may violate terms of service for certain services.",
+  "alts": [
+   "browser-use/browser-use",
+   "cline/cline",
+   "OpenHands/OpenHands"
+  ],
+  "packages": [
+   "@jackwener/opencli"
+  ],
+  "plain": "Lets AI assistants control your web browser to browse pages, fill out forms, and collect information automatically.",
+  "tags": [
+   "connect",
+   "automate",
+   "research"
+  ],
+  "useFor": [
+   "Allow AI agents to navigate and control websites in Chrome",
+   "Extract data from web pages using existing login sessions",
+   "Create reusable web automation commands for human or AI use"
+  ],
+  "steps": [
+   "Install OpenCLI using `npm install -g @jackwener/opencli`",
+   "Install the OpenCLI extension from the Chrome Web Store",
+   "Check your browser connection by running `opencli doctor`",
+   "Test a built-in site adapter with `opencli hackernews top --limit 5`"
+  ],
+  "repo": "jackwener/OpenCLI",
+  "at": "2026-12-07",
+  "source": "trending"
+ },
+ "wrong-nebula/sculta": {
+  "cat": "harness",
+  "kind": "Rust 3D CAD",
+  "what": "A fast, lightweight 3D modeling engine built in Rust for AI agents to create, inspect, and export CAD models without Blender.",
+  "why": "Headless Blender is heavy, slow, and hard for AI agents to use reliably. Use Sculta when you need an AI agent to generate 3D models quickly and reliably.",
+  "level": "easy",
+  "start": "npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\nEOF",
+  "caution": "",
+  "alts": [],
+  "packages": [
+   "sculta-3d"
+  ],
+  "plain": "A tiny 3D design tool made for artificial intelligence assistants to build objects without heavy graphics software.",
+  "tags": [
+   "code",
+   "apps",
+   "research"
+  ],
+  "useFor": [
+   "Generate 3D models using text commands",
+   "Export CAD files for 3D printing",
+   "Inspect 3D geometry and check measurements"
+  ],
+  "steps": [
+   "Install the package using your terminal with `npm install sculta-3d`.",
+   "Run commands to create 3D shapes using the custom text pipe language.",
+   "Export your finished model as a GLB, STL, or STEP file."
+  ],
+  "repo": "wrong-nebula/sculta",
+  "at": "2026-12-07",
+  "source": "trending"
+ },
+ "magnitudedev/magnitude": {
+  "cat": "local",
+  "kind": "Local AI Engine",
+  "what": "An open-source engine that runs large open models across your graphics card [GPU], system RAM, and SSD.",
+  "why": "Lets you run massive AI models that normally require expensive server hardware on your everyday Mac, PC, or server.",
+  "level": "easy",
+  "start": "curl -fsSL https://magnitude.dev/install.sh | sh",
+  "caution": "",
+  "alts": [
+   "ollama/ollama",
+   "vllm-project/vllm",
+   "janhq/jan"
+  ],
+  "packages": [],
+  "plain": "Run powerful AI models entirely on your own computer without sending your data to the cloud.",
+  "tags": [
+   "private",
+   "save",
+   "code"
+  ],
+  "useFor": [
+   "Run large AI models locally without cloud fees",
+   "Connect local models to coding assistants and agents",
+   "Execute open-weight models on everyday computers"
+  ],
+  "steps": [
+   "Download the installer for your operating system or install via the command line.",
+   "Run the installation command in your terminal (`curl -fsSL https://magnitude.dev/install.sh | sh`).",
+   "Connect your preferred coding assistant or use the local interface."
+  ],
+  "repo": "magnitudedev/magnitude",
+  "at": "2026-12-07",
+  "source": "trending"
+ },
+ "jesdga95/basalt": {
+  "cat": "local",
+  "kind": "Blackwell Inference Engine",
+  "what": "Local inference engine optimized for NVIDIA Blackwell graphics cards.",
+  "why": "Run large language models locally on high-end NVIDIA Blackwell hardware with support for offloading parts of the model to system RAM.",
+  "level": "setup",
+  "start": "git clone https://github.com/jesdga95/basalt && cd basalt",
+  "caution": "Requires specific high-end NVIDIA Blackwell hardware and CUDA 13.",
+  "alts": [
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm",
+   "Niko1221/Strata"
+  ],
+  "packages": [],
+  "plain": "Runs advanced text-generation models on your own graphics card without sending data to the cloud.",
+  "tags": [
+   "private",
+   "code",
+   "knowledge"
+  ],
+  "useFor": [
+   "Run large language models locally",
+   "Serve models using standard software interfaces",
+   "Process documents and text on your own hardware"
+  ],
+  "steps": [
+   "Clone the project repository using git.",
+   "Build the software using CMake and Ninja.",
+   "Download a model file from Hugging Face.",
+   "Start the local server using the configuration file."
+  ],
+  "repo": "jesdga95/basalt",
+  "at": "2026-12-07",
+  "source": "trending"
+ },
+ "HKUDS/Game-Anything": {
+  "cat": "harness",
+  "kind": "Learn-by-playing game generator",
+  "what": "Turns educational concepts into interactive browser games using AI coding assistants.",
+  "why": "To make complex topics fun and intuitive by embedding rules into gameplay rather than static quizzes.",
+  "level": "setup",
+  "start": "node harness/cli/ga.mjs serve games/sorter",
+  "caution": "Requires Node.js 20.10+ and Python 3.10+. Relies heavily on external AI coding assistants.",
+  "alts": [
+   "anthropics/claude-code",
+   "cline/cline",
+   "RooCodeInc/Roo-Code"
+  ],
+  "packages": [],
+  "plain": "Turns what you want to learn into a playable browser game using artificial intelligence.",
+  "tags": [
+   "apps",
+   "knowledge",
+   "research"
+  ],
+  "useFor": [
+   "Turn difficult study topics into interactive web games",
+   "Test algorithms and logic in custom game environments",
+   "Play community-made educational games on GameHub"
+  ],
+  "steps": [
+   "Ensure you have Node.js 20.10 or later and Python 3.10 or later installed.",
+   "Tell your AI coding assistant what topic or concept you want to turn into a game.",
+   "Run the local server command to test and play your newly generated game in the browser."
+  ],
+  "repo": "HKUDS/Game-Anything",
+  "at": "2026-12-07",
+  "source": "trending"
+ },
+ "sol1560/Captae": {
+  "cat": "local",
+  "kind": "Desktop media downloader",
+  "what": "A local media downloader and manager for macOS, Windows, and Linux that handles videos, audio streams, and web pages.",
+  "why": "It lets you easily archive media, transcribe audio locally using Whisper, and feed video transcripts into AI assistants without sending private data to cloud services.",
+  "level": "easy",
+  "start": "Download the latest version for your operating system from the GitHub Releases page and open the installer.",
+  "caution": "Using features that proxy logins through third-party platforms like Tencent Yuanbao may risk your account or violate their terms of service. The app is licensed under the AGPL-3.0.",
+  "alts": [
+   "yt-dlp/yt-dlp",
+   "open-webui/open-webui",
+   "janhq/jan"
+  ],
+  "packages": [],
+  "plain": "A desktop app that downloads videos, saves web pages, and lets AI assistants search through your downloaded video subtitles locally.",
+  "tags": [
+   "media",
+   "knowledge",
+   "private"
+  ],
+  "useFor": [
+   "Download videos from YouTube and other sites",
+   "Transcribe audio and video locally without uploading files",
+   "Search through downloaded video subtitles and transcripts"
+  ],
+  "steps": [
+   "Download and install Captae for macOS, Windows, or Linux from the releases page.",
+   "Open the app and paste a media link or use the browser extension to download videos.",
+   "Access your media library to view transcripts, search subtitles, or connect it to an AI assistant."
+  ],
+  "repo": "sol1560/Captae",
+  "at": "2026-12-07",
+  "source": "trending"
+ },
+ "EL4CTEO/rust-blender-mcp": {
+  "cat": "harness",
+  "kind": "Blender MCP server",
+  "what": "A fast Rust-based bridge that connects Claude and other coding assistants directly to Blender for 3D modeling and rendering tasks.",
+  "why": "It lets you control Blender using natural language instructions while avoiding the slow execution speeds of typical Python-based bridge scripts. Reach for it when you want an AI assistant to build 3D assets, apply materials, or manage scenes inside Blender.",
+  "level": "setup",
+  "start": "npm install -g @el4cteo/rust-blender-mcp",
+  "caution": "Requires Blender 4.2 or newer installed locally. Using consumer subscription logins incorrectly with external tools may risk your account.",
+  "alts": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "packages": [
+   "rust-blender-mcp",
+   "@el4cteo/rust-blender-mcp"
+  ],
+  "plain": "A fast add-on that lets an AI assistant control Blender to create and edit 3D models.",
+  "tags": [
+   "code",
+   "media",
+   "supercharge"
+  ],
+  "useFor": [
+   "Build 3D models using text instructions",
+   "Automate rendering and scene setups",
+   "Inspect and modify mesh data with an assistant"
+  ],
+  "steps": [
+   "Install the package using `npm install -g @el4cteo/rust-blender-mcp` or cargo.",
+   "Run `rust-blender-mcp install` to add the extension to Blender.",
+   "Add the server to your assistant configuration using `claude mcp add --scope user blender -- rust-blender-mcp`.",
+   "Open Blender and start interacting with your scene through your assistant."
+  ],
+  "repo": "EL4CTEO/rust-blender-mcp",
+  "at": "2026-12-07",
+  "source": "trending"
+ },
+ "sidharthrajaram/walle": {
+  "cat": "harness",
+  "kind": "coding agent cleaner",
+  "what": "Cleans up large leftover files, snapshots, and temporary data generated by coding assistants like Claude Code and Codex.",
+  "why": "Coding agents can silently fill up your hard drive with dozens of gigabytes of temporary files and git snapshots every week. Use this tool to automatically scan for and safely remove agent clutter without deleting active work.",
+  "level": "easy",
+  "start": "curl -fsSL https://raw.githubusercontent.com/sidharthrajaram/walle/main/install.sh | bash",
+  "caution": "Requires macOS 13+ and relies on your personal Claude Code or Codex setup.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex"
+  ],
+  "packages": [],
+  "plain": "A menu bar app that finds and deletes the junk files left behind by coding assistants.",
+  "tags": [
+   "automate",
+   "code",
+   "private"
+  ],
+  "useFor": [
+   "Clean up temporary agent files",
+   "Monitor disk space in the menu bar",
+   "Prevent coding assistants from filling your disk"
+  ],
+  "steps": [
+   "Open your terminal app.",
+   "Paste the installation command and press enter.",
+   "Run `walle review` to check what can be cleaned up."
+  ],
+  "repo": "sidharthrajaram/walle",
+  "at": "2026-12-07",
+  "source": "trending"
+ },
+ "liebridunin1973/meshmuse": {
+  "cat": "coding",
+  "kind": "Blender AI Assistant",
+  "what": "An AI assistant and MCP bridge that lives inside Blender, letting you build 3D objects, materials, and lighting using natural language.",
+  "why": "It automates repetitive 3D modeling tasks and speeds up scene blockouts through natural language commands inside Blender. Use it when you want to prototype scenes or generate props without clicking through menus.",
+  "level": "setup",
+  "start": "Download meshmuse.zip from Releases, go to Edit -> Preferences -> Get Extensions -> menu -> Install from Disk in Blender, enable the extension, and open the Muse tab in the 3D Viewport sidebar.",
+  "caution": "Targets Windows x64 with Blender 4.2 or later. If you use consumer cloud subscription logins as an API, it may break the provider's terms and risk your account.",
+  "alts": [],
+  "packages": [],
+  "plain": "An extension for Blender that lets you build 3D scenes by chatting with an assistant.",
+  "tags": [
+   "code",
+   "media",
+   "private"
+  ],
+  "useFor": [
+   "Generate 3D objects and scenes from text descriptions",
+   "Create and adjust materials and lighting automatically",
+   "Connect external AI apps to edit Blender scenes"
+  ],
+  "steps": [
+   "Download the meshmuse.zip file from the project releases page.",
+   "Open Blender and navigate to Edit, Preferences, Get Extensions, then Install from Disk to select the ZIP file.",
+   "Enable the Meshmuse extension and open the Muse tab in the 3D Viewport sidebar by pressing N.",
+   "Configure your model provider in the add-on preferences and type your first scene request in the chat tab."
+  ],
+  "repo": "liebridunin1973/meshmuse",
+  "at": "2026-12-07",
+  "source": "trending"
+ },
+ "wiseaser/qwen4-35b-on-8gb-vram-80toks": {
+  "cat": "local",
+  "kind": "Benchmark & Config",
+  "what": "Benchmarks and optimal configuration settings for running a 35-billion parameter AI model locally on an 8GB graphics card.",
+  "why": "Helps users run large language models on modest consumer hardware by providing exact command-line settings and performance metrics.",
+  "level": "setup",
+  "start": "strata.exe --pack <STRATA_HOME>\\model\\pack-trunk40 --native <STRATA_HOME>\\model\\qwen4-trunk40.gguf --ple-gguf <MODEL_DIR>\\Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf --expert-profile <STRATA_HOME>\\model\\expert-profile.bin --expert-cache auto --ple-io mmap --gpu 0 --kv int8 --max-context 131072 --kv-grow --mtp <STRATA_HOME>\\model\\mtp-rt-iq4nl --spec 2 --vram-reserve-mib 384 --prefill auto",
+  "caution": "Pushed over 4 months ago. Relies on specific hardware limits and a dedicated server environment with no background load to achieve these speeds.",
+  "alts": [],
+  "packages": [],
+  "plain": "Shows how to run a large artificial intelligence model on an 8-gigabyte graphics card using specific settings.",
+  "tags": [
+   "private",
+   "code"
+  ],
+  "useFor": [
+   "Run large language models locally on limited hardware",
+   "Configure inference speed parameters for graphics cards"
+  ],
+  "steps": [
+   "Ensure you have an NVIDIA graphics card with 8GB of memory and the Strata engine installed.",
+   "Download the required model files and expert profiles.",
+   "Run the provided command with your file paths to start the local server."
+  ],
+  "repo": "wiseaser/qwen4-35b-on-8gb-vram-80toks",
+  "at": "2026-12-07",
+  "source": "trending"
+ },
+ "magicapple123/workbuddy-shift": {
+  "cat": "coding",
+  "kind": "account and session manager",
+  "what": "Manage multiple WorkBuddy and CodeBuddy coding accounts, sync sessions across them, and track token usage from a single desktop app.",
+  "why": "Useful when you juggle multiple AI coding assistant accounts and need to switch between them, avoid quota limits, and track usage.",
+  "level": "easy",
+  "start": "npm i -g workbuddy-shift",
+  "caution": "Third-party unofficial tool; shares and reuses proprietary consumer subscription accounts which might risk violating provider terms.",
+  "alts": [],
+  "packages": [
+   "workbuddy-shift"
+  ],
+  "plain": "An app to switch between multiple AI coding accounts, sync chats, and check usage limits.",
+  "tags": [
+   "code",
+   "save",
+   "knowledge"
+  ],
+  "useFor": [
+   "Switch between multiple AI coding accounts instantly",
+   "Sync and copy chat sessions across different accounts",
+   "Track token consumption, credit expiry, and usage stats"
+  ],
+  "steps": [
+   "Install the tool using npm or download the desktop application from the releases page.",
+   "Run `workbuddy-shift` in your terminal to start the local service and open the browser interface.",
+   "Log in with OAuth or import an existing account backup to start managing your sessions."
+  ],
+  "repo": "magicapple123/workbuddy-shift",
+  "at": "2026-12-07",
+  "source": "trending"
  }
 }

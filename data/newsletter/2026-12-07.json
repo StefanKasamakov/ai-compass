@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-07",
+ "subject": "ChatGPT expands proactive agents and GitHub Copilot adds 17 MCP connectors",
+ "intro": "This week saw major workflow expansions with OpenAI bringing proactive agents to all ChatGPT Plus users and GitHub adding 17 new MCP connectors to Copilot. Developers also gained new coding agents like Mistral Vibe and managed agent deployment options on AWS.",
+ "sections": [
+  {
+   "title": "Top stories",
+   "items": [
+    {
+     "title": "Bringing dots to more people in ChatGPT",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+     "blurb": "OpenAI expanded access to its dots proactive assistant to all ChatGPT Plus subscribers globally. Plus users can now deploy automated agents across their daily personal and work applications.",
+     "meta": "OpenAI"
+    },
+    {
+     "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+     "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+     "blurb": "GitHub Copilot added 17 official MCP connectors, enabling developers to connect services like Azure DevOps, Trello, and Cypress directly to the assistant.",
+     "meta": "GitHub"
+    },
+    {
+     "title": "Mistral Vibe: The coding agent for chonky codebases",
+     "url": "https://mistral.ai/products/vibe/",
+     "blurb": "Mistral introduced Vibe, an autonomous coding agent specifically optimized for analyzing and modifying large codebases.",
+     "meta": "Hacker News"
+    },
+    {
+     "title": "New ways to build with Claude on AWS",
+     "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+     "blurb": "Anthropic launched Claude Managed Agents on Amazon Bedrock and AWS AI Factories for hosting autonomous agents on AWS. Enterprise users can build and manage Claude agents under their existing AWS cloud infrastructure.",
+     "meta": "Anthropic"
+    },
+    {
+     "title": "Ash: a leading Physical AI model built for the edge",
+     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+     "blurb": "Hugging Face released Ash, an open physical AI foundation model designed to run directly on edge devices.",
+     "meta": "Hugging Face"
+    }
+   ]
+  },
+  {
+   "title": "Model moves",
+   "items": [
+    {
+     "title": "GLM 5.4",
+     "url": "https://whichaimap.com/models.html#m-glm",
+     "blurb": "Strongest open-weight model for coding. Needs a server with several graphics cards.",
+     "meta": "$1.4 / $4.4 per 1M tokens"
+    }
+   ]
+  },
+  {
+   "title": "New repos worth a look",
+   "items": [
+    {
+     "title": "clipy-recorder/clipy",
+     "url": "https://whichaimap.com/explore.html#clipy-recorder/clipy",
+     "blurb": "An open-source screen recorder that converts screen takes, YouTube links, and Loom videos into structured context for AI agents.",
+     "meta": "AI screen recorder plugin"
+    },
+    {
+     "title": "jackson-cmd/risk-aware-trading-agents",
+     "url": "https://whichaimap.com/explore.html#jackson-cmd/risk-aware-trading-agents",
+     "blurb": "Risk-Aware Trading Agents is a benchmark, backtesting suite, and paper-trading toolkit for testing AI stock trading strategies without look-ahead bias. Heads-up: Financial backtests show past potential rather than future performance, and live or paper trading carries financial risk.",
+     "meta": "AI trading benchmark"
+    },
+    {
+     "title": "Enzoo404/gravitybox",
+     "url": "https://whichaimap.com/explore.html#Enzoo404/gravitybox",
+     "blurb": "GravityBox is a local desktop companion for Google Antigravity that adds an in-editor toolbar, tracks usage quotas, and manages accounts. Heads-up: Switching between multiple consumer accounts to manage usage quotas may violate provider terms of service and risk account restriction.",
+     "meta": "Antigravity quota and HUD companion"
+    },
+    {
+     "title": "shifulegend/claude-ready",
+     "url": "https://whichaimap.com/explore.html#shifulegend/claude-ready",
+     "blurb": "A custom skill for Claude Code that audits your project and generates optimized configuration files, rule sets, and file permissions.",
+     "meta": "Claude Code setup skill"
+    },
+    {
+     "title": "Chromadera/nib",
+     "url": "https://whichaimap.com/explore.html#Chromadera/nib",
+     "blurb": "Nib is a native C++ and HIP inference engine built specifically for AMD RDNA3 and RDNA4 graphics cards. Heads-up: Requires specific AMD graphics cards (RDNA3 or RDNA4) and manual compilation from source.",
+     "meta": "AMD inference engine"
+    },
+    {
+     "title": "jackson-cmd/zeus-options-terminal",
+     "url": "https://whichaimap.com/explore.html#jackson-cmd/zeus-options-terminal",
+     "blurb": "An all-in-one options trading terminal that runs locally on your computer. Heads-up: Financial risk disclaimer: trading options involves significant risk of loss. Software is provided for educational and informational purposes under a non-commercial license.",
+     "meta": "Options Trading Terminal"
+    }
+   ]
+  },
+  {
+   "title": "Rising on GitHub this week",
+   "items": [
+    {
+     "title": "stablyai/orca",
+     "url": "https://github.com/stablyai/orca",
+     "blurb": "An agent development environment designed for running and managing multiple parallel coding agents across isolated git worktrees.",
+     "meta": "+16k stars this week"
+    },
+    {
+     "title": "morluto/rea",
+     "url": "https://github.com/morluto/rea",
+     "blurb": "Reverse engineer apps, binaries, and websites with AI agents.",
+     "meta": "+8k stars this week"
+    },
+    {
+     "title": "pingdotgg/t3code",
+     "url": "https://github.com/pingdotgg/t3code",
+     "blurb": "An open-source desktop, web, and mobile control surface that lets you remotely manage coding agents running on your machine.",
+     "meta": "+7k stars this week"
+    },
+    {
+     "title": "elementalsouls/Claude-BugHunter",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "blurb": "A skill and command bundle that adds bug bounty workflows, vulnerability patterns, and external red-team techniques to coding assistants.",
+     "meta": "+6k stars this week"
+    },
+    {
+     "title": "mattpocock/skills",
+     "url": "https://github.com/mattpocock/skills",
+     "blurb": "A collection of engineering skills and workflows that plug into AI coding agents like Claude Code and Codex.",
+     "meta": "+6k stars this week"
+    }
+   ]
+  },
+  {
+   "title": "Most installed this month",
+   "items": [
+    {
+     "title": "modelcontextprotocol/python-sdk",
+     "url": "https://whichaimap.com/explore.html#modelcontextprotocol/python-sdk",
+     "blurb": "The official Python SDK for building Model Context Protocol servers and clients.",
+     "meta": "352.7M installs (npm + PyPI, 30 days)"
+    },
+    {
+     "title": "vercel/ai",
+     "url": "https://whichaimap.com/explore.html#vercel/ai",
+     "blurb": "The AI SDK is Vercel's free TypeScript library for adding AI to web apps. It gives one API across OpenAI, Anthropic, Google and others, plus UI hooks for building chat interfaces in React, Next.js, Svelte and Vue.",
+     "meta": "193.9M installs (npm + PyPI, 30 days)"
+    },
+    {
+     "title": "modelcontextprotocol/typescript-sdk",
+     "url": "https://whichaimap.com/explore.html#modelcontextprotocol/typescript-sdk",
+     "blurb": "Official TypeScript SDK for building Model Context Protocol servers and clients across Node.js, Bun, and Deno.",
+     "meta": "140.8M installs (npm + PyPI, 30 days)"
+    }
+   ]
+  }
+ ],
+ "by": "gemini"
+}
