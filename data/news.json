@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-07T20:41:46.630Z",
+ "updated": "2026-12-08T02:13:48.181Z",
  "items": [
+  {
+   "source": "Simon Willison",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "date": "2026-12-07T23:57:32.000Z",
+   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display ",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "date": "2026-12-07T21:46:56.000Z",
+   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano m",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://img.youtube.com/vi/Zru_YHvgCFM/maxresdefault.jpg"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Claude Code v2.1.339",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "date": "2026-12-07T21:23:46Z",
+   "summary": "New release of Claude Code.",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/3d021634f4ce7775d050717559e65cb1fa8d3a563abc9e113a28a3d4dc4d0e2f/anthropics/claude-code/releases/tag/v2.1.339"
+  },
   {
    "source": "GitHub release",
    "title": "Gemini CLI v0.72.1",
@@ -12,6 +46,18 @@
    "ai": false,
    "audience": "dev",
    "image": "https://opengraph.githubassets.com/a2b7a79314c61125d3cc4f19446f64a62dea1e580fa40b38656447aaf4bbcb78/google-gemini/gemini-cli/releases/tag/v0.72.1"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "datasette-llm 0.3a0",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "date": "2026-12-07T07:03:41.000Z",
+   "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . I",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "audience": "dev",
+   "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp"
   },
   {
    "source": "Simon Willison",
@@ -2059,59 +2105,6 @@
    "ai": false,
    "audience": "dev",
    "image": "https://latent.space/og/card/post/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/f8e51dd638504d7f5c621226c8a155ca94849fa49ed6a1d5ff9e8b82b0176ea9.png"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "llm-gemini 0.38.1",
-   "url": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-   "date": "2026-11-20T03:01:57.000Z",
-   "summary": "The llm-gemini CLI tool updated with support for extra reasoning depth settings across Google's Gemini 4 family of models.",
-   "tags": [
-    "models",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://static.simonwillison.net/static/2026/gemini-4-xhigh-pelicans.webp"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "Token fraud is here and it’s BAD (YouTube)",
-   "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-   "date": "2026-11-20T02:49:57.000Z",
-   "summary": "Token fraud is here and it’s BAD (YouTube) Claire Vo runs ChatPRD , an AI platform that helps product managers \"turn an idea into a spec\". The product has been live since the GPT-4 era, and Claire has been building it in public for much of that time. In this YouTube video (see also the accompanying Twitter post ) Claire describes the flood of token fraud she has seen from groups abusing the produc",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "GitHub release",
-   "title": "Codex CLI rust-v0.171.0",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
-   "date": "2026-11-20T00:44:47Z",
-   "summary": "New release of Codex CLI.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/073a65751744d9bcb748b6930fec8f225ffd3daef997fc2da7cc378b7fe32f3d/openai/codex/releases/tag/rust-v0.171.0"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-   "url": "https://huggingface.co/blog/inkling2mini",
-   "date": "2026-11-20T00:00:00.000Z",
-   "summary": "Inkling 2 Mini, a compact open-weights model designed for high performance on local hardware, is now available on Hugging Face.",
-   "tags": [
-    "models",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png"
   }
  ]
 }

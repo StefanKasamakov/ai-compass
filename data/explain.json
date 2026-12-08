@@ -28356,5 +28356,110 @@
   "repo": "magicapple123/workbuddy-shift",
   "at": "2026-12-07",
   "source": "trending"
+ },
+ "oil-oil/oil-slide": {
+  "cat": "harness",
+  "kind": "AI presentation generator skill",
+  "what": "Oil Slide is an AI agent skill that designs presentation decks as images and converts them into editable HTML and PowerPoint files.",
+  "why": "Standard AI presentation tools often output rigid templates or static images. Reach for this tool when you need custom visual designs that can still be edited in PowerPoint.",
+  "level": "setup",
+  "start": "npx skills add oil-oil/oil-slide",
+  "caution": "Uses a paid credit system for image generation beyond 100 free starter credits, though you can configure it to use your agent's own image generator.",
+  "alts": [
+   "alchaincyf/huashu-design",
+   "cathrynlavery/diagram-design",
+   "fatihaydost/brand-identity-skill"
+  ],
+  "packages": [
+   "python-pptx",
+   "pillow",
+   "playwright"
+  ],
+  "plain": "An AI tool that designs presentation slides as graphics and turns them into editable slide decks.",
+  "tags": [
+   "docs",
+   "media",
+   "supercharge"
+  ],
+  "useFor": [
+   "Generate presentation slides from simple text prompts",
+   "Export slide decks to editable PowerPoint and HTML files",
+   "Create multi-page image carousels for social media"
+  ],
+  "steps": [
+   "Install the skill using `npx skills add oil-oil/oil-slide`.",
+   "Install Python dependencies with `pip install python-pptx pillow playwright`.",
+   "Prompt your AI assistant with your topic to generate full presentation decks."
+  ],
+  "repo": "oil-oil/oil-slide",
+  "at": "2026-12-08",
+  "source": "trending"
+ },
+ "f/family-migration-story": {
+  "cat": "harness",
+  "kind": "Claude Code skill",
+  "what": "A Claude Code skill that converts family tree files into a researched historical report and a Turkish-narrated migration map video.",
+  "why": "Researching ancestral locations across historical archives and rendering synchronized map videos manually takes days. Reach for this tool to automatically look up records, grade findings, write historical reports, and animate map timelines from genealogy files.",
+  "level": "setup",
+  "start": "claude plugin marketplace add f/family-migration-story",
+  "caution": "Requires Node.js 20+, Python 3.10+, and ffmpeg installed. Downloads roughly 5 GB of speech models and rendering tools on first run.",
+  "alts": [
+   "anthropics/claude-code",
+   "addyosmani/agent-skills"
+  ],
+  "packages": [],
+  "plain": "Turns your family tree into a detailed written report and a spoken map video showing where your ancestors lived.",
+  "tags": [
+   "research",
+   "media",
+   "knowledge"
+  ],
+  "useFor": [
+   "Generate narrated family migration map videos",
+   "Create historical family ancestry reports",
+   "Parse Turkish e-Devlet family tree documents"
+  ],
+  "steps": [
+   "Add the skill to Claude Code using `claude plugin marketplace add f/family-migration-story`",
+   "Install the plugin using `claude plugin install family-migration-story@family-migration-story`",
+   "Drag your family tree PDF or GEDCOM file into your session and ask for a report or video"
+  ],
+  "repo": "f/family-migration-story",
+  "at": "2026-12-08",
+  "source": "trending"
+ },
+ "dialectmaterial/extensa": {
+  "cat": "local",
+  "kind": "Local inference engine",
+  "what": "A native C++ and CUDA inference engine built to run large language models fast on consumer graphics cards with limited memory.",
+  "why": "Large models normally require enterprise graphics cards or run slowly when offloaded to system CPUs. Reach for Extensa when you want to run big models on an everyday laptop GPU at fast generation speeds.",
+  "level": "setup",
+  "start": "python3 configure.py --models=qwen4_moe",
+  "caution": "Requires Linux, CUDA 13+, C++20 build tools, and modern NVIDIA GPUs for optimal performance.",
+  "alts": [
+   "ggml-org/llama.cpp",
+   "ollama/ollama",
+   "vllm-project/vllm"
+  ],
+  "packages": [],
+  "plain": "Runs large artificial intelligence models smoothly on standard laptop graphics cards [GPUs] without using lots of memory.",
+  "tags": [
+   "private",
+   "save",
+   "code"
+  ],
+  "useFor": [
+   "Run large AI models locally on consumer laptop graphics cards",
+   "Host an OpenAI-compatible text generation server on your computer",
+   "Generate structured JSON data using local AI models"
+  ],
+  "steps": [
+   "Build the engine by running `python3 configure.py --models=qwen4_moe` and `ninja`.",
+   "Download supported model weights from Hugging Face.",
+   "Start the local server using `./build/extensa serve ~/.local/share/models/qwen4-35b-a3b-nvfp4`."
+  ],
+  "repo": "dialectmaterial/extensa",
+  "at": "2026-12-08",
+  "source": "trending"
  }
 }
