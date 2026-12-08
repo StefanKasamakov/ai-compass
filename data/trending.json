@@ -1,50 +1,55 @@
 {
- "updated": "2026-12-08T02:13:48.181Z",
+ "updated": "2026-12-08T15:53:55.194Z",
  "items": [
   {
-   "repo": "oil-oil/oil-slide",
-   "stars": 271,
-   "desc": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
-   "created": "2026-11-27T17:43:54Z",
+   "repo": "Infisical/infisical",
+   "stars": 33321,
+   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "created": "2022-08-05T13:50:00Z",
    "topics": [
-    "agent-skills",
-    "ai-design",
-    "ai-presentation",
-    "ai-slides"
+    "acme",
+    "agents",
+    "ai-agents",
+    "certificate-management"
    ],
-   "lang": "Python",
+   "lang": "TypeScript",
    "sources": [
-    "new on GitHub"
+    "GitHub Trending (weekly)"
    ]
   },
   {
-   "repo": "f/family-migration-story",
-   "stars": 270,
-   "desc": "Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i",
-   "created": "2026-11-26T14:00:19Z",
+   "repo": "weavon/weavon",
+   "stars": 922,
+   "desc": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
+   "created": "2026-11-09T20:51:25Z",
    "topics": [
-    "claude-code",
-    "claude-skills",
-    "family-history",
-    "genealogy"
+    "better-pandoc",
+    "citeproc",
+    "document-converter",
+    "docx"
    ],
-   "lang": "Python",
+   "lang": "Rust",
    "sources": [
-    "new on GitHub"
-   ]
+    "new on GitHub",
+    "Show HN"
+   ],
+   "hn": {
+    "points": 350,
+    "url": "https://news.ycombinator.com/item?id=50762625"
+   }
   },
   {
-   "repo": "dialectmaterial/extensa",
-   "stars": 135,
-   "desc": "Run a 35B model at 125+ tok/s on an 8 GB laptop GPU with 128K context.",
-   "created": "2026-12-04T14:53:03Z",
+   "repo": "yapengl490-cmd/order-policy-assistant",
+   "stars": 110,
+   "desc": "面向买家与商家的只读订单和售后核查助手：核对退款金额、匹配适用政策，并为金额变化提供可追溯依据。",
+   "created": "2026-11-19T08:03:34Z",
    "topics": [
-    "avx-vnni",
-    "blackwell",
-    "cpp20",
-    "cuda"
+    "ai-agent",
+    "customer-support",
+    "docker",
+    "ecommerce"
    ],
-   "lang": "C++",
+   "lang": "Python",
    "sources": [
     "new on GitHub"
    ]
