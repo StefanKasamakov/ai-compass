@@ -28461,5 +28461,133 @@
   "repo": "dialectmaterial/extensa",
   "at": "2026-12-08",
   "source": "trending"
+ },
+ "Moh4696/inkworks-skill": {
+  "cat": "harness",
+  "kind": "3D engineering explainers",
+  "what": "Inkworks is an agent skill that creates interactive 3D how-it-works pages styled like engineering drawings.",
+  "why": "Explaining complex mechanical systems is hard with static images or videos. Use this when you want your coding assistant to build interactive 3D pages for engines, pumps, and other machines.",
+  "level": "setup",
+  "start": "npx skills add Moh4696/inkworks-skill",
+  "caution": "",
+  "alts": [
+   "Moh4696/cinematic-skill"
+  ],
+  "packages": [],
+  "plain": "Teaches your coding assistant [coding & personal agents] how to build interactive 3D engineering diagrams you can explore in a browser.",
+  "tags": [
+   "code",
+   "docs",
+   "media"
+  ],
+  "useFor": [
+   "Build interactive 3D explanations of mechanical systems",
+   "Generate engineering-style technical drawings with animations",
+   "Create explainer pages with scrubbable cycle charts"
+  ],
+  "steps": [
+   "Install the skill into your coding assistant using the terminal command `npx skills add Moh4696/inkworks-skill`.",
+   "Start a new agent session and ask it to create an interactive 3D page for a machine like an engine or pump.",
+   "Run the local preview server to test and explore the generated engineering drawing page."
+  ],
+  "repo": "Moh4696/inkworks-skill",
+  "at": "2026-12-08",
+  "source": "trending"
+ },
+ "Mingo07-dev/Clean_your_phone": {
+  "cat": "coding",
+  "kind": "Phone cleaning agent",
+  "what": "A tool that guides you through safely identifying and removing unwanted apps and security risks from Android and iPhones.",
+  "why": "Phone manufacturers often pre-install apps that consume data or show ads; this tool helps you remove them safely without technical knowledge by walking you through a cleanup step-by-step.",
+  "level": "setup",
+  "start": "/plugin marketplace add Mingo07-dev/Clean_your_phone",
+  "caution": "While the tool uses reversible commands, modifying system apps can occasionally cause unexpected behavior on some devices; always backup your data first.",
+  "alts": [
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "This tool helps you safely remove unwanted phone apps by asking what you use and explaining the risks.",
+  "tags": [
+   "private",
+   "automate",
+   "code"
+  ],
+  "useFor": [
+   "Remove unwanted manufacturer apps",
+   "Identify hidden security risks",
+   "Cleanup old phone files"
+  ],
+  "steps": [
+   "Install the skill into your Claude Code assistant using the marketplace command.",
+   "Connect your phone to your computer with a USB cable.",
+   "Ask the assistant to help clean your specific phone model to start the guided interview."
+  ],
+  "repo": "Mingo07-dev/Clean_your_phone",
+  "at": "2026-12-08",
+  "source": "trending"
+ },
+ "yapengl490-cmd/order-policy-assistant": {
+  "cat": "builders",
+  "kind": "Order policy assistant",
+  "what": "Read-only order and after-sales check assistant for buyers and merchants that verifies refund amounts and matches applicable policies.",
+  "why": "Helps ecommerce buyers and merchants check refund amounts, return eligibility, and policy rules with traceable citations and automated rule validation.",
+  "level": "setup",
+  "start": "python3 demo.py prepare\npython3 demo.py up\npython3 demo.py check",
+  "caution": "Requires Docker and Docker Compose. Pushed over 4 months ago.",
+  "alts": [],
+  "packages": [],
+  "plain": "Checks order refunds and return rules using local records and policy documents.",
+  "tags": [
+   "knowledge",
+   "automate"
+  ],
+  "useFor": [
+   "Check order refund amounts and return eligibility",
+   "Match customer support questions to specific policy clauses",
+   "Analyze sales and refund discrepancies with traceable evidence"
+  ],
+  "steps": [
+   "Run the prepare command in your terminal to generate local credentials.",
+   "Start the application and database using Docker Compose.",
+   "Run the check command to verify business and interface rules.",
+   "Open the web interface in your browser to view the dashboard."
+  ],
+  "repo": "yapengl490-cmd/order-policy-assistant",
+  "at": "2026-12-08",
+  "source": "trending"
+ },
+ "chenwainuo/qwen4_fast": {
+  "cat": "local",
+  "kind": "fast local engine",
+  "what": "Fast native CUDA and Apple Silicon Metal engine for running the Qwen4-35B-A3B model locally.",
+  "why": "Provides rapid text generation speeds locally on consumer graphics cards and Apple hardware. Reach for this when you want high-performance open-weight model execution without relying on external cloud providers.",
+  "level": "easy",
+  "start": "curl -fsSL https://raw.githubusercontent.com/chenwainuo/qwen4_fast/main/install.sh | bash",
+  "caution": "Requires significant hardware resources like a dedicated graphics card with ample VRAM or a compatible Mac to run locally.",
+  "alts": [
+   "ollama/ollama",
+   "vllm-project/vllm",
+   "ggerganov/llama.cpp"
+  ],
+  "packages": [],
+  "plain": "Runs powerful artificial intelligence models right on your own computer [runs on your own server] at high speeds.",
+  "tags": [
+   "private",
+   "code",
+   "knowledge"
+  ],
+  "useFor": [
+   "Run large language models locally",
+   "Speed up local code generation",
+   "Chat with AI without internet access"
+  ],
+  "steps": [
+   "Open your terminal application.",
+   "Run the installation command for your operating system.",
+   "Launch the local daemon or chat interface."
+  ],
+  "repo": "chenwainuo/qwen4_fast",
+  "at": "2026-12-08",
+  "source": "trending"
  }
 }

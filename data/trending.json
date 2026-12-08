@@ -1,46 +1,41 @@
 {
- "updated": "2026-12-08T15:53:55.194Z",
+ "updated": "2026-12-08T18:41:03.570Z",
  "items": [
   {
-   "repo": "Infisical/infisical",
-   "stars": 33321,
-   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "created": "2022-08-05T13:50:00Z",
+   "repo": "Moh4696/inkworks-skill",
+   "stars": 921,
+   "desc": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+   "created": "2026-11-25T09:26:33Z",
    "topics": [
-    "acme",
-    "agents",
-    "ai-agents",
-    "certificate-management"
+    "3d",
+    "agent-skills",
+    "claude-code",
+    "education"
    ],
-   "lang": "TypeScript",
+   "lang": "JavaScript",
    "sources": [
-    "GitHub Trending (weekly)"
+    "new on GitHub"
    ]
   },
   {
-   "repo": "weavon/weavon",
-   "stars": 922,
-   "desc": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
-   "created": "2026-11-09T20:51:25Z",
+   "repo": "Mingo07-dev/Clean_your_phone",
+   "stars": 237,
+   "desc": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
+   "created": "2026-11-29T22:06:05Z",
    "topics": [
-    "better-pandoc",
-    "citeproc",
-    "document-converter",
-    "docx"
+    "adb",
+    "adware",
+    "agent-skills",
+    "android"
    ],
-   "lang": "Rust",
+   "lang": "Shell",
    "sources": [
-    "new on GitHub",
-    "Show HN"
-   ],
-   "hn": {
-    "points": 350,
-    "url": "https://news.ycombinator.com/item?id=50762625"
-   }
+    "new on GitHub"
+   ]
   },
   {
    "repo": "yapengl490-cmd/order-policy-assistant",
-   "stars": 110,
+   "stars": 113,
    "desc": "面向买家与商家的只读订单和售后核查助手：核对退款金额、匹配适用政策，并为金额变化提供可追溯依据。",
    "created": "2026-11-19T08:03:34Z",
    "topics": [
@@ -50,6 +45,22 @@
     "ecommerce"
    ],
    "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "chenwainuo/qwen4_fast",
+   "stars": 64,
+   "desc": "Fast native CUDA & Apple Silicon Metal engine for Qwen4-35B-A3B (1,480 tok/s on RTX 5090, 69.8 tok/s on 16GB Mac) — 1-line install with OpenCode",
+   "created": "2026-12-06T22:40:31Z",
+   "topics": [
+    "apple-silicon",
+    "cuda",
+    "dflash2",
+    "llm-inference"
+   ],
+   "lang": "Cuda",
    "sources": [
     "new on GitHub"
    ]
