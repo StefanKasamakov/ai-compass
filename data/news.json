@@ -1,6 +1,109 @@
 {
- "updated": "2026-12-08T18:41:03.570Z",
+ "updated": "2026-12-09T11:36:37.458Z",
  "items": [
+  {
+   "source": "GitHub release",
+   "title": "Codex CLI rust-v0.175.0",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+   "date": "2026-12-09T01:53:45Z",
+   "summary": "OpenAI updated its Codex command-line interface tool to version rust-v0.175.0.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/3e9652b7c793444d3376bb6f8a3fea187a3eb919f63673f69443186994580d49/openai/codex/releases/tag/rust-v0.175.0"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Gemini CLI v0.73.0",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+   "date": "2026-12-08T22:45:44Z",
+   "summary": "Google released version 0.73.0 of the Gemini CLI development tool.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/17d9869c052f1ad82343e930d017b3b68a0ccb578ad56bc938985b8fa41e8b05/google-gemini/gemini-cli/releases/tag/v0.73.0"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "Earshot: speech to text that stays on your device",
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "date": "2026-12-08T22:38:00.000Z",
+   "summary": "Earshot enables local, real-time speech recognition in web browsers using a 4-bit quantized Cohere model compiled to WebAssembly.",
+   "tags": [
+    "models",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "GitHub release",
+   "title": "Claude Code v2.1.340",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+   "date": "2026-12-08T22:05:51Z",
+   "summary": "Anthropic released Claude Code v2.1.340, updating its terminal-based coding assistant.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/2dd9a837df24ae4751eac8dfcb37990f972e3a0ad722103c3e3e425e389202a8/anthropics/claude-code/releases/tag/v2.1.340"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "url": "https://huggingface.co/blog/allenai/specter3",
+   "date": "2026-12-08T20:06:21.000Z",
+   "summary": "Hugging Face released SPECTER3, an embedding model specialized for scientific document search and patent retrieval.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "Quoting Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "date": "2026-12-08T19:17:25.000Z",
+   "summary": "Anthropic updated its usage policy to explicitly ban using Claude models to attack cryptographic algorithms.",
+   "tags": [
+    "safety",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Hacker News",
+   "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "date": "2026-12-08T17:19:39Z",
+   "discuss": "https://news.ycombinator.com/item?id=50811208",
+   "summary": "Anthropic updated its Usage Policy to prohibit using Claude models for cryptanalysis and breaking cryptographic safeguards.",
+   "tags": [
+    "safety",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&h=1260&fit=crop"
+  },
   {
    "source": "Google",
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -58,6 +161,20 @@
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi"
   },
   {
+   "source": "DeepMind",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "date": "2026-12-08T14:20:38.000Z",
+   "summary": "Google DeepMind released Nano Banana 3, an image model designed for higher precision image editing and control.",
+   "tags": [
+    "models",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+  },
+  {
    "source": "OpenAI",
    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
@@ -78,6 +195,20 @@
    "big": false,
    "ai": false,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+   "date": "2026-12-08",
+   "title": "Claude Tag is now generally available in Slack",
+   "summary": "Anthropic launched Claude Tag in general availability for Slack, allowing team members to assign tasks to Claude within channel threads.",
+   "tags": [
+    "agents",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og"
   },
   {
    "source": "Anthropic",
@@ -173,6 +304,20 @@
    "ai": false,
    "image": "",
    "viaBrowser": true
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Harness Adapters for All, Now!",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "date": "2026-12-07T00:00:00.000Z",
+   "summary": "Hugging Face introduced harness adapters to allow custom models to run efficiently within standard evaluation suites.",
+   "tags": [
+    "models",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png"
   },
   {
    "source": "Anthropic",
@@ -447,6 +592,22 @@
    "big": false,
    "ai": true,
    "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
+  },
+  {
+   "source": "Latent Space",
+   "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+   "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+   "date": "2026-12-04T04:47:10.000Z",
+   "summary": "Cognition and Baseten reportedly reached multi-billion dollar valuations driven by enterprise demand for AI coding agents and inference infrastructure.",
+   "tags": [
+    "business",
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://latent.space/og/card/post/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/b32c0d961e849d045efb2fec6b17b58e76899c85964531a9b4169d5bfe3ab71d.png"
   },
   {
    "source": "Latent Space",
@@ -1944,146 +2105,6 @@
    "big": false,
    "ai": true,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.width-1300.png"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "date": "2026-11-23T16:59:40.000Z",
-   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w1200-h630-n-nu-rw",
-   "viaBrowser": true
-  },
-  {
-   "source": "Hacker News",
-   "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
-   "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
-   "date": "2026-11-23T13:42:38Z",
-   "discuss": "https://news.ycombinator.com/item?id=50611402",
-   "summary": "NariQ released a high-precision quantization format that fits the Qwen3.8-27B model into a 10 GB footprint for local execution.",
-   "tags": [
-    "models",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nari-labs/Qwen3.8-27B-NariQ-GGUF.png"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Connected intelligence for in-house legal",
-   "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-   "date": "2026-11-23T08:00:00.000Z",
-   "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/40q0vnGDp1zwWuJrVjXtu6/79ebb13b84e11ce1711a27adfd6ffafe/connected-intelligence-for-in-house-legal-cover.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Richpanel helps companies automate 50% of support in 30 days",
-   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-   "date": "2026-11-23T08:00:00.000Z",
-   "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4aVhQ1EicxWg7i6lIkBrLQ/cdabc180f7e5f780dbb43c302e7163d8/richpanel-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-charts 0.1a0",
-   "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
-   "date": "2026-11-23T00:37:20.000Z",
-   "summary": "Release: datasette-charts 0.1a0 I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this is now a full plugin. You can try it out in Datasette Lite here . It looks like this: The new charts plugin works against any table or arbitrary SQL query in Datasette. It defines several dif",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://static.simonwillison.net/static/2026/datasette-charts-0.1a0.webp"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "How to build and maintain an agentic evaluation",
-   "url": "https://huggingface.co/blog/agentic-evals",
-   "date": "2026-11-23T00:00:00.000Z",
-   "summary": "",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://huggingface.co/blog/assets/agentic-evals/thumbnail.png"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-   "date": "2026-11-23",
-   "title": "The enterprise guide to securing coding agents",
-   "summary": "How security and technical leaders can scope and bound coding agent risk: AI-specific risks, Claude Code’s layered defenses, and centrally enforced policy.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents/opengraph-image/og"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/introducing-claude-ship",
-   "date": "2026-11-23",
-   "title": "Introducing Claude Ship",
-   "summary": "Anthropic introduced Claude Ship, an automated agent designed to review, fix, and approve pull requests within developer workflows.",
-   "tags": [
-    "agents",
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/introducing-claude-ship/opengraph-image/og"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-   "date": "2026-11-23",
-   "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-   "summary": "Anthropic's Enterprise Frontier Safeguards are now in beta, offering misuse detection while ensuring no client data is retained.",
-   "tags": [
-    "safety",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "Select Styling Specimens",
-   "url": "https://simonwillison.net/2026/Nov/22/select-styling/",
-   "date": "2026-11-22T19:45:06.000Z",
-   "summary": "Tool: Select Styling Specimens I got frustrated at how HTML boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser After some exper",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://static.simonwillison.net/static/2026/select-firefox-safari-chrome.webp",
-   "viaBrowser": true
-  },
-  {
-   "source": "Hacker News",
-   "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-   "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-   "date": "2026-11-22T16:44:48Z",
-   "discuss": "https://news.ycombinator.com/item?id=50601280",
-   "summary": "OpenAI's GPT-6.2 Astra set new performance records on competitive code golf tasks.",
-   "tags": [
-    "models",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "",
-   "viaBrowser": true
   }
  ]
 }

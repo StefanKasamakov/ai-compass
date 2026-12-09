@@ -28589,5 +28589,179 @@
   "repo": "chenwainuo/qwen4_fast",
   "at": "2026-12-08",
   "source": "trending"
+ },
+ "hindsightai/hindsight": {
+  "cat": "memory",
+  "kind": "agent memory system",
+  "what": "An agent memory system designed to retain, recall, and reflect on information so AI agents learn over time.",
+  "why": "Basic chat history or simple search often misses long-term context. Use this to give your AI persistent memory across conversations.",
+  "level": "setup",
+  "start": "docker run -it --pull always --name hindsight -p 8888:8888 -p 9999:9999 -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY -v hindsight-data:/home/hindsight/.pg0 images.hindsight.ai/hindsight:latest",
+  "caution": "Reusing consumer logins (ChatGPT Plus, Claude Pro, Copilot) as backend providers may violate provider terms and risk your account.",
+  "alts": [
+   "mem0ai/mem0",
+   "letta-ai/letta",
+   "getzep/graphiti"
+  ],
+  "packages": [
+   "hindsight-api",
+   "hindsight-client",
+   "@vectorize-io/hindsight-client",
+   "hindsight-all"
+  ],
+  "plain": "A tool that gives AI assistants long-term memory so they remember facts and learn about you across chats.",
+  "tags": [
+   "knowledge",
+   "supercharge",
+   "apps"
+  ],
+  "useFor": [
+   "Store user facts and conversation history across sessions",
+   "Recall relevant background information during AI agent tasks",
+   "Generate personalized responses using past reflections and stored context"
+  ],
+  "steps": [
+   "Set your model key and launch the memory server using Docker or `pip install hindsight-api`.",
+   "Open the web interface at localhost:9999 or call the backend at port 8888.",
+   "Install `hindsight-client` in Python or Node.js to retain, recall, and query agent memories."
+  ],
+  "repo": "hindsightai/hindsight",
+  "at": "2026-12-09",
+  "source": "trending"
+ },
+ "langbot-app/LangBot": {
+  "cat": "builders",
+  "kind": "Chatbot builder platform",
+  "what": "LangBot is an open-source platform for creating and managing AI messaging bots across services like Discord, Slack, Telegram, and WeChat.",
+  "why": "Connecting AI models to multiple chat apps requires handling complex webhooks, rate limits, and authentication. LangBot solves this by giving you a unified web interface to build, debug, and monitor conversational bots.",
+  "level": "setup",
+  "start": "curl -fsSL https://langbot.app/install.sh | bash",
+  "caution": "Using personal accounts for platforms like WeChat or QQ can trigger account bans. The README also includes a Railway referral link.",
+  "alts": [
+   "langgenius/dify",
+   "n8n-io/n8n",
+   "FlowiseAI/Flowise"
+  ],
+  "packages": [],
+  "plain": "A web dashboard to connect smart assistants to chat apps like Discord, Slack, and Telegram without writing backend code.",
+  "tags": [
+   "connect",
+   "apps",
+   "automate"
+  ],
+  "useFor": [
+   "Connect AI models to Discord, Telegram, Slack, or WeChat",
+   "Bridge Dify or n8n workflows directly into team chats",
+   "Set up customer support bots with visual triggers and rate limits"
+  ],
+  "steps": [
+   "Run `curl -fsSL https://langbot.app/install.sh | bash` on macOS/Linux or the PowerShell equivalent on Windows.",
+   "Open http://localhost:5300 in your web browser to view the management dashboard.",
+   "Add your model credentials and link your chosen messaging platform bot tokens."
+  ],
+  "repo": "langbot-app/LangBot",
+  "at": "2026-12-09",
+  "source": "trending"
+ },
+ "ethanplusai/sellbird": {
+  "cat": "harness",
+  "kind": "sales outreach assistant",
+  "what": "Sellbird is an automated sales outreach tool that finds business leads, verifies email addresses, drafts personalized cold pitches, and tracks replies through your Claude or ChatGPT subscription.",
+  "why": "It replaces costly prospecting databases and per-token model charges for outbound sales. Reach for it when you want to discover targeted business contacts and run cold email campaigns with human approval before sending.",
+  "level": "setup",
+  "start": "sellbird connect",
+  "caution": "Reusing consumer Claude or ChatGPT subscriptions for automated tasks may violate provider terms of service and risk account suspension. The documentation also includes an affiliate referral link.",
+  "alts": [
+   "n8n-io/n8n",
+   "browser-use/browser-use",
+   "activepieces/activepieces"
+  ],
+  "packages": [],
+  "plain": "Finds potential customers, checks their email addresses, drafts personal sales notes, and helps you handle replies automatically.",
+  "tags": [
+   "automate",
+   "research",
+   "save"
+  ],
+  "useFor": [
+   "Find matching businesses and identify key decision makers from websites",
+   "Draft personalized cold email sequences that pause for your approval",
+   "Handle incoming responses and filter out auto-replies or objections"
+  ],
+  "steps": [
+   "Ensure Python 3.11 or newer is installed on your machine.",
+   "Log in to Claude Code or Codex using your existing consumer subscription.",
+   "Configure a dedicated sending mailbox such as Google Workspace or Microsoft 365.",
+   "Execute `sellbird run` to start finding prospects and preparing drafts."
+  ],
+  "repo": "ethanplusai/sellbird",
+  "at": "2026-12-09",
+  "source": "trending"
+ },
+ "PurpleDoubleD/locally-uncensored": {
+  "cat": "local",
+  "kind": "Desktop AI studio",
+  "what": "Locally Uncensored is an all-in-one desktop application for chatting, generating images and video, and running a coding agent locally on your computer.",
+  "why": "It eliminates the need for terminals, Docker containers, and complex configurations when running AI models locally. Reach for it when you want a private, all-in-one creative and coding workspace without relying on cloud subscriptions.",
+  "level": "easy",
+  "start": "",
+  "caution": "The Windows installer triggers an unsigned SmartScreen warning, macOS support is in beta, and generating video or running large models requires a dedicated graphics card with ample memory.",
+  "alts": [
+   "janhq/jan",
+   "nomic-ai/gpt4all",
+   "Mintplex-Labs/anything-llm"
+  ],
+  "packages": [],
+  "plain": "A single desktop app to chat, create pictures and videos, and edit code privately on your computer.",
+  "tags": [
+   "private",
+   "media",
+   "code"
+  ],
+  "useFor": [
+   "Chat privately with open models stored directly on your computer",
+   "Generate images, 3D models, and videos without cloud services",
+   "Review and apply code changes using a built-in coding agent"
+  ],
+  "steps": [
+   "Download and run the installer for your operating system from GitHub Releases.",
+   "Launch the app and allow the setup wizard to detect or install required local engines.",
+   "Select a model from the catalog to begin chatting, coding, or creating media."
+  ],
+  "repo": "PurpleDoubleD/locally-uncensored",
+  "at": "2026-12-09",
+  "source": "trending"
+ },
+ "kociden/sakurai-skill": {
+  "cat": "harness",
+  "kind": "Claude agent skill",
+  "what": "An agent skill file summarizing game design principles from all 257 videos of Masahiro Sakurai's YouTube channel for use in Claude Code.",
+  "why": "It gives game developers structured game design advice, game feel reviews, and UI or camera feedback directly inside their AI coding environment. Reach for it when tuning player controls, game mechanics, or visual hit responses.",
+  "level": "setup",
+  "start": "git clone https://github.com/kociden/sakurai-skill.git",
+  "caution": "This is an unofficial fan-made project built from automatic AI video transcript summaries, so some transcription or interpretation errors may exist.",
+  "alts": [
+   "google/skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "An instruction file that teaches your coding assistant how to give video game design advice.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Review game mechanics and game feel with Claude",
+   "Get game design advice based on Sakurai's rules",
+   "Refine controls, camera feel, and visual feedback"
+  ],
+  "steps": [
+   "Download the project using `git clone https://github.com/kociden/sakurai-skill.git`.",
+   "Copy the skill folder into your local directory using `cp -r sakurai-skill/skills/sakurai ~/.claude/skills/`.",
+   "Ask Claude Code to review your game design or offer feedback."
+  ],
+  "repo": "kociden/sakurai-skill",
+  "at": "2026-12-09",
+  "source": "trending"
  }
 }

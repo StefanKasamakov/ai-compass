@@ -1,48 +1,96 @@
 {
- "updated": "2026-12-08T18:41:03.570Z",
+ "updated": "2026-12-09T11:36:37.458Z",
  "items": [
   {
-   "repo": "Moh4696/inkworks-skill",
-   "stars": 921,
-   "desc": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-   "created": "2026-11-25T09:26:33Z",
+   "repo": "hindsightai/hindsight",
+   "stars": 66931,
+   "desc": "Hindsight: Agent Memory That Learns",
+   "created": "2025-10-30T11:49:48Z",
    "topics": [
-    "3d",
-    "agent-skills",
-    "claude-code",
-    "education"
+    "agentic-ai",
+    "agents",
+    "ai-memory",
+    "memory"
    ],
-   "lang": "JavaScript",
+   "lang": "Python",
    "sources": [
-    "new on GitHub"
+    "GitHub Trending (daily)"
    ]
   },
   {
-   "repo": "Mingo07-dev/Clean_your_phone",
-   "stars": 237,
-   "desc": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
-   "created": "2026-11-29T22:06:05Z",
+   "repo": "langbot-app/LangBot",
+   "stars": 20261,
+   "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+   "created": "2022-12-07T08:48:02Z",
    "topics": [
-    "adb",
-    "adware",
-    "agent-skills",
-    "android"
+    "agent",
+    "coze",
+    "deepseek",
+    "dify"
    ],
-   "lang": "Shell",
+   "lang": "Python",
    "sources": [
-    "new on GitHub"
+    "GitHub Trending (daily)"
    ]
   },
   {
-   "repo": "yapengl490-cmd/order-policy-assistant",
-   "stars": 113,
-   "desc": "面向买家与商家的只读订单和售后核查助手：核对退款金额、匹配适用政策，并为金额变化提供可追溯依据。",
-   "created": "2026-11-19T08:03:34Z",
+   "repo": "ethanplusai/sellbird",
+   "stars": 9342,
+   "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+   "created": "2026-03-12T01:24:50Z",
    "topics": [
     "ai-agent",
-    "customer-support",
-    "docker",
-    "ecommerce"
+    "autonomous-agent",
+    "claude",
+    "claude-code"
+   ],
+   "lang": "Python",
+   "sources": [
+    "GitHub Trending (daily)"
+   ]
+  },
+  {
+   "repo": "PurpleDoubleD/locally-uncensored",
+   "stars": 5732,
+   "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "created": "2026-03-24T21:52:47Z",
+   "topics": [
+    "agent",
+    "ai-chat",
+    "ai-studio",
+    "all-in-one"
+   ],
+   "lang": "TypeScript",
+   "sources": [
+    "GitHub Trending (daily)"
+   ]
+  },
+  {
+   "repo": "Asymptote-Labs/agent-beacon",
+   "stars": 4286,
+   "desc": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+   "created": "2026-05-12T02:49:33Z",
+   "topics": [
+    "agent-ai-cli",
+    "agent-harnesses",
+    "agent-security",
+    "browser-extension"
+   ],
+   "lang": "Go",
+   "sources": [
+    "GitHub Trending (weekly)"
+   ]
+  },
+  {
+   "repo": "kociden/sakurai-skill",
+   "stars": 837,
+   "desc": "桜井政博のゲーム作るには 全本編257本の字幕から作ったゲーム制作の Agent Skill（非公式・日本語）",
+   "created": "2026-11-12T15:54:56Z",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "game-design",
+    "gamedev"
    ],
    "lang": "Python",
    "sources": [
@@ -50,17 +98,33 @@
    ]
   },
   {
-   "repo": "chenwainuo/qwen4_fast",
-   "stars": 64,
-   "desc": "Fast native CUDA & Apple Silicon Metal engine for Qwen4-35B-A3B (1,480 tok/s on RTX 5090, 69.8 tok/s on 16GB Mac) — 1-line install with OpenCode",
-   "created": "2026-12-06T22:40:31Z",
+   "repo": "petergyang/video-explainer",
+   "stars": 826,
+   "desc": "Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style",
+   "created": "2026-11-15T21:58:32Z",
    "topics": [
-    "apple-silicon",
+    "agent-skills",
+    "ai-video",
+    "claude-code",
+    "codex"
+   ],
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "satellitedown/qwengine",
+   "stars": 164,
+   "desc": "Fast C++20/CUDA NVFP4 inference engine for Qwen4-35B-A3B on Blackwell (RTX 5090 / PRO 6000) — DFlash2, 256K ctx, native --loop",
+   "created": "2026-12-04T03:37:27Z",
+   "topics": [
+    "blackwell",
     "cuda",
     "dflash2",
     "llm-inference"
    ],
-   "lang": "Cuda",
+   "lang": "C++",
    "sources": [
     "new on GitHub"
    ]
