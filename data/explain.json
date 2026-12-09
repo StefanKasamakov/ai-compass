@@ -28763,5 +28763,140 @@
   "repo": "kociden/sakurai-skill",
   "at": "2026-12-09",
   "source": "trending"
+ },
+ "Asymptote-Labs/agent-beacon": {
+  "cat": "memory",
+  "kind": "Agent memory layer",
+  "what": "Captures session history and debugging patterns across coding tools so future agents can reuse past solutions.",
+  "why": "Coding tools forget past mistakes when sessions close. Reach for this when using multiple coding assistants and you want shared, persistent project knowledge.",
+  "level": "setup",
+  "start": "beacon endpoint install",
+  "caution": "Interactive setup defaults to signing in to Beacon Cloud, though an explicit local-only option is available.",
+  "alts": [
+   "thedotmack/claude-mem",
+   "mem0ai/mem0",
+   "akitaonrails/ai-memory"
+  ],
+  "packages": [],
+  "plain": "Helps coding tools remember past fixes and work habits across different projects and coding sessions.",
+  "tags": [
+   "supercharge",
+   "code",
+   "knowledge"
+  ],
+  "useFor": [
+   "Share debugging fixes and conventions across different coding tools",
+   "Replay past agent sessions, commands, and file edits",
+   "Supply accumulated project knowledge to future agent sessions"
+  ],
+  "steps": [
+   "Install the tool on macOS using Homebrew with `brew install beacon` or download the Linux package.",
+   "Run `beacon endpoint install` to choose between Beacon Cloud or local-only mode.",
+   "Let coding assistants access captured session knowledge across future tasks."
+  ],
+  "repo": "Asymptote-Labs/agent-beacon",
+  "at": "2026-12-09",
+  "source": "trending"
+ },
+ "NVlabs/nanolize": {
+  "cat": "tokens",
+  "kind": "Code compression tool",
+  "what": "Nanolize rewrites entire code repositories to shrink code size while keeping automated test suites passing.",
+  "why": "Large codebases create heavy cognitive and financial overhead whenever AI coding agents read or modify files. Reach for it to automatically minimize codebase size and lower AI token costs without breaking existing features.",
+  "level": "setup",
+  "start": "uv tool install --python 3.12 git+https://github.com/NVlabs/nanolize.git",
+  "caution": "Requires bubblewrap (bwrap) on your system for Claude Code and Gemini sandboxing.",
+  "alts": [
+   "rtk-ai/rtk",
+   "microsoft/LLMLingua"
+  ],
+  "packages": [],
+  "plain": "It rewrites software projects into smaller versions so AI helpers use less text [uses less text, so it costs less].",
+  "tags": [
+   "save",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Rewrite codebases into minimal functional versions",
+   "Reduce token consumption for AI coding agents",
+   "Trim unused code while preserving required features"
+  ],
+  "steps": [
+   "Install the runtime with `uv tool install --python 3.12 git+https://github.com/NVlabs/nanolize.git`.",
+   "Add the nanolize plugin to your Claude Code, Codex, or Gemini setup.",
+   "Invoke `/nanolize path/to/repo` within your coding tool interface."
+  ],
+  "repo": "NVlabs/nanolize",
+  "at": "2026-12-09",
+  "source": "trending"
+ },
+ "yzsind/wodenbase": {
+  "cat": "memory",
+  "kind": "Agent database engine",
+  "what": "wodenbase is a high-performance database written in Rust that works with MySQL tools and combines regular application storage with analytical querying and text retrieval for AI agents.",
+  "why": "Standard databases often require separate services for handling live transactions, analytical reports, and searching documents for AI agents. Use wodenbase when you want a single database system that manages everyday application data alongside search for software assistants.",
+  "level": "setup",
+  "start": "",
+  "caution": "This project is a public preview for feature validation, and historical benchmark measurements were recorded under its predecessor name, MyDB.",
+  "alts": [
+   "chroma-core/chroma",
+   "qdrant/qdrant",
+   "HKUDS/LightRAG"
+  ],
+  "packages": [],
+  "plain": "A fast database that stores your application data and helps software assistants search through it quickly.",
+  "tags": [
+   "knowledge",
+   "connect",
+   "private"
+  ],
+  "useFor": [
+   "Store application data using standard database tools and connection software",
+   "Perform AI search and document retrieval directly inside database queries",
+   "Run analytical queries without setting up a separate data warehouse"
+  ],
+  "steps": [
+   "Clone the repository from GitHub to your computer",
+   "Build the software binary from source code using Rust",
+   "Connect existing applications or AI tools using standard MySQL database drivers"
+  ],
+  "repo": "yzsind/wodenbase",
+  "at": "2026-12-09",
+  "source": "trending"
+ },
+ "satellitedown/qwengine": {
+  "cat": "local",
+  "kind": "GPU Inference Engine",
+  "what": "High-throughput C++20 and CUDA inference engine optimized for running the Qwen4-35B-A3B model on NVIDIA Blackwell graphics cards.",
+  "why": "Runs large open-source language models locally at extreme speeds with low video memory usage. Use this when you have modern NVIDIA hardware and want a fast, private server.",
+  "level": "setup",
+  "start": "curl -fsSL https://raw.githubusercontent.com/satellitedown/qwengine/main/get.sh | bash",
+  "caution": "Requires specialized modern NVIDIA Blackwell graphics hardware (like an RTX 5090) and Linux.",
+  "alts": [
+   "ollama/ollama",
+   "vllm-project/vllm",
+   "ggerganov/llama.cpp"
+  ],
+  "packages": [],
+  "plain": "Runs large language models locally on your own graphics card for fast generation and privacy.",
+  "tags": [
+   "private",
+   "code",
+   "save"
+  ],
+  "useFor": [
+   "Run Qwen4 models locally on NVIDIA Blackwell graphics cards",
+   "Host a local OpenAI-compatible server for chat completions",
+   "Benchmark local text generation speeds"
+  ],
+  "steps": [
+   "Run the installation script in your terminal to set up the toolchain and model.",
+   "Select the option to build the software and download the model files.",
+   "Start the local server using the command `qwengine start`."
+  ],
+  "repo": "satellitedown/qwengine",
+  "at": "2026-12-09",
+  "source": "trending"
  }
 }

@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-09T11:36:37.458Z",
+ "updated": "2026-12-09T18:22:26.256Z",
  "items": [
+  {
+   "source": "Hugging Face",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "date": "2026-12-09T17:04:49.000Z",
+   "summary": "Hugging Face shared CUGA, an agent framework designed to listen, act autonomously, and report results.",
+   "tags": [
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png"
+  },
   {
    "source": "GitHub release",
    "title": "Codex CLI rust-v0.175.0",
@@ -15,6 +28,33 @@
    "ai": true,
    "audience": "dev",
    "image": "https://opengraph.githubassets.com/3e9652b7c793444d3376bb6f8a3fea187a3eb919f63673f69443186994580d49/openai/codex/releases/tag/rust-v0.175.0"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "date": "2026-12-09T00:00:00.000Z",
+   "summary": "Hugging Face introduced recall-eval, an evaluation framework to test how reliably AI agents retrieve information from memory.",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+   "date": "2026-12-09",
+   "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+   "summary": "Claude Enterprise now integrates with Microsoft Purview, enabling automatic enforcement of existing corporate file and email sensitivity labels.",
+   "tags": [
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels/opengraph-image/og"
   },
   {
    "source": "GitHub release",
@@ -2061,50 +2101,6 @@
    "big": false,
    "ai": false,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "GitHub",
-   "title": "Issue statuses and repository boards are in public preview",
-   "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
-   "date": "2026-11-23T20:37:11.000Z",
-   "summary": "GitHub released explicit issue statuses and repository boards in public preview, providing structured workflow context for teams and AI agents.",
-   "tags": [
-    "coding",
-    "agents",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://github.blog/wp-content/uploads/2026/11/716292665-b61bd263-dd28-430c-a147-fa22594ac67f.png"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "llm-glm 0.1",
-   "url": "https://simonwillison.net/2026/Nov/23/llm-glm/",
-   "date": "2026-11-23T20:19:15.000Z",
-   "summary": "Simon Willison released an LLM CLI plugin adding support for GLM 5.4.",
-   "tags": [
-    "models",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "Google",
-   "title": "A more tailored Google Search that’s uniquely yours",
-   "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-   "date": "2026-11-23T17:00:00.000Z",
-   "summary": "Google Search can now connect to personal data in Drive, Wallet, and Gemini to provide more personalized and relevant responses.",
-   "tags": [
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.width-1300.png"
   }
  ]
 }
