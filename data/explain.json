@@ -29316,5 +29316,75 @@
   "repo": "SergiioB/xe-serve",
   "at": "2026-12-10",
   "source": "trending"
+ },
+ "koala73/worldmonitor": {
+  "cat": "memory",
+  "kind": "Global intelligence dashboard",
+  "what": "World Monitor is an open-source real-time intelligence dashboard and MCP server that tracks geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+  "why": "Tracking fast-moving global events across scattered news sources and satellite feeds is overwhelming. Reach for it when you or your AI assistant need a unified, live situational awareness display.",
+  "level": "easy",
+  "start": "npx worldmonitor",
+  "caution": "Released under the AGPL-3.0 copyleft license; the project restricts commercial use of the World Monitor trademark and wordmark.",
+  "alts": [
+   "firecrawl/firecrawl",
+   "unclecode/crawl4ai",
+   "open-webui/open-webui"
+  ],
+  "packages": [
+   "worldmonitor",
+   "worldmonitor-sdk"
+  ],
+  "plain": "A live world map and dashboard tracking global news, conflicts, markets, and country risks in real time.",
+  "tags": [
+   "research",
+   "knowledge",
+   "connect"
+  ],
+  "useFor": [
+   "Track global conflicts, shipping routes, and country instability scores in real time",
+   "Supply live geopolitical and market intelligence to AI tools",
+   "Monitor breaking news, commodities, and weather across interactive 3D globes"
+  ],
+  "steps": [
+   "Open the live web app at worldmonitor.app or run `npx worldmonitor` in your terminal.",
+   "Explore specialized views for global news, technology, financial markets, commodities, and energy.",
+   "Connect your AI assistant to the live feed server for automated geopolitical updates."
+  ],
+  "repo": "koala73/worldmonitor",
+  "at": "2026-12-10",
+  "source": "trending"
+ },
+ "51bodila/all-uncensored-ai": {
+  "cat": "local",
+  "kind": "hardware model selector",
+  "what": "A command-line tool that inspects your hardware, selects the highest-ranked uncensored local model that fits, and configures it in Ollama with optimal context memory.",
+  "why": "Picking, quantizing, and configuring uncensored local models without out-of-memory errors or small default context windows is tedious; reach for this to automate matching and setting up models for your specific graphics card or RAM.",
+  "level": "easy",
+  "start": "curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash",
+  "caution": "",
+  "alts": [
+   "ollama/ollama",
+   "PurpleDoubleD/locally-uncensored",
+   "janhq/jan"
+  ],
+  "packages": [],
+  "plain": "Checks your computer hardware, automatically installs the best uncensored AI model that fits, and configures it for offline chat.",
+  "tags": [
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Detect hardware specs and automatically install fitting uncensored models",
+   "Run side-by-side response comparisons between two models",
+   "Find compatible offline models and setup guides for mobile phones"
+  ],
+  "steps": [
+   "Run the installation script in your terminal to set up the tool and dependencies",
+   "Execute `uai` to scan hardware and pick your preferred model",
+   "Chat offline in your terminal using `uai chat`"
+  ],
+  "repo": "51bodila/all-uncensored-ai",
+  "at": "2026-12-10",
+  "source": "trending"
  }
 }
