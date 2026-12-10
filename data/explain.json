@@ -28898,5 +28898,180 @@
   "repo": "satellitedown/qwengine",
   "at": "2026-12-09",
   "source": "trending"
+ },
+ "mrnote-ai/MRNote": {
+  "cat": "builders",
+  "kind": "AI office workspace",
+  "what": "MRNote is an all-in-one AI workspace that combines notes, an infinite whiteboard canvas, databases, and native Word, Excel, PowerPoint, and PDF editors.",
+  "why": "It brings documents, whiteboards, spreadsheets, and presentations together into a single collaborative workspace. Reach for it when you want AI to edit real office files directly or when you need a unified tool replacing Notion, Miro, and Microsoft Office.",
+  "level": "easy",
+  "start": "claude mcp add mroffice -- npx -y mroffice-mcp",
+  "caution": "The codebase is licensed under AGPL-3.0, which may require you to open-source your modifications if you host it for others.",
+  "alts": [
+   "XinaTian/MROffice"
+  ],
+  "packages": [
+   "mroffice-embed",
+   "mroffice-mcp"
+  ],
+  "plain": "An all-in-one workspace for notes, whiteboards, and office files that helps you write and edit with AI.",
+  "tags": [
+   "docs",
+   "knowledge",
+   "supercharge"
+  ],
+  "useFor": [
+   "Edit Word, Excel, and PowerPoint files directly inside a visual workspace",
+   "Brainstorm on an infinite canvas with live collaborators and AI assistance",
+   "Allow AI assistants to read and update documents and spreadsheets"
+  ],
+  "steps": [
+   "Visit the website in your web browser or download the desktop app.",
+   "Create a workspace to combine notes, whiteboards, and real office files.",
+   "Optionally connect your AI tool by running `claude mcp add mroffice -- npx -y mroffice-mcp`."
+  ],
+  "repo": "mrnote-ai/MRNote",
+  "at": "2026-12-10",
+  "source": "trending"
+ },
+ "fiendpelicanmarch/OllamaDesktop": {
+  "cat": "local",
+  "kind": "Windows desktop app",
+  "what": "OllamaDesktop is a native Windows application that provides a modern graphical interface for downloading and chatting with local language models using Ollama.",
+  "why": "It replaces command-line interactions with an intuitive desktop window, built-in model browser, and chat history. Reach for it when you want a simple, offline chat interface on Windows without sending data to external servers.",
+  "level": "easy",
+  "start": "",
+  "caution": "Requires Ollama to be installed and accessible on your system before running.",
+  "alts": [
+   "ollama/ollama",
+   "janhq/jan",
+   "open-webui/open-webui"
+  ],
+  "packages": [],
+  "plain": "A clean Windows chat app for running private artificial intelligence models directly on your own computer.",
+  "tags": [
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Chat with local AI models completely offline on Windows",
+   "Download and manage Ollama models using a click interface",
+   "Customize assistant responses using reusable prompt presets"
+  ],
+  "steps": [
+   "Install Ollama on your Windows 10 or 11 computer",
+   "Download and run OllamaDesktop Setup or extract the portable build",
+   "Open the Models tab to download a model like llama3.1",
+   "Select your model from the sidebar and start chatting"
+  ],
+  "repo": "fiendpelicanmarch/OllamaDesktop",
+  "at": "2026-12-10",
+  "source": "trending"
+ },
+ "meka-im/google-trends-for-agent": {
+  "cat": "harness",
+  "kind": "Google Trends MCP server",
+  "what": "A command-line tool and MCP server that returns calibrated daily Google search volume estimates for AI agents.",
+  "why": "Standard Google Trends returns relative 0 to 100 scores and frequently rate-limits automated requests. Reach for this when your AI workflow needs exact search volume estimates and breakout topic monitoring without recurring cost.",
+  "level": "easy",
+  "start": "npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty",
+  "caution": "Unofficial tool relying on undocumented Google Trends web endpoints that may break without notice or conflict with Google's terms of service.",
+  "alts": [
+   "modelcontextprotocol/typescript-sdk"
+  ],
+  "packages": [
+   "google-trends-for-agent"
+  ],
+  "plain": "A free tool that lets AI assistants check real daily Google search volume for any topic or keyword.",
+  "tags": [
+   "research",
+   "supercharge",
+   "connect"
+  ],
+  "useFor": [
+   "Fetch daily search volume estimates for keywords",
+   "Compare momentum across multiple search terms side by side",
+   "Connect search trends data to AI coding agents via MCP"
+  ],
+  "steps": [
+   "Run a snapshot command in your terminal to inspect trend data for a search query.",
+   "`npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty`",
+   "Add the server command to your AI workspace settings to let your assistant analyze trends automatically."
+  ],
+  "repo": "meka-im/google-trends-for-agent",
+  "at": "2026-12-10",
+  "source": "trending"
+ },
+ "uxpilot-ai/frontend-design-skill": {
+  "cat": "harness",
+  "kind": "AI design skill",
+  "what": "An agent skill that connects AI coding tools to UX Pilot to visually design user interfaces before converting them into code.",
+  "why": "It stops coding agents from generating generic or visually weak layouts by designing real screens on an editable canvas first. Reach for it when you want your AI assistant to build custom landing pages, dashboards, or mobile screens using your project's brand rules and components.",
+  "level": "setup",
+  "start": "npx skills add uxpilot-ai/frontend-design-skill",
+  "caution": "Requires a free or paid UX Pilot account and consumes UX Pilot credits for each generated design.",
+  "alts": [
+   "google/skills",
+   "addyosmani/agent-skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [
+   "skills"
+  ],
+  "plain": "Helps your AI coding tool create visual website designs first, then turn them into real project code.",
+  "tags": [
+   "apps",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Design and code new landing pages or pricing tables",
+   "Redesign onboarding screens for mobile or web apps",
+   "Generate custom dashboard layouts matching your existing components"
+  ],
+  "steps": [
+   "Add the skill to your AI helper using `npx skills add uxpilot-ai/frontend-design-skill`.",
+   "Connect the design server using `claude mcp add --transport http uxpilot https://mcp.uxpilot.net/mcp`.",
+   "Sign in to UX Pilot and prompt your assistant to design and build a screen."
+  ],
+  "repo": "uxpilot-ai/frontend-design-skill",
+  "at": "2026-12-10",
+  "source": "trending"
+ },
+ "novaspivack/eos": {
+  "cat": "harness",
+  "kind": "AI control plane",
+  "what": "EOS is an open-source control plane that helps multiple AI coding agents coordinate tasks using Git files without colliding.",
+  "why": "It prevents AI tools like Claude Code, Codex, and Cursor from overwriting each other's work using task claims, file locks, and automated verification. Reach for it when running multiple AI assistants in parallel on a shared project.",
+  "level": "setup",
+  "start": "`uvx epic-operating-system init --dry-run`",
+  "caution": "Uses AGPL-3.0 license, which requires copyleft compliance if modified and hosted as a service.",
+  "alts": [
+   "ruvnet/ruflo",
+   "gsd-build/get-shit-done",
+   "obra/superpowers"
+  ],
+  "packages": [
+   "epic-operating-system"
+  ],
+  "plain": "A free tool that lets different automated coding assistants work together on your project without interfering with each other.",
+  "tags": [
+   "code",
+   "automate",
+   "supercharge"
+  ],
+  "useFor": [
+   "Coordinate multiple AI coding agents on a single project",
+   "Lock files to prevent AI agents from overwriting changes",
+   "Verify completed tasks automatically before merging code"
+  ],
+  "steps": [
+   "Preview repository changes by running `uvx epic-operating-system init --dry-run`.",
+   "Install the tool package with `pip install epic-operating-system`.",
+   "Paste the setup prompt into your AI coding assistant to finish configuration."
+  ],
+  "repo": "novaspivack/eos",
+  "at": "2026-12-10",
+  "source": "trending"
  }
 }

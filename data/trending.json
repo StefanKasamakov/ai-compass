@@ -1,66 +1,82 @@
 {
- "updated": "2026-12-09T18:22:26.256Z",
+ "updated": "2026-12-10T03:16:08.832Z",
  "items": [
   {
-   "repo": "Asymptote-Labs/agent-beacon",
-   "stars": 4324,
-   "desc": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
-   "created": "2026-05-12T02:49:33Z",
+   "repo": "mrnote-ai/MRNote",
+   "stars": 1189,
+   "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+   "created": "2026-12-02T12:46:30Z",
    "topics": [
-    "agent-ai-cli",
-    "agent-harnesses",
-    "agent-security",
-    "browser-extension"
+    "ai",
+    "app",
+    "crdt",
+    "docx"
    ],
-   "lang": "Go",
+   "lang": "TypeScript",
    "sources": [
-    "GitHub Trending (weekly)"
+    "new on GitHub"
    ]
   },
   {
-   "repo": "NVlabs/nanolize",
-   "stars": 672,
-   "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-   "created": "2026-12-04T16:03:58Z",
+   "repo": "fiendpelicanmarch/OllamaDesktop",
+   "stars": 592,
+   "desc": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+   "created": "2026-12-09T23:12:19Z",
+   "topics": [
+    "ai",
+    "chatbot",
+    "desktop-app",
+    "llm"
+   ],
+   "lang": null,
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "meka-im/google-trends-for-agent",
+   "stars": 456,
+   "desc": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+   "created": "2026-11-25T12:20:21Z",
    "topics": [
     "ai-agents",
+    "apify",
+    "cli",
+    "deepseek-harness"
+   ],
+   "lang": "TypeScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "uxpilot-ai/frontend-design-skill",
+   "stars": 211,
+   "desc": "Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot canvas, then builds it in your code",
+   "created": "2026-11-25T19:40:33Z",
+   "topics": [
+    "agent-skills",
     "claude-code",
-    "codex",
-    "coding-agents"
+    "claude-skills",
+    "codex"
+   ],
+   "lang": null,
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "novaspivack/eos",
+   "stars": 170,
+   "desc": "100% free, open-source (AGPL-3.0), Git-native AI software factory control plane. Shared board, live Dashboard, atomic claims, file locks, memory, verify receipts & opt-in Autopilot with <=5s kill-switch over MCP/ACP/GitHub so Claude Code, Codex, Antigravity, Cursor, OpenClaw & Gemini CLI ship in parallel without colliding. Local, no API keys.",
+   "created": "2026-11-24T17:05:05Z",
+   "topics": [
+    "agent-harness",
+    "agent-orchestration",
+    "agentic-coding",
+    "ai-agents"
    ],
    "lang": "Python",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "yzsind/wodenbase",
-   "stars": 271,
-   "desc": "A high-performance MySQL-compatible database for HTAP and AI agents  Mixed transactional and analytical workloads, with native AI retrieval.",
-   "created": "2026-11-16T22:52:44Z",
-   "topics": [
-    "agent",
-    "data",
-    "database",
-    "mysql"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "satellitedown/qwengine",
-   "stars": 166,
-   "desc": "Fast C++20/CUDA NVFP4 inference engine for Qwen4-35B-A3B on Blackwell (RTX 5090 / PRO 6000) — DFlash2, 256K ctx, native --loop",
-   "created": "2026-12-04T03:37:27Z",
-   "topics": [
-    "blackwell",
-    "cuda",
-    "dflash2",
-    "llm-inference"
-   ],
-   "lang": "C++",
    "sources": [
     "new on GitHub"
    ]

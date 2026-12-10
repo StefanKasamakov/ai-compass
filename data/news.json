@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-09T18:22:26.256Z",
+ "updated": "2026-12-10T03:16:08.832Z",
  "items": [
+  {
+   "source": "Simon Willison",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "date": "2026-12-09T23:56:27.000Z",
+   "summary": "Simon Willison launched a Datasette plugin that uses llama.cpp to run local models like Qwen directly within Datasette Agent.",
+   "tags": [
+    "models",
+    "agents",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg"
+  },
+  {
+   "source": "Google",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "date": "2026-12-09T22:30:00.000Z",
+   "summary": "Google AI Ultra subscribers can now use Gemini 4 across third-party coding tools and agents including Vercel fx and OpenCode.",
+   "tags": [
+    "models",
+    "agents",
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Claude Code v2.1.341",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+   "date": "2026-12-09T20:25:55Z",
+   "summary": "Anthropic released Claude Code v2.1.341, bringing bug fixes and improvements to its CLI coding agent tool.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/8f6717cbf4b22026866eaf8137e78499536915000cd2fee73acb7136dce87b4c/anthropics/claude-code/releases/tag/v2.1.341"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "date": "2026-12-09T18:24:12Z",
+   "discuss": "https://news.ycombinator.com/item?id=50826435",
+   "summary": "A community evaluation reported that Kimi K3.1 Pro performs comparably to Claude Mythos 5 on cybersecurity benchmarks.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png"
+  },
+  {
+   "source": "OpenAI",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "date": "2026-12-09T18:00:00.000Z",
+   "summary": "OpenAI partnered with Moonshot to add in-chat warnings and temporary account pauses in ChatGPT to prevent violence-related harm.",
+   "tags": [
+    "product",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic tries to block Claude from being used to crack security systems",
+   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "date": "2026-12-09T17:06:21Z",
+   "discuss": "https://news.ycombinator.com/item?id=50825328",
+   "summary": "Anthropic introduced new safeguards to block Claude from being used to exploit or breach security systems.",
+   "tags": [
+    "product",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg"
+  },
   {
    "source": "Hugging Face",
    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
@@ -13,6 +103,20 @@
    "big": false,
    "ai": true,
    "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "date": "2026-12-09T09:00:00.000Z",
+   "summary": "New research provides estimates on the energy, water, and carbon emissions associated with processing queries in ChatGPT and Codex.",
+   "tags": [
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill"
   },
   {
    "source": "GitHub release",
@@ -42,6 +146,33 @@
    "big": false,
    "ai": true,
    "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "date": "2026-12-09",
+   "title": "Find and build on artifacts your coworkers share",
+   "summary": "Anthropic launched Explore in beta, enabling teams to discover, share, and remix Claude Artifacts.",
+   "tags": [
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/async-tools",
+   "date": "2026-12-09",
+   "title": "Keep agents working while they wait for tools",
+   "summary": "Anthropic made Async Tools generally available, allowing Claude to continue processing tasks while background tool calls run.",
+   "tags": [
+    "agents",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/async-tools/opengraph-image/og"
   },
   {
    "source": "Anthropic",
@@ -816,6 +947,20 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.width-1300.png"
   },
   {
+   "source": "OpenAI",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "date": "2026-12-03T12:00:00.000Z",
+   "summary": "OpenAI detailed its framework for measuring model alignment using evaluations, training monitoring, and adversarial auditing.",
+   "tags": [
+    "research",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
+  },
+  {
    "source": "Latent Space",
    "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
    "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
@@ -930,6 +1075,20 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png"
   },
   {
+   "source": "Hugging Face",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "date": "2026-12-02T15:06:47.000Z",
+   "summary": "Hugging Face expanded the EVA-Bench benchmark to evaluate AI model performance across multiple languages.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png"
+  },
+  {
    "source": "OpenAI",
    "title": "Joint statement on transition to post-quantum cryptography",
    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
@@ -997,6 +1156,20 @@
    "ai": true,
    "audience": "dev",
    "image": "https://latent.space/og/card/post/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/6518cdd9e86822d3836695b898e1352e0feadb4f3a51039868270a0c2a1bd684.png"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "date": "2026-12-02T00:00:00.000Z",
+   "summary": "Voice Code Bench was added to the Open ASR Leaderboard to measure how speech recognition models transcribe code.",
+   "tags": [
+    "coding",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png"
   },
   {
    "source": "OpenAI",
@@ -1955,152 +2128,6 @@
    "audience": "dev",
    "image": "",
    "viaBrowser": true
-  },
-  {
-   "source": "Latent Space",
-   "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-   "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
-   "date": "2026-11-24T04:14:16.000Z",
-   "summary": "November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://latent.space/og/card/post/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/61bd4f7b88db330282f3164cc381940e0d45c69d877e1c8c04da1be405b9c254.png"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Gemini CLI v0.71.1",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
-   "date": "2026-11-24T03:50:24Z",
-   "summary": "New release of Gemini CLI.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/86678b05d40f3d862973860efc385778051502b72bb7fcceedaa66bef9f4e4b7/google-gemini/gemini-cli/releases/tag/v0.71.1"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-agent 0.7a1",
-   "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-   "date": "2026-11-24T03:45:57.000Z",
-   "summary": "Release: datasette-agent 0.7a1 I small improvement to Datasette Agent : chat sessions can open an iframe side panel, and that panel can then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other Datasette plugins that update fragment hashes when the user interacts with the plugin in a way that changes state. I built this in order to fix",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "GitHub release",
-   "title": "Codex CLI rust-v0.172.0",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
-   "date": "2026-11-24T00:03:55Z",
-   "summary": "New release of Codex CLI.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/5b0227cd27c481fa506dae2af50ff0a248d998e45104f60947c9c7cf6c3a23f2/openai/codex/releases/tag/rust-v0.172.0"
-  },
-  {
-   "source": "OpenAI",
-   "title": "How Intentful uses dots to make more time for growth",
-   "url": "https://openai.com/business/customer-stories/intentful-dots",
-   "date": "2026-11-24T00:00:00.000Z",
-   "summary": "OpenAI is demonstrating how 'dots'—autonomous agentic tools—can proactively handle research, flagging issues, and task management for professionals.",
-   "tags": [
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Clay helps sales teams win with Codex and ChatGPT",
-   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "date": "2026-11-24T00:00:00.000Z",
-   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "url": "https://openai.com/business/customer-stories/ifood",
-   "date": "2026-11-24T00:00:00.000Z",
-   "summary": "",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/install-as-app",
-   "date": "2026-11-24",
-   "title": "Turn artifacts into Mac and Windows apps",
-   "summary": "Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://claude.com/resources/articles/install-as-app/opengraph-image/og"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-   "date": "2026-11-24",
-   "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-   "summary": "Skills over MCP is in public beta in Claude, so MCP servers can ship skills alongside their tools. Tasks and Elicitation are now generally available, and File Uploads is rolling out soon.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more/opengraph-image/og"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-   "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-   "date": "2026-11-23T23:40:49.000Z",
-   "summary": "Z.ai released GLM-5.4, a coding model featuring a loop transformer architecture that reuses layer weights across multiple refinement passes.",
-   "tags": [
-    "models",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://static.simonwillison.net/static/2026/glm-family-4.webp"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.331",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-   "date": "2026-11-23T21:34:41Z",
-   "summary": "Anthropic released Claude Code v2.1.331 with minor updates and bug fixes for its terminal-based coding assistant.",
-   "tags": [
-    "coding",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/024b07707ad2eebad60c40b7aa2fa7d9bae5b770f3d2f6f73ce77b08ec266bd2/anthropics/claude-code/releases/tag/v2.1.331"
-  },
-  {
-   "source": "OpenAI",
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "url": "https://openai.com/index/introducing-shirudo",
-   "date": "2026-11-23T21:20:00.000Z",
-   "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill"
   }
  ]
 }
