@@ -1,6 +1,174 @@
 {
- "updated": "2026-12-10T03:16:08.832Z",
+ "updated": "2026-12-10T20:09:21.668Z",
  "items": [
+  {
+   "source": "GitHub release",
+   "title": "Codex CLI rust-v0.176.0",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
+   "date": "2026-12-10T19:52:23Z",
+   "summary": "OpenAI released version 0.176.0 of its Codex CLI terminal client. Developers using Codex for local terminal coding should update to access recent bug fixes and tooling improvements.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/f4122daa1b730ad47155c19edb05a844a447d841388ac4e94352612aa34defee/openai/codex/releases/tag/rust-v0.176.0"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "date": "2026-12-10T19:15:09.000Z",
+   "summary": "Hugging Face released information on the open training datasets behind Nvidia's Nemotron models. This transparency helps developers evaluate dataset quality and provenance when choosing models.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png"
+  },
+  {
+   "source": "GitHub",
+   "title": "Issue artifacts are now generally available",
+   "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+   "date": "2026-12-10T18:37:50.000Z",
+   "summary": "GitHub made Issue Artifacts generally available, providing a designated place to store AI agent plans and outputs. This helps teams inspect and manage work produced by autonomous coding agents.",
+   "tags": [
+    "coding",
+    "agents",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/media/changelog/issue-artifacts-ga/hero.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "date": "2026-12-10T17:17:34Z",
+   "discuss": "https://news.ycombinator.com/item?id=50841026",
+   "summary": "Google introduced Gemini Transcribe 1, a specialized model dedicated to audio speech-to-text. It offers developers a new dedicated voice transcription option within the Gemini model family.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
+  },
+  {
+   "source": "DeepMind",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "date": "2026-12-10T17:06:40.000Z",
+   "summary": "DeepMind detailed new speech recognition research aimed at improving transcription accuracy in noisy environments. Users can expect these improvements to flow into Google transcription products.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
+  },
+  {
+   "source": "Google",
+   "title": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "date": "2026-12-10T17:00:00.000Z",
+   "summary": "Google updated SynthID Detector to support C2PA Content Credentials and launched the Verify AI API. This gives developers tools to detect and verify AI-generated media.",
+   "tags": [
+    "safety",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png"
+  },
+  {
+   "source": "Google",
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "date": "2026-12-10T17:00:00.000Z",
+   "summary": "Google expanded its no-code game creation tool Playground to more than 30 new countries and 40 languages. It lets users create and share browser games without programming experience.",
+   "tags": [
+    "product",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-1440x810.png"
+  },
+  {
+   "source": "Google",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "date": "2026-12-10T17:00:00.000Z",
+   "summary": "Google Search Live added visual response capabilities during voice conversations. Users can now see relevant imagery and visual context while speaking to Search.",
+   "tags": [
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png"
+  },
+  {
+   "source": "Latent Space",
+   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+   "url": "https://latent.space/p/decision-models-security/",
+   "date": "2026-12-10T14:00:00.000Z",
+   "summary": "A Latent Space benchmark evaluated Gemini and other decision models on how well they block unauthorized tool hijacking. It helps developers select safer models for tool-calling agents.",
+   "tags": [
+    "models",
+    "safety",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "date": "2026-12-10T09:18:08.000Z",
+   "summary": "QVAC released TranscribePsy2, a multilingual speech recognition model that runs efficiently across phones and GPUs. It provides an accessible open-weight option for local speech-to-text.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Phonon TTS now speaks 15 languages",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "The open-source Phonon text-to-speech model added support for 15 languages. Developers can deploy it locally for lightweight multilingual voice generation.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+   "date": "2026-12-10",
+   "title": "Work has a new rhythm with Claude Duet",
+   "summary": "Anthropic released Claude Duet out of preview to paid users across 150+ countries. It acts as a proactive workplace agent that coordinates tasks continuously across business applications.",
+   "tags": [
+    "agents",
+    "product"
+   ],
+   "big": true,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og"
+  },
   {
    "source": "Simon Willison",
    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
@@ -15,6 +183,37 @@
    "big": false,
    "ai": true,
    "image": "https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "datasette-llama-server-mac 1.1.1a0",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+   "date": "2026-12-09T22:58:54.000Z",
+   "summary": "Simon Willison launched datasette-llama-server-mac, bundling llama.cpp to run local models on macOS with Datasette. This simplifies running local open models and agent workflows via a single command.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Simon Willison",
+   "title": "datasette-llama-server 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+   "date": "2026-12-09T22:49:53.000Z",
+   "summary": "Simon Willison released datasette-llama-server to connect local GGUF models running in llama.cpp to Datasette. It exposes an OpenAI-compatible endpoint for local database querying.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://static.simonwillison.net/static/2026/datasette-llama-server.webp"
   },
   {
    "source": "Google",
@@ -1947,187 +2146,6 @@
    "big": false,
    "ai": false,
    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/F32BgZC_rj0kg99apJlto.png"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-charts 0.3a0",
-   "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-   "date": "2026-11-25T18:16:50.000Z",
-   "summary": "Datasette Charts 0.3a0 added chart annotations, enabling users or Datasette Agent to automatically label rendered charts.",
-   "tags": [
-    "coding",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://static.simonwillison.net/static/2026/chart-annotate.gif"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "An Indic Voice Agent with CUGA",
-   "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-   "date": "2026-11-25T10:22:09.000Z",
-   "summary": "",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/67fe070a4e8cc28ba346f53c/-QNcrxSDbjI8VOCBlhi-C.png"
-  },
-  {
-   "source": "Latent Space",
-   "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-   "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
-   "date": "2026-11-25T04:29:07.000Z",
-   "summary": "Google DeepMind revealed Gemini 4 Neon, a frontier model delivering significant speed and score gains on coding benchmarks.",
-   "tags": [
-    "models",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://latent.space/og/card/post/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/cbe347eb1fb1cb87c986d8fbe2e2206521e0bdecbfd20fbb16e0c4595e118daa.png"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-   "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
-   "date": "2026-11-25T04:03:33Z",
-   "discuss": "https://news.ycombinator.com/item?id=50638320",
-   "summary": "196 points, 150 comments",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/bff5d66072971917ceddac67792e86c36ea69bdec2ba9cb46d7994c29d79c5ad.44HS7JCKCR7PGP5YRJ884468FT/p1-s2024x1956/w1080.webp"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.332",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-   "date": "2026-11-25T01:32:14Z",
-   "summary": "Anthropic released Claude Code v2.1.332, introducing minor updates and fixes to its command-line coding assistant.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/919324041eedcaf4a424c836139814d4046b4da5b938e45291280317bc14f2e0/anthropics/claude-code/releases/tag/v2.1.332"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-   "date": "2026-11-25T00:00:00.000Z",
-   "summary": "Hugging Face explores running mini inference workloads on single workstation GPUs.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://huggingface.co/blog/assets/inkling-2-mini-inference-hillclimb/thumbnail.png"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "Three LLM inflection points in twelve months",
-   "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-   "date": "2026-11-24T23:02:07.000Z",
-   "summary": "Simon Willison published an analysis outlining three major capability jumps in LLMs and AI coding agents over the past year.",
-   "tags": [
-    "coding",
-    "agents",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://img.youtube.com/vi/9RKrSF9d2SE/maxresdefault.jpg"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "GPT 6.2 Astra Solves a Historical Mystery",
-   "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-   "date": "2026-11-24T16:53:59.000Z",
-   "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbook held at Yale’s Beinecke Library . It did so extremely quickly (in just 22 minutes), using publicly available primary ",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "",
-   "viaBrowser": true,
-   "discuss": "https://news.ycombinator.com/item?id=50667744"
-  },
-  {
-   "source": "Google",
-   "title": "How Gemini is changing the game for Golden State's organization and fans.",
-   "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-   "date": "2026-11-24T16:00:00.000Z",
-   "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-1440x810.jpg"
-  },
-  {
-   "source": "DeepMind",
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "date": "2026-11-24T13:07:53.000Z",
-   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w1200-h630-n-nu-rw",
-   "viaBrowser": true
-  },
-  {
-   "source": "OpenAI",
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-   "date": "2026-11-24T13:00:00.000Z",
-   "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/Eg5mCwwaA3KqnznOVCh0n/8e6deaef25fd508d9853ff86a95187c1/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-social.png?w=1600&h=900&fit=fill",
-   "discuss": "https://news.ycombinator.com/item?id=50634658"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Searching for distant planets with Astra",
-   "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-   "date": "2026-11-24T11:00:00.000Z",
-   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Porting Rockbox to an undocumented $9 AliExpress 'YP3' MP3 player with LLMs",
-   "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
-   "date": "2026-11-24T06:22:36Z",
-   "discuss": "https://news.ycombinator.com/item?id=50624446",
-   "summary": "176 points, 73 comments",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://jayd.ml/assets/posts/2026-11-14-rockbox-on-yp3/listing.png",
-   "viaBrowser": true
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-charts 0.2a0",
-   "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
-   "date": "2026-11-24T04:24:29.000Z",
-   "summary": "Release: datasette-charts 0.2a0 I introduced this new charting plugin for Datasette yesterday . Today it's gained integration with Datasette Agent , so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools. Here's a demo video, recorded on agent.datasette.io where you can sign in with GitHub to try the plugin yourself: Downl",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "",
-   "viaBrowser": true
   }
  ]
 }

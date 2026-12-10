@@ -29073,5 +29073,248 @@
   "repo": "novaspivack/eos",
   "at": "2026-12-10",
   "source": "trending"
+ },
+ "MiniMax-AI/minimax-code": {
+  "cat": "coding",
+  "kind": "Terminal coding agent",
+  "what": "An open-source terminal coding agent and multi-agent runtime engineered to write code, run tasks, and manage context efficiently.",
+  "why": "Coding agents frequently burn context and rack up high API bills by re-reading whole codebases. Reach for this when you want a fast coding agent in your terminal or CI pipeline that supports multiple providers (MiniMax, Anthropic, OpenAI, Gemini) and cuts token consumption.",
+  "level": "setup",
+  "start": "mcode",
+  "caution": "Executes shell commands and sandboxed code directly in your workspace; requires either a MiniMax account plan or your own API keys.",
+  "alts": [
+   "anthropics/claude-code",
+   "Aider-AI/aider",
+   "anomalyco/opencode"
+  ],
+  "packages": [],
+  "plain": "An AI assistant in your command screen that edits code and fixes bugs while spending less on AI text fees.",
+  "tags": [
+   "code",
+   "save",
+   "automate"
+  ],
+  "useFor": [
+   "Edit and debug code inside your terminal",
+   "Run automated code reviews in CI pipelines",
+   "Delegate long-running programming tasks to sub-agents"
+  ],
+  "steps": [
+   "Install the MiniMax Code app or CLI tool on your system.",
+   "Log into your MiniMax account or supply your preferred API key.",
+   "Run `mcode` in your project folder to open the terminal agent.",
+   "Type tasks, toggle planning with `/plan`, or inspect diffs with `/review`."
+  ],
+  "repo": "MiniMax-AI/minimax-code",
+  "at": "2026-12-10",
+  "source": "trending"
+ },
+ "Misakago/langcore-live2d-studio": {
+  "cat": "media",
+  "kind": "Live2D avatar studio",
+  "what": "A browser-based WebGL engine that turns layered character art into an animated Live2D avatar driven by local webcam face tracking.",
+  "why": "Building interactive 2D anime avatars typically requires proprietary Live2D runtimes and manual rigging. Reach for this to run and test interactive 2D avatars in a web browser without vendor toolkits.",
+  "level": "easy",
+  "start": "Visit https://langcore-live2d-studio.togetherconsider.workers.dev in your browser",
+  "caution": "Code is AGPL-3.0 but the included character assets are restricted under CC BY-NC-ND 4.0 (non-commercial, no derivatives). Project links include referral tracking codes.",
+  "alts": [
+   "hacksider/Deep-Live-Cam",
+   "AUTOMATIC1111/stable-diffusion-webui"
+  ],
+  "packages": [],
+  "plain": "Turn a single 2D character drawing into an animated avatar that mimics your facial expressions through your webcam.",
+  "tags": [
+   "media",
+   "private"
+  ],
+  "useFor": [
+   "Animate 2D anime characters directly inside your web browser",
+   "Mirror your facial expressions in real time using your webcam",
+   "Create interactive avatar rigs from AI-separated character sheets"
+  ],
+  "steps": [
+   "Open the live web demo in your desktop or mobile browser.",
+   "Grant camera access to enable real-time local facial tracking.",
+   "Interact with the avatar or load community character packs."
+  ],
+  "repo": "Misakago/langcore-live2d-studio",
+  "at": "2026-12-10",
+  "source": "trending"
+ },
+ "forcedotcom/sf-skills": {
+  "cat": "harness",
+  "kind": "Salesforce agent skills",
+  "what": "A curated library of agent skills and plugins for developing, testing, and deploying Salesforce applications.",
+  "why": "AI assistants often struggle with Salesforce-specific metadata and platform quirks. Reach for this to give tools like Claude Code or Codex native Salesforce development capabilities.",
+  "level": "setup",
+  "start": "npx skills add forcedotcom/sf-skills",
+  "caution": "The maintainers note that skills and plugins evolve rapidly and may be restructured, renamed, or removed between releases without stability guarantees.",
+  "alts": [
+   "addyosmani/agent-skills",
+   "google/skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [
+   "skills"
+  ],
+  "plain": "A collection of instructions that teach AI coding assistants how to build and deploy Salesforce applications.",
+  "tags": [
+   "code",
+   "supercharge",
+   "apps"
+  ],
+  "useFor": [
+   "Generate Salesforce Apex code and automated flows",
+   "Build Lightning Web Components using AI agents",
+   "Deploy Salesforce apps directly from natural language prompts"
+  ],
+  "steps": [
+   "Add the standalone skills by running `npx skills add forcedotcom/sf-skills`.",
+   "Or configure the Salesforce Development plugin in Claude Code or Codex CLI following the plugin documentation.",
+   "Ask your coding assistant in plain English to create or deploy Salesforce components."
+  ],
+  "repo": "forcedotcom/sf-skills",
+  "at": "2026-12-10",
+  "source": "trending"
+ },
+ "sherwinvishesh/clara": {
+  "cat": "harness",
+  "kind": "agent project manager",
+  "what": "A Git-backed project board and wiki stored directly as Markdown in your codebase for humans and coding agents to collaborate on tasks.",
+  "why": "Standard issue trackers are disconnected from coding agents, and raw agents lack structured task memory and boundaries. Reach for Clara to let agents pick up tickets in isolated Git worktrees and submit work for human approval.",
+  "level": "setup",
+  "start": "npx clara-ipm demo",
+  "caution": "",
+  "alts": [
+   "gsd-build/get-shit-done",
+   "github/spec-kit",
+   "bmad-code-org/BMAD-METHOD"
+  ],
+  "packages": [
+   "clara-ipm"
+  ],
+  "plain": "A project task board stored inside your code folder that AI coding assistants can read, update, and work through.",
+  "tags": [
+   "code",
+   "automate",
+   "supercharge"
+  ],
+  "useFor": [
+   "Manage development tasks for coding agents directly in Markdown",
+   "Assign tickets to agents like Claude Code in isolated Git worktrees",
+   "Review agent pull requests and automated test checks before merging"
+  ],
+  "steps": [
+   "Explore the interactive agent simulation by running `npx clara-ipm demo`.",
+   "Add it to your project with `npm install --save-dev clara-ipm`.",
+   "Initialize the board and agent tools with `npx clara init`.",
+   "View the visual task board in your browser with `npx clara serve`."
+  ],
+  "repo": "sherwinvishesh/clara",
+  "at": "2026-12-10",
+  "source": "trending"
+ },
+ "kaomei/explainer-video": {
+  "cat": "media",
+  "kind": "3D video generator",
+  "what": "Generates 1080p 3D explainer and product launch videos using pure-code WebGL and Three.js templates through coding assistants or the command line.",
+  "why": "Creating custom 3D animations and explainer videos typically requires expensive generative video platforms or complex 3D software. Reach for this to generate deterministic, code-based launch videos and visual explainers locally without video API subscription fees.",
+  "level": "easy",
+  "start": "npx github:kaomei/explainer-video vercel/ai",
+  "caution": "Requires Node.js installed locally to execute rendering, and generating custom styles through coding assistants requires an active assistant environment like Claude Code, Codex, or Cursor.",
+  "alts": [
+   "heygen-com/hyperframes",
+   "threerocks/article2media",
+   "openfilm/openfilm"
+  ],
+  "packages": [],
+  "plain": "Creates sharp 3D product launch and explainer videos from text prompts without charging any expensive video fees.",
+  "tags": [
+   "media",
+   "save",
+   "supercharge"
+  ],
+  "useFor": [
+   "Turn software projects into 3D animated launch videos",
+   "Generate faceless explainer videos for YouTube and social media",
+   "Visualize data and comparisons with physical 3D motion graphics"
+  ],
+  "steps": [
+   "Run `npx github:kaomei/explainer-video <repo-name>` to turn any project into a 3D launch video.",
+   "Or link the skill to your coding assistant and install dependencies.",
+   "Ask your AI assistant to generate a 3D animated film with your preferred style and topic."
+  ],
+  "repo": "kaomei/explainer-video",
+  "at": "2026-12-10",
+  "source": "trending"
+ },
+ "DicSeek/gemlatch": {
+  "cat": "coding",
+  "kind": "Gemini MCP coding bridge",
+  "what": "GemLatch is a local Rust gateway that connects Gemini Web to your codebase through official Model Context Protocol tools.",
+  "why": "Reach for it when you want to use free Gemini Web as a coding agent or offload heavy background tasks from Claude Code to save money.",
+  "level": "setup",
+  "start": "./gemlatch --root /path/to/your/project --allowlist ./allowlist.toml --key-file ./secret.key",
+  "caution": "Reuses personal Gemini Web accounts and browser sessions, which may violate Google terms of service and risk account restrictions. Requires a public HTTPS tunnel.",
+  "alts": [
+   "anthropics/claude-code",
+   "cline/cline",
+   "RooCodeInc/Roo-Code"
+  ],
+  "packages": [],
+  "plain": "Lets free web Gemini inspect, edit, and run tasks on your computer files to save money on paid AI.",
+  "tags": [
+   "code",
+   "save",
+   "automate"
+  ],
+  "useFor": [
+   "Use Gemini Web directly to inspect, edit, and rollback local code",
+   "Delegate long coding tasks from Claude Code to Gemini to cut costs",
+   "Run isolated Git worktree changes safely with sandboxed file permissions"
+  ],
+  "steps": [
+   "Download the GemLatch release binary and start the server pointing to your project directory.",
+   "Expose port 3006 over a public HTTPS tunnel with `ngrok http 127.0.0.1:3006`.",
+   "Add your secret HTTPS endpoint into Gemini Web Developer Mode and mention the app name in chat."
+  ],
+  "repo": "DicSeek/gemlatch",
+  "at": "2026-12-10",
+  "source": "trending"
+ },
+ "SergiioB/xe-serve": {
+  "cat": "local",
+  "kind": "Intel GPU model runner",
+  "what": "A standalone C++ inference engine and server tailored specifically for Intel Arc Xe2 Battlemage graphics cards.",
+  "why": "Most local AI tools target Nvidia hardware and run poorly or require heavy dependencies on Intel cards. Reach for this to run large models quickly on Intel Arc GPUs without Python or PyTorch runtimes.",
+  "level": "setup",
+  "start": "./install.sh --install-bin",
+  "caution": "Requires specific Intel Arc Xe2 hardware (B570, B580, or Pro B50–B70) and Intel Level-Zero drivers on Linux or Docker.",
+  "alts": [
+   "openvinotoolkit/openvino",
+   "vllm-project/vllm",
+   "ollama/ollama"
+  ],
+  "packages": [],
+  "plain": "Runs AI models locally at high speeds on Intel Arc graphics cards without needing extra programming tools.",
+  "tags": [
+   "private",
+   "save",
+   "code"
+  ],
+  "useFor": [
+   "Serve local models on Intel Arc Battlemage graphics cards",
+   "Connect local AI to coding tools like Claude Code or Codex",
+   "Stream large models on budget graphics cards using memory offloading"
+  ],
+  "steps": [
+   "Install Intel Level-Zero GPU drivers, cmake, and g++ on Linux.",
+   "Clone the repository and run `./install.sh --install-bin` to compile the binary.",
+   "Run `xe-serve --list-devices` to ensure your Intel Arc card is detected.",
+   "Launch your preferred model with the tailored hardware setup command."
+  ],
+  "repo": "SergiioB/xe-serve",
+  "at": "2026-12-10",
+  "source": "trending"
  }
 }
