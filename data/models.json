@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "providers": {
   "anthropic": {
    "name": "Anthropic",
@@ -84,13 +84,13 @@
   {
    "id": "astra",
    "p": "openai",
-   "name": "GPT-6.2 Astra",
+   "name": "GPT-6.3 Astra",
    "tier": "Frontier",
    "best": "OpenAI's strongest: coding, computer and browser use, science, professional work.",
    "in": 8,
    "out": 40,
    "ctx": "1.05M",
-   "released": "2026-11-17",
+   "released": "2026-12-11",
    "note": "'Astra Pro' is the same model with reasoning mode set to pro: thinks longer, better on hard tasks."
   },
   {
