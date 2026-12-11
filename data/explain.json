@@ -29386,5 +29386,388 @@
   "repo": "51bodila/all-uncensored-ai",
   "at": "2026-12-10",
   "source": "trending"
+ },
+ "KKKKhazix/khazix-skills": {
+  "cat": "harness",
+  "kind": "AI agent skills",
+  "what": "A collection of seven specialized skills and workflows for Claude Code, Codex, and over 40 compatible AI coding agents.",
+  "why": "It gives your AI coding assistants pre-built capabilities to definition-check long-running goals, delegate work across multiple local AI models, clean disk storage, and maintain project documentation. Reach for it to streamline developer workflows without building custom commands from scratch.",
+  "level": "setup",
+  "start": "codex plugin marketplace add KKKKhazix/khazix-skills",
+  "caution": "Disk cleanup tools scan your storage and can delete files, while multi-model collaboration tools require installed and logged-in local command-line helpers.",
+  "alts": [
+   "addyosmani/agent-skills",
+   "obra/superpowers",
+   "bmad-code-org/BMAD-METHOD"
+  ],
+  "packages": [],
+  "plain": "A set of tools for AI assistants that help them clean system files, write docs, and ask other AI tools for help.",
+  "tags": [
+   "supercharge",
+   "code",
+   "automate"
+  ],
+  "useFor": [
+   "Orchestrate multiple local AI tools to review code and generate alternative solutions",
+   "Turn vague ideas into structured goal lists for long-running AI tasks",
+   "Scan system storage and clean temporary files through a local web report"
+  ],
+  "steps": [
+   "Ask your AI agent to install a skill directly using its GitHub repository URL",
+   "Run `codex plugin marketplace add KKKKhazix/khazix-skills` to install all skills at once",
+   "Trigger skills inside your AI chat using phrases like 'check storage' or commands like `/neat`"
+  ],
+  "repo": "KKKKhazix/khazix-skills",
+  "at": "2026-12-11",
+  "source": "trending"
+ },
+ "MervinPraison/PraisonAI": {
+  "cat": "frameworks",
+  "kind": "Private AI agent framework",
+  "what": "PraisonAI is an open-source Python framework for building single and multi-agent AI systems that can run fully offline.",
+  "why": "It enables developers to build custom automated workflows and deploy autonomous agents on local hardware without sending sensitive data to cloud services. Reach for it when building privacy-focused applications or operating in regulated environments.",
+  "level": "dev",
+  "start": "`pip install praisonai`",
+  "caution": "",
+  "alts": [
+   "crewAIInc/crewAI",
+   "langchain-ai/langgraph",
+   "microsoft/autogen"
+  ],
+  "packages": [
+   "praisonai",
+   "praisonaiagents",
+   "praisonai-bot",
+   "praisonai-code",
+   "praisonai-mcp",
+   "praisonai-train"
+  ],
+  "plain": "Build multi-step AI helpers that run on your own computer without sending your data to external companies.",
+  "tags": [
+   "private",
+   "automate",
+   "code"
+  ],
+  "useFor": [
+   "Build multi-agent workflows running fully offline with local models",
+   "Deploy AI chat assistants to Slack Discord Telegram and WhatsApp",
+   "Fine-tune open models on private hardware using past agent runs"
+  ],
+  "steps": [
+   "Install the framework with `pip install praisonai`",
+   "Set your model provider key or start a local runner like Ollama",
+   "Create and run your agent using the Python library or YAML configuration"
+  ],
+  "repo": "MervinPraison/PraisonAI",
+  "at": "2026-12-11",
+  "source": "trending"
+ },
+ "weave-os/router": {
+  "cat": "gateway",
+  "kind": "Model routing proxy",
+  "what": "A smart API proxy that routes prompt requests to the optimal model provider in real time.",
+  "why": "Manually switching between AI models for different tasks is tedious and inflates API costs. Reach for this tool to dynamically pick the fastest or cheapest model for every prompt without changing your workflow.",
+  "level": "setup",
+  "start": "npx @weave-os/router",
+  "caution": "",
+  "alts": [
+   "BerriAI/litellm",
+   "Portkey-AI/gateway",
+   "songquanpeng/one-api"
+  ],
+  "packages": [
+   "@weave-os/router"
+  ],
+  "plain": "A smart proxy that sends your questions to the right artificial intelligence model to lower your bills.",
+  "tags": [
+   "save",
+   "code",
+   "connect"
+  ],
+  "useFor": [
+   "Route prompts to cheaper models automatically",
+   "Connect tools like Claude Code or Cursor",
+   "Track usage across multiple AI providers"
+  ],
+  "steps": [
+   "Run `npx @weave-os/router` to launch the guided configuration setup.",
+   "Select your AI coding tool to automatically configure it with the router.",
+   "Use your tool normally while prompts are routed to the best model."
+  ],
+  "repo": "weave-os/router",
+  "at": "2026-12-11",
+  "source": "trending"
+ },
+ "Covex-Code/covex-neuron": {
+  "cat": "local",
+  "kind": "Trainium inference engine",
+  "what": "An open-source AI serving engine built on vLLM to run large language models on AWS Trainium hardware.",
+  "why": "It optimizes text generation performance and handles multiple simultaneous users on AWS Trainium2 hardware. Reach for it when hosting massive models like Amazon Ergo on AWS infrastructure.",
+  "level": "setup",
+  "start": "git clone https://github.com/Covex-Code/covex-neuron.git",
+  "caution": "Requires specialized AWS Trainium hardware (such as trn2.48xlarge instances) and initial model compilation can take nearly an hour.",
+  "alts": [
+   "vllm-project/vllm",
+   "sgl-project/sglang",
+   "ollama/ollama"
+  ],
+  "packages": [],
+  "plain": "Runs large AI text generators on specialized Amazon computer chip servers.",
+  "tags": [
+   "private",
+   "apps",
+   "save"
+  ],
+  "useFor": [
+   "Host large AI models on AWS Trainium chips",
+   "Serve the Amazon Ergo 1.1T parameter model",
+   "Increase text generation speeds for concurrent users"
+  ],
+  "steps": [
+   "Clone the repository with `git clone https://github.com/Covex-Code/covex-neuron.git`",
+   "Install the engine inside an AWS Neuron environment using `pip install -e .`",
+   "Start serving your model using the `vllm serve` command with your model path"
+  ],
+  "repo": "Covex-Code/covex-neuron",
+  "at": "2026-12-11",
+  "source": "trending"
+ },
+ "erkamyaman/sleepytoken": {
+  "cat": "coding",
+  "kind": "overnight agent scheduler",
+  "what": "Spends leftover consumer AI subscription tokens while you sleep to build projects from your notes and chat history.",
+  "why": "Unused AI subscription limits reset daily, wasting allowance. Reach for this when you want to put idle quotas to work overnight without manual oversight.",
+  "level": "setup",
+  "start": "brew install erkamyaman/tap/sleepytoken",
+  "caution": "This tool pools and reuses paid consumer subscription logins (Claude, ChatGPT, Gemini, Copilot, etc.) as an automated background agent, which may break provider terms of service and risk your account.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "openinterpreter/openinterpreter"
+  ],
+  "packages": [
+   "sleepytoken"
+  ],
+  "plain": "An automated program that uses your leftover daily AI credits while you sleep to build things from your notes.",
+  "tags": [
+   "code",
+   "automate",
+   "knowledge",
+   "save"
+  ],
+  "useFor": [
+   "Build projects from notes overnight",
+   "Research topics using leftover AI limits",
+   "Generate demo videos and documentation while sleeping"
+  ],
+  "steps": [
+   "Install the tool using Homebrew or npm.",
+   "Run `sleepytoken status` to check which agents and remaining token budgets are detected.",
+   "Run `sleepytoken run --until 07:30` before going to sleep to let agents work through your idea queue."
+  ],
+  "repo": "erkamyaman/sleepytoken",
+  "at": "2026-12-11",
+  "source": "trending"
+ },
+ "petergyang/video-explainer": {
+  "cat": "harness",
+  "kind": "Video Generator Add-on",
+  "what": "Turn any topic, document, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style.",
+  "why": "It solves the problem of AI tools outputting boring static slide decks when you want engaging motion graphics or 3D visuals. Reach for it when you want your AI coding assistant to create polished video explainers from text or code.",
+  "level": "setup",
+  "start": "npx skills add petergyang/video-explainer --skill video-explainer --global --yes",
+  "caution": "This tool reuses consumer subscription logins or external APIs like Gemini, which may break provider terms and risk your account if abused. It also downloads substantial external dependencies like FFmpeg and Python tools.",
+  "alts": [
+   "heygen-com/hyperframes",
+   "harry0703/MoneyPrinterTurbo"
+  ],
+  "packages": [],
+  "plain": "Turns text, files, or web pages into short animated videos using your coding assistant.",
+  "tags": [
+   "media",
+   "docs",
+   "supercharge"
+  ],
+  "useFor": [
+   "Create 1-minute video explainers from documents or codebases",
+   "Generate 3D camera flythroughs and motion graphics with AI",
+   "Add synchronized voiceovers and captions to generated videos"
+  ],
+  "steps": [
+   "Install the skill globally using your assistant or npx.",
+   "Run your assistant with the video explainer command pointing to a topic or URL.",
+   "Pick a visual style like motion, illustrated, or 3D when prompted.",
+   "Review the rendered draft video in your browser and provide feedback."
+  ],
+  "repo": "petergyang/video-explainer",
+  "at": "2026-12-11",
+  "source": "trending"
+ },
+ "SamuelZ12/research-sources": {
+  "cat": "harness",
+  "kind": "AI Agent Skill",
+  "what": "Lets AI agents read what web search misses on X, Reddit, Hacker News, YouTube, and other sites.",
+  "why": "Web search often misses discussions and data on social and media platforms, so you reach for this when your coding agent needs to fetch posts, comments, or transcripts directly from those sites.",
+  "level": "setup",
+  "start": "uv tool install research-sources",
+  "caution": "Some features reuse your own browser session or consumer logins for X, Reddit, and TikTok, which may break provider terms of service and risk your account.",
+  "alts": [
+   "Panniantong/Agent-Reach",
+   "mvanhorn/last30days-skill"
+  ],
+  "packages": [
+   "research-sources"
+  ],
+  "plain": "A command-line helper that lets artificial intelligence assistants read posts from social media and video sites.",
+  "tags": [
+   "research",
+   "supercharge"
+  ],
+  "useFor": [
+   "Read X posts and threads",
+   "Search Hacker News discussions",
+   "Fetch YouTube video transcripts"
+  ],
+  "steps": [
+   "Install Python 3.11 or newer and uv on your computer.",
+   "Run `uv tool install research-sources` in your terminal.",
+   "Add the skill to your coding assistant or agent."
+  ],
+  "repo": "SamuelZ12/research-sources",
+  "at": "2026-12-11",
+  "source": "trending"
+ },
+ "ThinkOffApp/tensorfold-iphone": {
+  "cat": "local",
+  "kind": "offline iphone llm",
+  "what": "Run an open-weight language model locally on an iPhone for offline voice and text chat.",
+  "why": "To chat with a capable language model directly on your mobile device without sending data to the cloud or needing an internet connection. Reach for this when you want completely private, offline mobile AI.",
+  "level": "setup",
+  "start": "zig build",
+  "caution": "Requires a paid Apple Developer account for the increased memory limit entitlement and has only been tested on the iPhone 16 Pro Max.",
+  "alts": [
+   "ollama/ollama",
+   "janhq/jan",
+   "nomic-ai/gpt4all"
+  ],
+  "packages": [],
+  "plain": "Run large AI models directly on your smartphone without an internet connection.",
+  "tags": [
+   "private",
+   "media"
+  ],
+  "useFor": [
+   "Chat with an AI model offline on your phone",
+   "Use voice commands and spoken replies without a server",
+   "Keep conversations completely private on your device"
+  ],
+  "steps": [
+   "Clone this repository and its engine dependencies onto your Mac.",
+   "Open the project in Xcode and configure your signing team.",
+   "Build and run the app on your connected iPhone."
+  ],
+  "repo": "ThinkOffApp/tensorfold-iphone",
+  "at": "2026-12-11",
+  "source": "trending"
+ },
+ "aishadiaodeqishui/agy-monitor": {
+  "cat": "harness",
+  "kind": "all-in-one console",
+  "what": "An all-in-one control console for Antigravity with live quota tracking, context compression, desktop wallpapers, custom inputs, and an AI desktop pet.",
+  "why": "Use this tool to monitor token usage, save on context costs, and heavily customize the visual interface and behavior of your coding workspace.",
+  "level": "easy",
+  "start": "irm https://raw.githubusercontent.com/aishadiaodeqishui/agy-monitor/main/scripts/install.ps1 | iex",
+  "caution": "This tool interacts with and modifies proprietary software environments, which may violate provider terms of service or risk your account.",
+  "alts": [
+   "antigravity",
+   "codex"
+  ],
+  "packages": [],
+  "plain": "An all-in-one control console that tracks your usage, saves text space, and customizes your coding workspace theme.",
+  "tags": [
+   "code",
+   "save",
+   "supercharge"
+  ],
+  "useFor": [
+   "Monitor live token quota and context usage",
+   "Save on token costs with context compression",
+   "Customize the coding workspace interface and wallpapers"
+  ],
+  "steps": [
+   "Ensure you have Node.js version 22.5.0 or newer installed.",
+   "Run the installation command in your terminal or PowerShell.",
+   "Open Antigravity, go to Customizations, Plugins, and enable the AGY Console switch."
+  ],
+  "repo": "aishadiaodeqishui/agy-monitor",
+  "at": "2026-12-11",
+  "source": "trending"
+ },
+ "AvalancheTurkey/Claude-BugHunter-Lite": {
+  "cat": "harness",
+  "kind": "security skill pack",
+  "what": "Trimmed security skill bundle for Claude Code focused on bug hunting and red-team work.",
+  "why": "Helps security researchers find vulnerabilities efficiently without wasting context space on unused skills. Reach for this when doing bug bounties or penetration testing with Claude Code.",
+  "level": "easy",
+  "start": "/lite",
+  "caution": "Unofficial community fork that integrates with consumer AI coding interfaces.",
+  "alts": [
+   "elementalsouls/Claude-BugHunter",
+   "vxcontrol/pentagi"
+  ],
+  "packages": [],
+  "plain": "A security add-on that helps your AI assistant find bugs and security flaws in code.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Hunt for web and API security vulnerabilities",
+   "Run fast security triage sweeps",
+   "Analyze application targets offline"
+  ],
+  "steps": [
+   "Download the bundle from the repository release page and extract it into your coding assistant skills directory.",
+   "Open your coding assistant and type `/lite` to switch to triage mode or `/hunt` to start a full hunt.",
+   "Describe your target to load only the relevant security skill pack."
+  ],
+  "repo": "AvalancheTurkey/Claude-BugHunter-Lite",
+  "at": "2026-12-11",
+  "source": "trending"
+ },
+ "MANMAY01-bug/local-llm-chat-ui": {
+  "cat": "local",
+  "kind": "Windows Chat App",
+  "what": "A portable Windows executable for running GGUF language models locally with a browser-based chat interface.",
+  "why": "When you want to run offline AI models on your own machine without installing complex software, writing configuration files, or sending data to the cloud.",
+  "level": "easy",
+  "start": "llm-win1.0.exe",
+  "caution": "Requires Windows 10/11 x64 and manual download of model weights. Large models require a dedicated graphics card with enough video memory.",
+  "alts": [
+   "ollama/ollama",
+   "janhq/jan",
+   "nomic-ai/gpt4all"
+  ],
+  "packages": [],
+  "plain": "Chat with private AI models running directly on your computer without internet access.",
+  "tags": [
+   "private",
+   "knowledge",
+   "media"
+  ],
+  "useFor": [
+   "Chat with offline artificial intelligence models",
+   "Keep chat history and conversations strictly private on your computer",
+   "Experiment with different downloaded model files"
+  ],
+  "steps": [
+   "Place the executable, configuration file, and required library in the same folder.",
+   "Double-click the main application file to launch it.",
+   "Select your downloaded model file when prompted.",
+   "Use the browser window that opens automatically to start chatting."
+  ],
+  "repo": "MANMAY01-bug/local-llm-chat-ui",
+  "at": "2026-12-11",
+  "source": "trending"
  }
 }
