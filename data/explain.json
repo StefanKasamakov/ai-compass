@@ -29769,5 +29769,149 @@
   "repo": "MANMAY01-bug/local-llm-chat-ui",
   "at": "2026-12-11",
   "source": "trending"
+ },
+ "xintu1314/screenbench": {
+  "cat": "harness",
+  "kind": "UI design MCP harness",
+  "what": "ScreenBench is a local visual workbench and Model Context Protocol server that gives AI coding agents cohesive design systems, multi-screen previews, and click-to-annotate feedback.",
+  "why": "AI coding assistants often lose visual consistency across multiple screens. Use this to provide design tokens, micro-interactions, and a local canvas so agents like Claude Code or Cursor build aligned interfaces.",
+  "level": "setup",
+  "start": "npm i -g screenbench",
+  "caution": "The core tool and 24 design systems are free under MIT, but extra styles, advanced physics motions, and multi-project cloud sync require a paid commercial license.",
+  "alts": [
+   "anthropics/claude-code",
+   "thesysdev/openui",
+   "shadcn/improve"
+  ],
+  "packages": [
+   "screenbench"
+  ],
+  "plain": "A visual canvas and design guide that helps AI coding tools build consistent mobile screens without visual drift.",
+  "tags": [
+   "apps",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Give AI agents consistent design tokens and layout rules",
+   "Preview multi-screen mobile app flows side-by-side locally",
+   "Click interface elements to leave visual feedback notes for AI"
+  ],
+  "steps": [
+   "Install the CLI globally with `npm i -g screenbench`.",
+   "Configure your coding agent using `screenbench setup --dir ./design`.",
+   "Start the multi-screen canvas workbench with `screenbench serve --dir ./design`.",
+   "Prompt your agent to fetch design context and write screens into your design directory."
+  ],
+  "repo": "xintu1314/screenbench",
+  "at": "2026-12-12",
+  "source": "trending"
+ },
+ "gogoymh/ontology-anything": {
+  "cat": "memory",
+  "kind": "Knowledge graph extractor",
+  "what": "A stateless Rust engine and CLI that extracts schema-verified knowledge graph entities and relations with exact source citations from text, documents, audio, and video.",
+  "why": "Extracting structured facts from mixed file formats usually requires messy pipelines and risks AI hallucinations. Reach for this when building long-term agent memory or grounded RAG from messy multi-format archives.",
+  "level": "setup",
+  "start": "cargo install --git https://github.com/gogoymh/ontology-anything",
+  "caution": "Requires external tools like ffmpeg for video processing and an OpenRouter API key for multimodal model inference.",
+  "alts": [
+   "microsoft/graphrag",
+   "HKUDS/LightRAG",
+   "getzep/graphiti"
+  ],
+  "packages": [],
+  "plain": "Turns documents, audio, and videos into structured knowledge graphs, proving every fact with an exact source quote.",
+  "tags": [
+   "knowledge",
+   "research",
+   "connect"
+  ],
+  "useFor": [
+   "Extract structured graphs and relationships from PDFs, audio, or video files",
+   "Build grounded knowledge bases for RAG systems with verified source citations",
+   "Parse structured tabular files locally without sending data to an AI model"
+  ],
+  "steps": [
+   "Install the tool with `cargo install --git https://github.com/gogoymh/ontology-anything` or download a release binary.",
+   "Run `ontology-anything doctor` to verify system requirements like ffmpeg.",
+   "Extract structured facts offline from spreadsheets or tables using `ontology-anything extract examples/team.csv --offline`.",
+   "Set `OPENROUTER_API_KEY` to extract facts from prose, images, or multimedia with custom schemas."
+  ],
+  "repo": "gogoymh/ontology-anything",
+  "at": "2026-12-12",
+  "source": "trending"
+ },
+ "mirabase/mirabase": {
+  "cat": "memory",
+  "kind": "agent shared storage",
+  "what": "Mirabase is an open-source platform that gives AI agents and humans a shared, version-controlled file system, knowledge base, and long-term memory.",
+  "why": "It stops context fragmentation across multiple agents by keeping versioned files, cited memories, and search index in one centralized hub outside the agents.",
+  "level": "setup",
+  "start": "curl -fsSL https://raw.githubusercontent.com/mirabase/mirabase/main/scripts/install.sh | sh",
+  "caution": "",
+  "alts": [
+   "mem0ai/mem0",
+   "letta-ai/letta",
+   "getzep/graphiti"
+  ],
+  "packages": [
+   "@mirabase/sdk",
+   "mirabase"
+  ],
+  "plain": "A shared storage drive where AI helpers and people keep files, search notes, and remember past facts accurately.",
+  "tags": [
+   "knowledge",
+   "supercharge",
+   "connect"
+  ],
+  "useFor": [
+   "Share versioned files and notes across multiple AI assistants",
+   "Supply agents with precise, cited memories within strict size limits",
+   "Search document meaning and history across teams using MCP"
+  ],
+  "steps": [
+   "Run the installer script `curl -fsSL https://raw.githubusercontent.com/mirabase/mirabase/main/scripts/install.sh | sh` to pull Docker images.",
+   "Navigate to the mirabase directory and evaluate the starter environment variables.",
+   "Connect your coding agent or chat tool using the local MCP link."
+  ],
+  "repo": "mirabase/mirabase",
+  "at": "2026-12-12",
+  "source": "trending"
+ },
+ "aktor-lab/Qwen4-TensorFold-FITQ": {
+  "cat": "local",
+  "kind": "serving recipes",
+  "what": "A set of verified configs, scripts, and quant recipes to run Qwen4-35B-A3B using TensorFold on modern graphics cards.",
+  "why": "Use this to serve Qwen4 locally at very high speeds and long context windows on NVIDIA Blackwell or Apple Silicon hardware.",
+  "level": "setup",
+  "start": "./scripts/install.sh",
+  "caution": "Requires specific high-end hardware (NVIDIA Blackwell sm_120/sm_121 or Apple Silicon) and builds custom Zig/CUDA components.",
+  "alts": [
+   "vllm-project/vllm",
+   "sgl-project/sglang",
+   "ollama/ollama"
+  ],
+  "packages": [],
+  "plain": "Run the Qwen4 AI model locally at top speed on supported graphics cards with long document support.",
+  "tags": [
+   "private",
+   "code",
+   "save"
+  ],
+  "useFor": [
+   "Run high-speed local AI models on Blackwell graphics cards",
+   "Serve OpenAI-compatible endpoints with up to 256K context",
+   "Offload large models efficiently on 16GB cards with system memory"
+  ],
+  "steps": [
+   "Clone the repository with `git clone https://github.com/aktor-lab/Qwen4-TensorFold-FITQ && cd Qwen4-TensorFold-FITQ`",
+   "Run `./scripts/install.sh` to auto-detect hardware, build TensorFold, and download verified weights",
+   "Start the local server using `./tools/start.sh --preset rtx-pro-6000`",
+   "Verify the installation in another terminal by running `./tools/verify.sh`"
+  ],
+  "repo": "aktor-lab/Qwen4-TensorFold-FITQ",
+  "at": "2026-12-12",
+  "source": "trending"
  }
 }

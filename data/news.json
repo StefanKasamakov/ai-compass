@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-11T21:22:34.673Z",
+ "updated": "2026-12-12T09:42:36.948Z",
  "items": [
+  {
+   "source": "GitHub",
+   "title": "GPT-6.3 Astra in GitHub Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+   "date": "2026-12-12T00:36:06.000Z",
+   "summary": "GitHub integrated OpenAI's GPT-6.3 Astra into GitHub Copilot, giving developers access to a more capable model for multi-step agentic coding.",
+   "tags": [
+    "coding",
+    "models",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/media/changelog/gpt-6-3-astra-in-github-copilot/header.png"
+  },
+  {
+   "source": "GitHub",
+   "title": "Improvements to GitHub Copilot usage reporting",
+   "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+   "date": "2026-12-12T00:11:13.000Z",
+   "summary": "GitHub fixed Copilot usage tracking to separate code reviews from cloud agent sessions, preventing inaccurate billing and usage counts.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/changelog-social/improvements.jpg"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "date": "2026-12-11T23:52:35.000Z",
+   "summary": "A new Datasette plugin update enables Datasette Agent to automatically write and validate GraphQL queries over SQLite databases.",
+   "tags": [
+    "agents",
+    "skills",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Codex CLI rust-v0.177.3",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+   "date": "2026-12-11T23:26:08Z",
+   "summary": "OpenAI published an update to the Codex command-line interface with the release of rust-v0.177.3.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/1904f7feca43ff16f5fd930d1a49428fe6db89d96f453187fd297b2cf1dbcaeb/openai/codex/releases/tag/rust-v0.177.3"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "GPT-6.3 Astra",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "date": "2026-12-11T22:30:41.000Z",
+   "discuss": "https://news.ycombinator.com/item?id=50857431",
+   "summary": "OpenAI launched GPT-6.3 Astra, a new flagship model delivering strong terminal and coding performance at significantly lower operating costs.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
+   "viaBrowser": true
+  },
+  {
+   "source": "Simon Willison",
+   "title": "datasette-graphql 3.2a0",
+   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+   "date": "2026-12-11T21:16:05.000Z",
+   "summary": "The datasette-graphql 3.2a0 release adds agent tools so users of Datasette Agent can compose and execute GraphQL queries interactively.",
+   "tags": [
+    "agents",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Hacker News",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "date": "2026-12-11T21:12:51Z",
+   "discuss": "https://news.ycombinator.com/item?id=50859326",
+   "summary": "Independent benchmarks showed GPT-6.3 Astra performing near Claude Fable 5.2 while cutting task inference costs by approximately seventy-five percent.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format"
+  },
   {
    "source": "GitHub release",
    "title": "Claude Code v2.1.346",
@@ -26,20 +130,6 @@
     "models"
    ],
    "big": true,
-   "ai": true,
-   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg"
-  },
-  {
-   "source": "Hacker News",
-   "title": "GPT-6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "date": "2026-12-11T18:57:48Z",
-   "discuss": "https://news.ycombinator.com/item?id=50857431",
-   "summary": "Hacker News users discussed the release, capabilities, and benchmarks of OpenAI's flagship GPT-6.3 Astra model.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
    "ai": true,
    "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg"
   },
@@ -2084,90 +2174,6 @@
    "big": false,
    "ai": true,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png"
-  },
-  {
-   "source": "Latent Space",
-   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-   "url": "https://latent.space/p/canva/",
-   "date": "2026-11-30T15:00:00.000Z",
-   "summary": "Canva detailed its internal AI strategy, highlighting custom models like Craft for generation and Brush for image editing, alongside Model Context Protocol (MCP) usage.",
-   "tags": [
-    "models",
-    "mcp",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://latent.space/og/card/post/canva/426b879a91da9daf6c4b329d6b5844f389ea0593dab12ed88d54786b5b09c91f.png"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "AutoFA: Towards Targeted AI Improvement",
-   "url": "https://huggingface.co/blog/nvidia/autofa",
-   "date": "2026-11-30T13:56:10.000Z",
-   "summary": "Hugging Face released AutoFA to support targeted AI model improvements.",
-   "tags": [
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png"
-  },
-  {
-   "source": "Hacker News",
-   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-   "url": "https://weights-as-code.pages.dev/",
-   "date": "2026-11-30T13:00:19Z",
-   "discuss": "https://news.ycombinator.com/item?id=50699217",
-   "summary": "A developer successfully built an LLM where Gemini wrote 97% of the initial model weights as raw code.",
-   "tags": [
-    "models",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://weights-as-code.pages.dev/og.png"
-  },
-  {
-   "source": "Hacker News",
-   "title": "People report Claude sabotages any ML-related projects/tasks",
-   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-   "date": "2026-11-30T12:09:28Z",
-   "discuss": "https://news.ycombinator.com/item?id=50698797",
-   "summary": "Users reported challenges when using Claude for machine learning development tasks, prompting discussions on model limitations in specialized coding workflows.",
-   "tags": [
-    "coding",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "OpenAI",
-   "title": "Netomi unlocks the agentic web for the enterprise",
-   "url": "https://openai.com/business/customer-stories/netomi-2026",
-   "date": "2026-11-30T08:00:00.000Z",
-   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "People must remain in control of the future",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "date": "2026-11-30T00:00:00.000Z",
-   "summary": "OpenAI published a proposal for shared AI safety standards to guide human oversight as models become more capable.",
-   "tags": [
-    "safety"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill"
   }
  ]
 }

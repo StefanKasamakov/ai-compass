@@ -1,80 +1,32 @@
 {
- "updated": "2026-12-11T21:22:34.673Z",
+ "updated": "2026-12-12T09:42:36.948Z",
  "items": [
   {
-   "repo": "KKKKhazix/khazix-skills",
-   "stars": 23433,
-   "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-   "created": "2026-04-06T07:37:02Z",
+   "repo": "xintu1314/screenbench",
+   "stars": 355,
+   "desc": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+   "created": "2026-11-30T14:56:27Z",
    "topics": [
-    "agent-skills",
-    "ai-agents",
-    "claude",
-    "claude-code"
+    "claude-code",
+    "codex",
+    "cursor",
+    "design-system"
    ],
-   "lang": "Python",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "MervinPraison/PraisonAI",
-   "stars": 10020,
-   "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-   "created": "2024-03-19T16:45:25Z",
-   "topics": [
-    "agents",
-    "ai",
-    "ai-agent-framework",
-    "ai-agent-sdk"
-   ],
-   "lang": "Python",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "weave-os/router",
-   "stars": 5980,
-   "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-   "created": "2026-04-27T17:56:27Z",
-   "topics": [
-    "agentic-coding",
-    "ai-gateway",
-    "anthropic",
-    "claude-code"
-   ],
-   "lang": "Go",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "Covex-Code/covex-neuron",
-   "stars": 3372,
-   "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-   "created": "2026-12-05T14:06:06Z",
-   "topics": [
-    "aws-trainium",
-    "llm-inference",
-    "mixture-of-experts",
-    "neuron-sdk"
-   ],
-   "lang": "Python",
+   "lang": "HTML",
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "erkamyaman/sleepytoken",
-   "stars": 874,
-   "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "created": "2026-12-08T11:07:44Z",
+   "repo": "gogoymh/ontology-anything",
+   "stars": 157,
+   "desc": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+   "created": "2026-12-06T03:33:08Z",
    "topics": [
-    "ai",
     "ai-agents",
-    "automation",
-    "claude-code"
+    "entity-extraction",
+    "grpc",
+    "information-extraction"
    ],
    "lang": "Rust",
    "sources": [
@@ -82,97 +34,33 @@
    ]
   },
   {
-   "repo": "petergyang/video-explainer",
-   "stars": 841,
-   "desc": "Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style",
-   "created": "2026-11-15T21:58:32Z",
+   "repo": "mirabase/mirabase",
+   "stars": 115,
+   "desc": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+   "created": "2026-12-07T09:34:39Z",
    "topics": [
-    "agent-skills",
-    "ai-video",
-    "claude-code",
-    "codex"
+    "agent-memory",
+    "agentic-ai",
+    "ai-agents",
+    "ai-memory"
+   ],
+   "lang": "TypeScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "aktor-lab/Qwen4-TensorFold-FITQ",
+   "stars": 74,
+   "desc": "Verified Qwen4 FITQ / Trellis serving recipes & configs for TensorFold — by Lasse (Maxrio9) & Niklas Lenz (Nipale-ai)",
+   "created": "2026-12-04T04:13:14Z",
+   "topics": [
+    "dgx-spark",
+    "fitq",
+    "llm-inference",
+    "local-llm"
    ],
    "lang": "Python",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "SamuelZ12/research-sources",
-   "stars": 799,
-   "desc": "Lets AI agents read what web search misses on X, Reddit and more",
-   "created": "2026-11-20T19:03:35Z",
-   "topics": [
-    "agent-skills",
-    "linkedin",
-    "reddit",
-    "twitter"
-   ],
-   "lang": "Python",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "ThinkOffApp/tensorfold-iphone",
-   "stars": 273,
-   "desc": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-   "created": "2026-12-08T14:10:39Z",
-   "topics": [
-    "apple-silicon",
-    "ios",
-    "iphone",
-    "llm"
-   ],
-   "lang": "Swift",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "aishadiaodeqishui/agy-monitor",
-   "stars": 200,
-   "desc": "All-in-one Antigravity Console: Live Quota/Context HUD, 81% Token Handoff Saver, Wallpapers, 12 Input Styles & AI Desktop Pet | Antigravity 全能控制台",
-   "created": "2026-11-20T02:16:52Z",
-   "topics": [
-    "ai-coding",
-    "antigravity",
-    "antigravity-plugin",
-    "claude-code"
-   ],
-   "lang": "JavaScript",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "AvalancheTurkey/Claude-BugHunter-Lite",
-   "stars": 199,
-   "desc": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
-   "created": "2026-12-04T00:15:49Z",
-   "topics": [
-    "ai-security",
-    "bug-bounty",
-    "claude-code",
-    "claude-skills"
-   ],
-   "lang": null,
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "MANMAY01-bug/local-llm-chat-ui",
-   "stars": 140,
-   "desc": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
-   "created": "2026-12-11T19:20:08Z",
-   "topics": [
-    "ai",
-    "artificial-intelligence",
-    "chatbot",
-    "desktop-ai"
-   ],
-   "lang": null,
    "sources": [
     "new on GitHub"
    ]
