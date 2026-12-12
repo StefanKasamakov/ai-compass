@@ -29913,5 +29913,75 @@
   "repo": "aktor-lab/Qwen4-TensorFold-FITQ",
   "at": "2026-12-12",
   "source": "trending"
+ },
+ "BaaRai/ARTEX": {
+  "cat": "frameworks",
+  "kind": "autonomous pentesting platform",
+  "what": "ARTEX is a self-hosted offensive security platform where AI agents plan, execute, and verify penetration testing tasks using real tools and captured network evidence.",
+  "why": "Manual security assessments and simple scanning scripts lack dynamic reasoning, while raw chat wrappers cannot execute verified multi-step exploits; reach for ARTEX to run structured, evidence-backed security audits within strict scope boundaries.",
+  "level": "setup",
+  "start": "git clone https://github.com/BaaRai/ARTEX.git",
+  "caution": "Offensive security tools can cause service disruptions or violate computer crime laws if run against targets without explicit authorization. Requires careful Docker setup to preserve container isolation.",
+  "alts": [
+   "vxcontrol/pentagi",
+   "ZeroDayEvil/ai-security-tool",
+   "OpenHands/OpenHands"
+  ],
+  "packages": [],
+  "plain": "An automated security testing system that runs real safety checks on your software and saves proof for every bug.",
+  "tags": [
+   "automate",
+   "monitor",
+   "research"
+  ],
+  "useFor": [
+   "Automate autonomous penetration testing of scoped web applications and network endpoints",
+   "Map target attack surfaces into visual asset and exploration graphs",
+   "Capture verifiable HTTP evidence and traffic logs proving identified vulnerabilities"
+  ],
+  "steps": [
+   "Clone the repository and copy the sample environment file: `cp .env.example .env`",
+   "Build the primary server and runner containers: `docker compose build artex artex-runner`",
+   "Build the task workers: `docker compose --profile build-only build artex-worker artex-egress-proxy`",
+   "Start the services with `docker compose up -d` and open http://localhost:8787"
+  ],
+  "repo": "BaaRai/ARTEX",
+  "at": "2026-12-12",
+  "source": "trending"
+ },
+ "hejingzhouai/geminidock": {
+  "cat": "harness",
+  "kind": "macOS agent bridge",
+  "what": "Turns the official macOS Gemini desktop app into a zero-popup background assistant callable via CLI and standard MCP tool calls.",
+  "why": "Lets coding agents like Claude Code, Codex, and Cursor offload smaller tasks to your Gemini app subscription without stealing window focus or disrupting your workflow.",
+  "level": "setup",
+  "start": "bash install.sh --add-path",
+  "caution": "Requires Apple Silicon Mac with macOS 15+ and an active Gemini desktop subscription with Task mode. Automating consumer app subscriptions may risk account review or break Google terms.",
+  "alts": [
+   "DicSeek/gemlatch",
+   "anthropics/claude-code",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "Controls the Gemini Mac app in the background so other AI tools can hand it work quietly.",
+  "tags": [
+   "code",
+   "automate",
+   "save"
+  ],
+  "useFor": [
+   "Offload unit test and documentation writing to your Gemini desktop subscription",
+   "Run code refactoring or bug fixing quietly in the background",
+   "Bridge macOS Gemini app tasks directly into Cursor or Claude Code"
+  ],
+  "steps": [
+   "Clone the repository and run `bash install.sh --add-path` to compile the Swift helper.",
+   "Run `bash scripts/setup-agent.sh --agent all` to connect your coding agents.",
+   "Grant macOS Accessibility permissions to the helper and your terminal or host editor.",
+   "Connect your workspace folder inside Gemini.app and run `bash scripts/doctor.sh` to verify."
+  ],
+  "repo": "hejingzhouai/geminidock",
+  "at": "2026-12-12",
+  "source": "trending"
  }
 }
