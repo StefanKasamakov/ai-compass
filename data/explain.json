@@ -29983,5 +29983,220 @@
   "repo": "hejingzhouai/geminidock",
   "at": "2026-12-12",
   "source": "trending"
+ },
+ "KeygraphHQ/shannon": {
+  "cat": "evals",
+  "kind": "AI penetration testing agent",
+  "what": "Shannon is an autonomous AI pentesting agent that inspects your source code, finds potential vulnerabilities, and executes real exploits against running web apps and APIs to verify security flaws.",
+  "why": "Teams ship code constantly but often only run annual penetration tests, leaving code vulnerable between audits. Reach for Shannon to continuously test staging apps and release builds with verified proofs-of-concept instead of unconfirmed scanner alerts.",
+  "level": "setup",
+  "start": "npx @keygraph/shannon@latest",
+  "caution": "Shannon executes active exploits and requires Docker, Node.js 22+, and an external AI key; active exploitation may trigger cybersecurity safety filters with model providers (such as Anthropic or OpenAI) or disrupt staging environments.",
+  "alts": [
+   "promptfoo/promptfoo",
+   "confident-ai/deepeval",
+   "OpenHands/OpenHands"
+  ],
+  "packages": [
+   "@keygraph/shannon"
+  ],
+  "plain": "An autonomous security bot that reads your app's code and tests live attacks to prove real security flaws.",
+  "tags": [
+   "monitor",
+   "code",
+   "automate"
+  ],
+  "useFor": [
+   "Find and prove vulnerabilities in web apps before production releases",
+   "Test API security and endpoints with automated exploit attempts",
+   "Integrate penetration testing into continuous delivery pipelines"
+  ],
+  "steps": [
+   "Make sure Docker and Node.js 22 or newer are installed",
+   "Configure API credentials for your chosen AI provider",
+   "Launch the interactive test assistant with `npx @keygraph/shannon@latest`",
+   "Follow the prompts to target your repository and staging environment"
+  ],
+  "repo": "KeygraphHQ/shannon",
+  "at": "2026-12-13",
+  "source": "trending"
+ },
+ "AlexsJones/llmfit": {
+  "cat": "local",
+  "kind": "model compatibility checker",
+  "what": "A terminal tool that inspects your hardware and shows which open-source AI models your machine can run comfortably.",
+  "why": "Guessing whether an open model will fit into your system RAM or graphics card memory often leads to crashes or sluggish speeds. Reach for this tool to find the best-performing models and compression sizes for your setup before downloading gigabytes of files.",
+  "level": "easy",
+  "start": "uvx llmfit",
+  "caution": "",
+  "alts": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm"
+  ],
+  "packages": [
+   "llmfit"
+  ],
+  "plain": "Check your computer's memory and processor to see exactly which local AI models will run smoothly.",
+  "tags": [
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Discover which open models fit your exact computer specs",
+   "Estimate generation speed and memory usage before downloading",
+   "Plan multi-card server deployments and benchmark actual performance"
+  ],
+  "steps": [
+   "Run `uvx llmfit` in your terminal to launch the tool without installing anything.",
+   "Review your detected memory and processors alongside ranked, compatible AI models.",
+   "Filter by your use case, such as coding, or benchmark your machine directly."
+  ],
+  "repo": "AlexsJones/llmfit",
+  "at": "2026-12-13",
+  "source": "trending"
+ },
+ "warpdotdev/open-factory-spec": {
+  "cat": "frameworks",
+  "kind": "specification format",
+  "what": "An open declarative standard using YAML and Markdown to define, orchestrate, and evaluate multi-agent software engineering workflows.",
+  "why": "Teams struggle to coordinate multiple coding agents, prompts, runners, and evaluation gates cleanly. Reach for this to configure entire agentic development pipelines as version-controlled code.",
+  "level": "setup",
+  "start": "git clone https://github.com/warpdotdev/open-factory-spec",
+  "caution": "",
+  "alts": [
+   "github/spec-kit",
+   "langchain-ai/langgraph",
+   "bmad-code-org/BMAD-METHOD"
+  ],
+  "packages": [],
+  "plain": "A standardized blueprint format to organize multiple AI coding agents, sandboxes, and approval steps in plain text files.",
+  "tags": [
+   "code",
+   "automate",
+   "monitor"
+  ],
+  "useFor": [
+   "Define coordinated multi-agent software development workflows in YAML",
+   "Set up automated checkpoints where humans must approve agent code",
+   "Benchmark and score agent engineering performance across code commits"
+  ],
+  "steps": [
+   "Clone the repository to inspect the blueprint specifications and file tree structure.",
+   "Create a factory.yaml file to define repositories, worker roles, and stage blueprints.",
+   "Add Markdown prompt files for your workers, automation triggers, and evaluation scorers."
+  ],
+  "repo": "warpdotdev/open-factory-spec",
+  "at": "2026-12-13",
+  "source": "trending"
+ },
+ "maobao-ai/banana3-25d-parallax": {
+  "cat": "media",
+  "kind": "Parallax video skill",
+  "what": "Turns a single flat image into a 60 frames per second 2.5D parallax video by splitting it into transparent depth layers.",
+  "why": "Standard AI video generators frequently warp or distort fine details in artwork. Reach for this when you want realistic 3D depth and camera motion while keeping the original image pixel-perfect.",
+  "level": "setup",
+  "start": "git clone https://github.com/maobao-ai/banana3-25d-parallax.git ~/.gemini/config/skills/banana3-25d-parallax",
+  "caution": "Requires access to the Google Antigravity agent environment with Nano Banana 3, local Python 3.10+, and FFmpeg installed in your system PATH.",
+  "alts": [
+   "charlie947/motion-graphics-skills",
+   "heygen-com/hyperframes",
+   "openfilm/openfilm"
+  ],
+  "packages": [
+   "pillow",
+   "numpy",
+   "opencv-python"
+  ],
+  "plain": "Turns a single flat picture into a smooth 3D-style moving video without warping the original artwork.",
+  "tags": [
+   "media",
+   "automate",
+   "supercharge"
+  ],
+  "useFor": [
+   "Convert 2D artwork into 60fps moving depth videos",
+   "Split flat pictures into transparent layered cutouts automatically",
+   "Add 3D camera pans and floating dust effects to images"
+  ],
+  "steps": [
+   "Install FFmpeg on your operating system and add it to your PATH.",
+   "Clone this repo into your Antigravity skills directory.",
+   "Run `pip install -r requirements.txt` to install the required Python libraries.",
+   "Drag an image into Antigravity and ask it to make a 2.5D video."
+  ],
+  "repo": "maobao-ai/banana3-25d-parallax",
+  "at": "2026-12-13",
+  "source": "trending"
+ },
+ "lumtekvn/lumreels": {
+  "cat": "media",
+  "kind": "text-to-video generator",
+  "what": "LumReels turns text scripts into animated 9:16 vertical videos by having AI code custom HTML, SVG, and WebGL scenes and rendering them to MP4 with music and voiceover.",
+  "why": "Use it to produce social media shorts, reels, or faceless explainers from scratch, cut long podcasts into vertical clips, or automate video production via Claude or MCP agents.",
+  "level": "setup",
+  "start": "git clone https://github.com/lumtekvn/lumreels.git && cd lumreels && npm install && npm start",
+  "caution": "It can tap into a signed-in Claude Code consumer login to write scenes, which may risk breaking provider terms. The web interface is currently in Vietnamese.",
+  "alts": [
+   "harry0703/MoneyPrinterTurbo",
+   "heygen-com/hyperframes",
+   "calesthio/OpenMontage"
+  ],
+  "packages": [],
+  "plain": "Turns written text into vertical short videos with voiceover and motion graphics, coded automatically by AI.",
+  "tags": [
+   "media",
+   "automate",
+   "apps"
+  ],
+  "useFor": [
+   "Generate faceless vertical shorts from written scripts",
+   "Slice long podcasts into vertical clips with auto captions",
+   "Add animated b-roll and synthetic voiceover to videos"
+  ],
+  "steps": [
+   "Install prerequisites including Node 22, ffmpeg, and Google Chrome.",
+   "Clone the repository and install dependencies with `npm install`.",
+   "Run `npm start` to launch the local web server at http://127.0.0.1:4400.",
+   "Paste an Anthropic key or connect Claude Code in the System Check screen."
+  ],
+  "repo": "lumtekvn/lumreels",
+  "at": "2026-12-13",
+  "source": "trending"
+ },
+ "JunyangLian/SourceLoom": {
+  "cat": "memory",
+  "kind": "desktop knowledge workbench",
+  "what": "SourceLoom (拾源) is a local-first Windows desktop app and MCP server that collects, parses, and indexes personal documents with verifiable source citations.",
+  "why": "Files and notes often end up scattered across drives without clear citations when searching; reach for SourceLoom when you need an offline-first Windows knowledge base where every answer points directly back to original text fragments and documents.",
+  "level": "easy",
+  "start": "Download and run SourceLoom_<version>_x64-setup.exe from GitHub Releases.",
+  "caution": "Built exclusively for Windows 10/11 (x64) and relies on an embedded PostgreSQL instance locally.",
+  "alts": [
+   "Mintplex-Labs/anything-llm",
+   "infiniflow/ragflow",
+   "microsoft/markitdown"
+  ],
+  "packages": [],
+  "plain": "A private Windows app that collects your documents, searches them offline, and points right to the original text.",
+  "tags": [
+   "knowledge",
+   "private",
+   "docs"
+  ],
+  "useFor": [
+   "Search local documents and verify facts against original quotes",
+   "Drop files into an interactive desktop sprite to parse and index",
+   "Connect AI agents to your local library via built-in MCP server"
+  ],
+  "steps": [
+   "Download and run `SourceLoom_<version>_x64-setup.exe` from the latest GitHub release.",
+   "Drag files onto the desktop sprite pet or add a folder to monitor.",
+   "Select files in the inbox to index them into your knowledge base.",
+   "Ask questions in natural language and review the highlighted source excerpts."
+  ],
+  "repo": "JunyangLian/SourceLoom",
+  "at": "2026-12-13",
+  "source": "trending"
  }
 }
