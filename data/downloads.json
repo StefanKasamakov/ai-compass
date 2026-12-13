@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:29:08.791Z",
+ "updated": "2026-12-13T21:51:31.310Z",
  "window": "last 30 days",
  "repos": {
   "ruvnet/ruflo": {
@@ -878,6 +878,14 @@
     "npm:mu-agent"
    ]
   },
+  "morluto/rea": {
+   "npm": 1273668,
+   "pypi": 0,
+   "total": 1273668,
+   "packages": [
+    "npm:rea-agents"
+   ]
+  },
   "alanhuangyoo/OpenJev": {
    "npm": 0,
    "pypi": 301,
@@ -893,6 +901,30 @@
    "packages": [
     "npm:cmux",
     "pypi:cmux"
+   ]
+  },
+  "openqodex/openqodex": {
+   "npm": 9646,
+   "pypi": 0,
+   "total": 9646,
+   "packages": [
+    "npm:openqodex"
+   ]
+  },
+  "alibaba/open-code-review": {
+   "npm": 982152,
+   "pypi": 0,
+   "total": 982152,
+   "packages": [
+    "npm:@alibaba-group/open-code-review"
+   ]
+  },
+  "VinkyDev/vibestart": {
+   "npm": 1424,
+   "pypi": 0,
+   "total": 1424,
+   "packages": [
+    "npm:vibestart-cli"
    ]
   },
   "huggingface/transformers": {
@@ -942,6 +974,23 @@
    "total": 1829,
    "packages": [
     "npm:@moritzwilksch/diffle"
+   ]
+  },
+  "Sev7eEn7/dsh-sieve": {
+   "npm": 645,
+   "pypi": 0,
+   "total": 645,
+   "packages": [
+    "npm:dsh-sieve",
+    "npm:dsh-sieve-web"
+   ]
+  },
+  "vercel-labs/skills": {
+   "npm": 21813194,
+   "pypi": 0,
+   "total": 21813194,
+   "packages": [
+    "npm:skills"
    ]
   },
   "crow-hq/llm-wiki-v2": {
@@ -1022,6 +1071,14 @@
    "total": 7569,
    "packages": [
     "npm:huashu-motion"
+   ]
+  },
+  "sickn33/agentic-awesome-skills": {
+   "npm": 17597,
+   "pypi": 0,
+   "total": 17597,
+   "packages": [
+    "npm:agentic-awesome-skills"
    ]
   },
   "kanaworksai-hue/audio-studio-mcp": {
@@ -1420,6 +1477,14 @@
     "npm:@ui-sdk/react"
    ]
   },
+  "Parcha-ai/agentrun": {
+   "npm": 146882,
+   "pypi": 0,
+   "total": 146882,
+   "packages": [
+    "npm:@parcha/agentrun"
+   ]
+  },
   "NVIDIA/SkillEvaluator": {
    "npm": 0,
    "pypi": 27194,
@@ -1436,20 +1501,23 @@
     "npm:ffmpeg-skill"
    ]
   },
-  "AI4XE/Parallax": {
-   "npm": 1582,
-   "pypi": 0,
-   "total": 1582,
-   "packages": [
-    "npm:parallax-dsh"
-   ]
-  },
   "Leonccaa/ReVolta": {
    "npm": 0,
    "pypi": 1764,
    "total": 1764,
    "packages": [
     "pypi:revolta"
+   ]
+  },
+  "kubai087/kubai-icons": {
+   "npm": 49660,
+   "pypi": 0,
+   "total": 49660,
+   "packages": [
+    "npm:kubai-icons-react",
+    "npm:kubai-icons-vue",
+    "npm:kubai-icons",
+    "npm:kubai-icons-static"
    ]
   },
   "openvinotoolkit/openvino": {
@@ -1508,14 +1576,6 @@
    "total": 1850,
    "packages": [
     "pypi:songe"
-   ]
-  },
-  "Domush/antigravity-plugin-context-mode": {
-   "npm": 5760,
-   "pypi": 0,
-   "total": 5760,
-   "packages": [
-    "npm:antigravity-plugin-context-mode"
    ]
   },
   "TIGER-AI-Lab/WebsiteBench": {
@@ -1615,20 +1675,20 @@
     "npm:@yc-software/qm"
    ]
   },
-  "JimLiu/open-artifact": {
-   "npm": 7182,
-   "pypi": 0,
-   "total": 7182,
-   "packages": [
-    "npm:@open-artifact/harness-kit"
-   ]
-  },
   "BitterSecurity/Decepticon": {
    "npm": 0,
    "pypi": 769,
    "total": 769,
    "packages": [
     "pypi:decepticon"
+   ]
+  },
+  "openartifactsai/open-artifacts": {
+   "npm": 3026,
+   "pypi": 0,
+   "total": 3026,
+   "packages": [
+    "npm:@openartifactsai/harness-kit"
    ]
   },
   "unslothai/unsloth": {
@@ -1648,12 +1708,28 @@
    ]
   },
   "andrewyng/openworker": {
-   "npm": 3697,
+   "npm": 0,
    "pypi": 43,
-   "total": 3740,
+   "total": 43,
    "packages": [
     "npm:@openworkerai/harness-sdk",
     "pypi:openworker"
+   ]
+  },
+  "jackwener/OpenCLI": {
+   "npm": 168872,
+   "pypi": 0,
+   "total": 168872,
+   "packages": [
+    "npm:@jackwener/opencli"
+   ]
+  },
+  "wrong-nebula/sculta": {
+   "npm": 36095,
+   "pypi": 0,
+   "total": 36095,
+   "packages": [
+    "npm:sculta-3d"
    ]
   },
   "langbot-app/LangBot": {
@@ -1662,14 +1738,6 @@
    "total": 5251,
    "packages": [
     "pypi:langbot"
-   ]
-  },
-  "meka-im/google-trends-for-agent": {
-   "npm": 6924,
-   "pypi": 0,
-   "total": 6924,
-   "packages": [
-    "npm:google-trends-for-agent"
    ]
   },
   "novaspivack/eos": {
@@ -1686,6 +1754,14 @@
    "total": 324163,
    "packages": [
     "npm:@salesforce/afv-skills"
+   ]
+  },
+  "sherwinvishesh/clara": {
+   "npm": 1733,
+   "pypi": 0,
+   "total": 1733,
+   "packages": [
+    "npm:clara-ipm"
    ]
   },
   "koala73/worldmonitor": {
