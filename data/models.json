@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "providers": {
   "anthropic": {
    "name": "Anthropic",
@@ -263,14 +263,14 @@
   {
    "id": "deepseek",
    "p": "open",
-   "name": "DeepSeek V4.1 Flash 1017",
+   "name": "DeepSeek V4.1 Flash 1214",
    "tier": "Open",
    "best": "Near-frontier quality you can download. Even the newer V4.1 Flash (about 763B parameters) needs a server with several graphics cards.",
    "in": 0.15,
    "out": 0.6,
    "price": "free*",
    "ctx": "1M",
-   "released": "2026-10-17"
+   "released": "2026-12-14"
   },
   {
    "id": "kimi",
@@ -278,7 +278,7 @@
    "name": "Kimi K3.1 Pro",
    "tier": "Open",
    "best": "Strong all-rounder, good for agents.",
-   "in": 0.25,
+   "in": 0.21,
    "out": 8.1,
    "ctx": "1M",
    "released": "2026-10-23",
