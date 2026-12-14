@@ -30198,5 +30198,424 @@
   "repo": "JunyangLian/SourceLoom",
   "at": "2026-12-13",
   "source": "trending"
+ },
+ "infinitary-labs/infinitary-apps": {
+  "cat": "coding",
+  "kind": "Desktop agent studio",
+  "what": "An open-source desktop app that orchestrates a crew of autonomous AI agents across your existing AI subscriptions and accounts.",
+  "why": "Solves the friction of babysitting individual coding chats and inspecting line-by-line code changes by delivering results and decisions as clear visual cards.",
+  "level": "easy",
+  "start": "brew install --cask infinitary-labs/tap/infinitary",
+  "caution": "Reuses consumer subscription logins (Claude, Codex/ChatGPT, Copilot), which may break provider terms and risk account suspension. Windows support is currently experimental.",
+  "alts": [
+   "anthropics/claude-code",
+   "OpenHands/OpenHands",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "A desktop app that directs a team of AI helpers to write and test code for you.",
+  "tags": [
+   "code",
+   "automate",
+   "supercharge"
+  ],
+  "useFor": [
+   "Assign complex coding tasks to multiple automated AI workers",
+   "Review software changes through visual decision cards and test evidence",
+   "Automate repetitive developer chores using your existing AI model subscriptions"
+  ],
+  "steps": [
+   "Download and install the app for macOS, Linux, or Windows from the project website.",
+   "Connect your AI model subscription, existing Claude Code installation, or personal API key.",
+   "Type or speak a request to the main assistant to plan and run tasks."
+  ],
+  "repo": "infinitary-labs/infinitary-apps",
+  "at": "2026-12-14",
+  "source": "trending"
+ },
+ "Gradiated/grad": {
+  "cat": "local",
+  "kind": "Post-training toolkit",
+  "what": "An open-source training stack and command-line tool for fine-tuning small, task-specific language models from production data.",
+  "why": "Frontier models are often too slow and expensive for simple tasks like routing or classification. Reach for this when you want to train and deploy lightweight, specialized models that run much cheaper and faster.",
+  "level": "setup",
+  "start": "brew install gradiated/tap/grad",
+  "caution": "The project is in active beta, meaning training recipes, commands, and interfaces may change between updates.",
+  "alts": [
+   "unslothai/unsloth",
+   "vllm-project/vllm",
+   "sgl-project/sglang"
+  ],
+  "packages": [
+   "@gradiated/grad",
+   "grad"
+  ],
+  "plain": "A toolkit to train small, specialized AI models on your own data to replace expensive large models.",
+  "tags": [
+   "save",
+   "automate",
+   "code"
+  ],
+  "useFor": [
+   "Fine-tune lightweight open models using custom text datasets",
+   "Train cheap routing models to direct prompts to the right AI",
+   "Export fine-tuned adapter weights to serve on your own hardware"
+  ],
+  "steps": [
+   "Install the command-line tool with `brew install gradiated/tap/grad`.",
+   "Sign in to your account with `grad login`.",
+   "Import a dataset from Hugging Face with `grad datasets import hf dvgodoy/yoda_sentences --split train`.",
+   "Check estimated costs and start training with `grad train --dataset yoda_sentences --name yoda --recipe sft`."
+  ],
+  "repo": "Gradiated/grad",
+  "at": "2026-12-14",
+  "source": "trending"
+ },
+ "JamesDimachkie/make-the-film": {
+  "cat": "harness",
+  "kind": "coding agent film skill",
+  "what": "An agent skill that instructs coding agents to program short animated films and synchronized stereo audio from scratch.",
+  "why": "Avoids repetitive templates or bulky 3D software by guiding an AI to write custom renderers and audio matching an open brief.",
+  "level": "setup",
+  "start": "npx skills add JamesDimachkie/make-the-film",
+  "caution": "Requires ffmpeg installed on your system; complex 3D or shader rendering benefits heavily from a capable graphics card.",
+  "alts": [
+   "howseen-ai/claude-motion-design",
+   "charlie947/motion-graphics-skills",
+   "appariciojunior/video-editor-skills"
+  ],
+  "packages": [],
+  "plain": "A prompt guide teaching AI coding helpers to write and render short animated videos with sound from scratch.",
+  "tags": [
+   "media",
+   "supercharge",
+   "code"
+  ],
+  "useFor": [
+   "Generate short animated motion clips using pure code",
+   "Create synchronized stereo sound effects alongside custom visuals",
+   "Direct AI coding tools through a structured five-step filmmaking loop"
+  ],
+  "steps": [
+   "Install ffmpeg and ffprobe on your system",
+   "Add the skill using `npx skills add JamesDimachkie/make-the-film`",
+   "Prompt your agent to create a short film using custom renderers"
+  ],
+  "repo": "JamesDimachkie/make-the-film",
+  "at": "2026-12-14",
+  "source": "trending"
+ },
+ "doorlessai/explainer-video": {
+  "cat": "media",
+  "kind": "3D video generator skill",
+  "what": "A tool and coding agent skill that generates 3D animated explainer videos using Three.js and Canvas code templates inspired by popular YouTube channels.",
+  "why": "AI video generators can be expensive and often distort text or numbers. Reach for this tool when you want precise high-definition animated videos, 3D product demos, or data visualizations rendered locally without video subscription costs.",
+  "level": "setup",
+  "start": "",
+  "caution": "",
+  "alts": [
+   "appariciojunior/video-editor-skills",
+   "charlie947/motion-graphics-skills",
+   "howseen-ai/claude-motion-design"
+  ],
+  "packages": [],
+  "plain": "A tool that lets your AI assistant create high-quality animated videos using web code instead of costly video generators.",
+  "tags": [
+   "media",
+   "save",
+   "code"
+  ],
+  "useFor": [
+   "Generate 1080p 3D explainer videos from text prompts using prebuilt templates",
+   "Create programmatic animations for product launches and software demos",
+   "Produce educational video content with exact text and accurate data visualization"
+  ],
+  "steps": [
+   "Select a video animation style inspired by your favorite YouTube channel.",
+   "Prompt your coding assistant to generate the scene using Three.js and Canvas code.",
+   "Render the finished high-definition video locally on your computer with voice and captions."
+  ],
+  "repo": "doorlessai/explainer-video",
+  "at": "2026-12-14",
+  "source": "trending"
+ },
+ "clipy-recorder/video-to-markdown": {
+  "cat": "media",
+  "kind": "Video to Markdown converter",
+  "what": "Converts YouTube videos, Loom links, and screen recordings into structured Markdown files with timestamped transcripts and screenshots.",
+  "why": "AI assistants cannot directly process video files. Use this tool to turn video walkthroughs, tutorials, and bug reports into text and visuals that AI agents can read and analyze.",
+  "level": "easy",
+  "start": "curl -fsSL https://raw.githubusercontent.com/clipy-recorder/video-to-markdown/main/video-to-markdown | bash -s -- \"https://www.youtube.com/watch?v=<id>\"",
+  "caution": "",
+  "alts": [
+   "microsoft/markitdown",
+   "openai/whisper"
+  ],
+  "packages": [
+   "@clipy/cli"
+  ],
+  "plain": "Turns videos and screen recordings into text files with picture snapshots that your helper can easily read.",
+  "tags": [
+   "media",
+   "knowledge",
+   "private"
+  ],
+  "useFor": [
+   "Convert YouTube tutorials into Markdown transcripts for your AI assistant",
+   "Turn screen recording bug reports into structured text with key screenshots",
+   "Extract timestamped captions from Loom videos without creating an account"
+  ],
+  "steps": [
+   "Make sure Node.js version 18.17 or later is installed on your computer.",
+   "Run `curl -fsSL https://raw.githubusercontent.com/clipy-recorder/video-to-markdown/main/video-to-markdown | bash -s -- \"https://www.youtube.com/watch?v=YOUR_VIDEO_ID\"` to generate Markdown.",
+   "Provide the resulting Markdown document and screenshot folder to your AI assistant."
+  ],
+  "repo": "clipy-recorder/video-to-markdown",
+  "at": "2026-12-14",
+  "source": "trending"
+ },
+ "IonAlfaro/loors": {
+  "cat": "coding",
+  "kind": "Local AI workflow agent",
+  "what": "Loors is a local-first desktop application and tool for running AI coding agents and repeatable visual workflows on your computer.",
+  "why": "It lets you automate software development tasks with built-in retry loops, sandboxed terminal commands, and local models. Reach for it when you want full control over AI permissions and data privacy without depending on cloud services.",
+  "level": "easy",
+  "start": "Download the latest desktop installer for your operating system from GitHub Releases.",
+  "caution": "The project is in early alpha, so features and behavior may change frequently across updates.",
+  "alts": [
+   "cline/cline",
+   "OpenHands/OpenHands",
+   "n8n-io/n8n"
+  ],
+  "packages": [],
+  "plain": "A desktop app that lets an AI assistant fix code and run multi-step automated tasks directly on your computer.",
+  "tags": [
+   "code",
+   "automate",
+   "private"
+  ],
+  "useFor": [
+   "Run a coding agent to inspect edit and test project code",
+   "Build visual workflows that retry coding tasks until tests pass",
+   "Automate background developer tasks using local or cloud models"
+  ],
+  "steps": [
+   "Download the desktop release installer for your operating system from GitHub Releases.",
+   "Launch the app and choose either a local embedded model or an API provider in Settings.",
+   "Open Agent Mode to work on code or Workflow Studio to build automated task loops."
+  ],
+  "repo": "IonAlfaro/loors",
+  "at": "2026-12-14",
+  "source": "trending"
+ },
+ "JJordan0C/owlr-ai": {
+  "cat": "harness",
+  "kind": "VS Code extension",
+  "what": "Visualizes and replays live code edits made by Claude Code, Codex, and Gemini inside VS Code.",
+  "why": "It gives you visibility into what coding agents are modifying by displaying edits as they happen and grouping changes per prompt. Reach for it when you want to review, pause, or audit agent code edits step-by-step.",
+  "level": "setup",
+  "start": "code --install-extension JJordan0C.owlr",
+  "caution": "",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "google-gemini/gemini-cli"
+  ],
+  "packages": [],
+  "plain": "Watch your AI assistant edit files live inside VS Code [a code editor] prompt by prompt.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Replay live code edits in VS Code",
+   "Group file changes by prompt",
+   "Review automated agent modifications"
+  ],
+  "steps": [
+   "Install the extension with `code --install-extension JJordan0C.owlr`",
+   "Open VS Code and run Owlr AI: Set Up Agents from the command palette",
+   "Select your agents to install hooks and run setup"
+  ],
+  "repo": "JJordan0C/owlr-ai",
+  "at": "2026-12-14",
+  "source": "trending"
+ },
+ "StanislavV01/pdfctx": {
+  "cat": "memory",
+  "kind": "Document retrieval MCP",
+  "what": "A local Model Context Protocol server that converts complex documents into searchable structured text for AI agents.",
+  "why": "Standard document search often misses tables or consumes large amounts of context window space. Reach for pdfctx when you need fast, local document retrieval for AI assistants with page-level citation accuracy.",
+  "level": "setup",
+  "start": "`pip install pdfctx`",
+  "caution": "",
+  "alts": [
+   "microsoft/markitdown",
+   "docling-project/docling",
+   "unclecode/crawl4ai"
+  ],
+  "packages": [
+   "pdfctx"
+  ],
+  "plain": "Helps AI search through your PDFs and documents quickly to find exact pages and answer questions accurately.",
+  "tags": [
+   "knowledge",
+   "docs",
+   "research"
+  ],
+  "useFor": [
+   "Search financial filings and documents for exact answers",
+   "Provide AI assistants fast structured access to complex PDFs and tables",
+   "Retrieve evidence pages from documents without using cloud indexing"
+  ],
+  "steps": [
+   "Install the package with `pip install pdfctx`.",
+   "Connect pdfctx to your preferred AI agent or tool.",
+   "Point the server at your PDF, Word, or HTML files.",
+   "Ask your AI assistant questions about your document contents."
+  ],
+  "repo": "StanislavV01/pdfctx",
+  "at": "2026-12-14",
+  "source": "trending"
+ },
+ "Krocean/PPHTML-BD": {
+  "cat": "harness",
+  "kind": "agent skill",
+  "what": "An AI agent skill that lets Claude Code, Codex, or Gemini CLI generate interactive PowerPoint presentations containing live web pages.",
+  "why": "Solves the limitation of static presentation slides by embedding interactive web components like animated charts, WebGL, and forms into slide shows. Reach for it when you need engaging presentations that deliver as a single PowerPoint file.",
+  "level": "easy",
+  "start": "/plugin install ppt-html --marketplace Krocean/PPHTML-BD",
+  "caution": "",
+  "alts": [
+   "anthropics/claude-code",
+   "google-gemini/gemini-cli",
+   "openai/codex"
+  ],
+  "packages": [
+   "skills"
+  ],
+  "plain": "An add-on for AI assistants that creates interactive PowerPoint slides containing live web pages and animations.",
+  "tags": [
+   "docs",
+   "supercharge",
+   "media"
+  ],
+  "useFor": [
+   "Generate interactive PowerPoint files with live web pages",
+   "Convert PPTX files into single web-based HTML presentations",
+   "Apply customizable visual themes to presentation slides"
+  ],
+  "steps": [
+   "Install the skill in Claude Code using `/plugin install ppt-html --marketplace Krocean/PPHTML-BD`.",
+   "Ask your AI assistant to generate or edit presentation slides using plain text prompts.",
+   "Open the generated slide file in PowerPoint and start the slide show."
+  ],
+  "repo": "Krocean/PPHTML-BD",
+  "at": "2026-12-14",
+  "source": "trending"
+ },
+ "swarmcns/swarmcns": {
+  "cat": "harness",
+  "kind": "Multi-agent coordination system",
+  "what": "SwarmCNS is a Git-native coordination and memory layer that connects multiple AI coding agents across different editors and chats.",
+  "why": "AI coding assistants lose context after chat resets and collide when editing the same files in parallel. Reach for SwarmCNS when managing multiple AI tools to give them shared project memory, task locks, and safety guardrails without cloud servers.",
+  "level": "setup",
+  "start": "pip install swarmcns",
+  "caution": "",
+  "alts": [
+   "anthropics/claude-code",
+   "cline/cline",
+   "OpenHands/OpenHands"
+  ],
+  "packages": [
+   "swarmcns"
+  ],
+  "plain": "It keeps your AI coding tools organized and sharing context [saved information] through simple files on your computer.",
+  "tags": [
+   "code",
+   "supercharge",
+   "knowledge"
+  ],
+  "useFor": [
+   "Coordinate multiple AI coding tools without file collisions or memory loss",
+   "Track tasks and project decisions in plain files alongside code",
+   "Prevent runaway AI loops and token waste using automated safety checks"
+  ],
+  "steps": [
+   "Install SwarmCNS using `pip install swarmcns` on your computer.",
+   "Launch the local dashboard to track project tasks and agent status.",
+   "Tell your AI assistant to save task cards directly into your project files."
+  ],
+  "repo": "swarmcns/swarmcns",
+  "at": "2026-12-14",
+  "source": "trending"
+ },
+ "corpdock-ai/corpdock": {
+  "cat": "builders",
+  "kind": "Enterprise AI workspace",
+  "what": "CorpDock is a lightweight, self-hosted AI agent workspace designed for small teams and integrated with enterprise messaging platforms like Feishu, DingTalk, and WeCom.",
+  "why": "It keeps corporate data and keys completely inside your own infrastructure, avoiding leak risks from individual consumer tools and expensive SaaS subscription costs. Reach for it when you need an all-in-one private AI platform with permission controls, knowledge retrieval, and multi-model support.",
+  "level": "setup",
+  "start": "git clone https://github.com/corpdock-ai/corpdock.git",
+  "caution": "Requires configuring environment keys and proper authentication before exposing the instance to production networks.",
+  "alts": [
+   "langgenius/dify",
+   "open-webui/open-webui",
+   "LibreChat-AI/LibreChat"
+  ],
+  "packages": [],
+  "plain": "A private AI assistant for small companies that runs on your own server and connects to chat apps.",
+  "tags": [
+   "private",
+   "knowledge",
+   "connect"
+  ],
+  "useFor": [
+   "Deploy a private AI workspace for employees on a local server",
+   "Connect AI assistants to Feishu DingTalk or WeCom team chats",
+   "Search internal company documents securely without sharing data with third parties"
+  ],
+  "steps": [
+   "Clone the repository using `git clone https://github.com/corpdock-ai/corpdock.git` and copy the environment configuration file.",
+   "Build the sandbox container and start all services by running `docker compose up -d --build`.",
+   "Open http://localhost:3000 in your web browser and add your AI service credentials in the settings."
+  ],
+  "repo": "corpdock-ai/corpdock",
+  "at": "2026-12-14",
+  "source": "trending"
+ },
+ "nxtlvlyt/b-line": {
+  "cat": "local",
+  "kind": "Intel GPU inference server",
+  "what": "B-Line is an optimized engine designed to run Qwen AI models at high speed on Intel Arc Pro graphics cards.",
+  "why": "Standard model servers often lack performance tuning for Intel Arc hardware. B-Line provides optimized scripts and speculative decoding setups to achieve fast response times on Intel Arc GPUs.",
+  "level": "setup",
+  "start": "git clone https://github.com/nxtlvlyt/b-line && cd b-line",
+  "caution": "Requires specific Linux setup (Ubuntu 26.04 or Linux kernel 7.0+) and Intel Arc GPUs, and is an unofficial fork of Xenithium.",
+  "alts": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm"
+  ],
+  "packages": [],
+  "plain": "Runs fast AI text models on your own computer using Intel graphics cards.",
+  "tags": [
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Run Qwen4 models locally on Intel Arc hardware",
+   "Serve compatible model access for coding tools",
+   "Speed up local text generation using speculative decoding"
+  ],
+  "steps": [
+   "Clone the repository using `git clone https://github.com/nxtlvlyt/b-line && cd b-line`.",
+   "Run scripts/install.sh --dry-run to check hardware compatibility without making changes.",
+   "Execute scripts/install.sh to download drivers, compile code, and start serving models.",
+   "Open the provided web interface URL in your browser to begin chatting."
+  ],
+  "repo": "nxtlvlyt/b-line",
+  "at": "2026-12-14",
+  "source": "trending"
  }
 }

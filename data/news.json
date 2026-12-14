@@ -1,6 +1,104 @@
 {
- "updated": "2026-12-13T21:51:31.310Z",
+ "updated": "2026-12-14T21:33:07.821Z",
  "items": [
+  {
+   "source": "GitHub release",
+   "title": "Claude Code v2.1.347",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+   "date": "2026-12-14T19:55:28Z",
+   "summary": "Anthropic updated Claude Code to version 2.1.347, bringing iterative fixes to its command-line coding assistant.",
+   "tags": [
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/9fcf1eae22e5655b0a76a2b3d33ef75223d214e50bbccd7b5285d58667407203/anthropics/claude-code/releases/tag/v2.1.347"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "date": "2026-12-14T18:00:00.000Z",
+   "summary": "OpenAI introduced Skydive, allowing ChatGPT to view and control a Mac directly via voice or text instructions.",
+   "tags": [
+    "agents",
+    "product"
+   ],
+   "big": true,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/auto-model-router",
+   "date": "2026-12-14",
+   "title": "Introducing a model router for Claude Enterprise",
+   "summary": "Claude Enterprise now includes an automatic model router that directs user requests to the most appropriate Claude model.",
+   "tags": [
+    "product",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/auto-model-router/opengraph-image/og"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+   "date": "2026-12-14",
+   "title": "Don't let infrastructure slow down your agent build",
+   "summary": "Anthropic outlined core infrastructure needed for enterprise agents, highlighting MCP gateways and unified agent runtimes.",
+   "tags": [
+    "agents",
+    "mcp"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build/opengraph-image/og"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/make-widgets",
+   "date": "2026-12-14",
+   "title": "Make your own phone widgets with Claude",
+   "summary": "Claude subscribers can now ask the assistant to generate custom interactive widgets for iOS and Android home screens.",
+   "tags": [
+    "skills",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/make-widgets/opengraph-image/og"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "date": "2026-12-13T23:45:15.000Z",
+   "summary": "The shot-scraper tool now includes video recording, allowing web-browsing agents to record screen captures of their actions automatically.",
+   "tags": [
+    "agents",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "date": "2026-12-13T22:16:51.000Z",
+   "summary": "Independent testing highlights strong 2D animation and 3D modeling generation capabilities in OpenAI's new GPT-6.3 Astra model.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
+  },
   {
    "source": "GitHub release",
    "title": "Codex CLI rust-v0.177.4",
@@ -2079,103 +2177,6 @@
    "ai": true,
    "audience": "dev",
    "image": "https://opengraph.githubassets.com/8774c9f3dfc09aba6055837a61bda2df4254cc54092ca4c4d47b95932c28a27f/anthropics/claude-code/releases/tag/v2.1.333"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "State of Open Source on Hugging Face: Fall 2026",
-   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "date": "2026-11-30T22:15:02.000Z",
-   "summary": "Hugging Face published its Fall 2026 report analyzing open-source AI ecosystem trends, model adoption, and community usage data.",
-   "tags": [
-    "models",
-    "business"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png"
-  },
-  {
-   "source": "GitHub",
-   "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-   "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
-   "date": "2026-11-30T21:12:27.000Z",
-   "summary": "GitHub deprecated Claude Opus 4.8 (fast) across all GitHub Copilot features.",
-   "tags": [
-    "coding",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://blog.github.com/changelog-social/deprecations.jpg"
-  },
-  {
-   "source": "GitHub",
-   "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-   "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-   "date": "2026-11-30T21:12:27.000Z",
-   "summary": "GitHub deprecated the Claude Opus 4.8 (fast) model across all GitHub Copilot tools and chat modes.",
-   "tags": [
-    "coding",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://github.blog/wp-content/uploads/2026/11/723711140-88c7c120-1ea5-460d-8e10-428faad757b1.jpg"
-  },
-  {
-   "source": "GitHub",
-   "title": "Automation and more in GitHub Copilot for JetBrains",
-   "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
-   "date": "2026-11-30T19:59:59.000Z",
-   "summary": "GitHub updated Copilot for JetBrains with better automation, model options, and more reliable chat sessions.",
-   "tags": [
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://blog.github.com/changelog-social/new-releases.jpg"
-  },
-  {
-   "source": "GitHub",
-   "title": "Automation and more in GitHub Copilot for JetBrains",
-   "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-   "date": "2026-11-30T19:59:59.000Z",
-   "summary": "GitHub updated Copilot for JetBrains IDEs with workflow automation, expanded code review features, and additional model choices.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-new-releases.jpg"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "Week Progress",
-   "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-   "date": "2026-11-30T19:57:27.000Z",
-   "summary": "A developer created a custom tool to track Anthropic subscription limits against weekly progress.",
-   "tags": [
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://static.simonwillison.net/static/2026-11-30/image_crop_1896x888_w1896_q1.0.webp",
-   "viaBrowser": true
-  },
-  {
-   "source": "Google",
-   "title": "How agents are reshaping software engineering",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "date": "2026-11-30T17:00:00.000Z",
-   "summary": "Google shared details on how software engineering agents powered by Gemini 4 automate development tasks.",
-   "tags": [
-    "agents",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png"
   }
  ]
 }

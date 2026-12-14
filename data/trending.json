@@ -1,4 +1,201 @@
 {
- "updated": "2026-12-13T21:51:31.310Z",
- "items": []
+ "updated": "2026-12-14T21:33:07.821Z",
+ "items": [
+  {
+   "repo": "infinitary-labs/infinitary-apps",
+   "stars": 1288,
+   "desc": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+   "created": "2026-11-19T16:28:22Z",
+   "topics": [
+    "agent-orchestration",
+    "ai-agents",
+    "claude",
+    "codex"
+   ],
+   "lang": "TypeScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "Gradiated/grad",
+   "stars": 415,
+   "desc": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+   "created": "2026-11-26T23:13:51Z",
+   "topics": [
+    "ai",
+    "fine-tuning",
+    "llm",
+    "lora"
+   ],
+   "lang": "TypeScript",
+   "sources": [
+    "Show HN"
+   ],
+   "hn": {
+    "points": 106,
+    "url": "https://news.ycombinator.com/item?id=50893397"
+   }
+  },
+  {
+   "repo": "JamesDimachkie/make-the-film",
+   "stars": 847,
+   "desc": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+   "created": "2026-11-29T06:56:33Z",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "creative-coding"
+   ],
+   "lang": null,
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "doorlessai/explainer-video",
+   "stars": 607,
+   "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "created": "2026-12-06T11:32:02Z",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "code-animation"
+   ],
+   "lang": "HTML",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "clipy-recorder/video-to-markdown",
+   "stars": 418,
+   "desc": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
+   "created": "2026-12-06T09:09:07Z",
+   "topics": [
+    "ai-agents",
+    "arec",
+    "claude-code",
+    "cli"
+   ],
+   "lang": "Shell",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "IonAlfaro/loors",
+   "stars": 238,
+   "desc": "Local-first platform for AI agents and repeatable workflows: desktop studio, CLI and self-hosted web panel (Tauri + Rust + llama.cpp). Alpha.",
+   "created": "2026-11-26T10:37:21Z",
+   "topics": [
+    "ai-agent",
+    "gguf",
+    "llama-cpp",
+    "local-llm"
+   ],
+   "lang": "Rust",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "JJordan0C/owlr-ai",
+   "stars": 221,
+   "desc": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
+   "created": "2026-12-07T18:09:18Z",
+   "topics": [
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "codex"
+   ],
+   "lang": "Rust",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "StanislavV01/pdfctx",
+   "stars": 210,
+   "desc": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+   "created": "2026-11-27T01:20:32Z",
+   "topics": [
+    "agents",
+    "ai-agents",
+    "claude",
+    "document-retrieval"
+   ],
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "Krocean/PPHTML-BD",
+   "stars": 184,
+   "desc": "HTML-in-PPT AI agent skill: live web pages inside PowerPoint slide shows · PPT 슬라이드 쇼 안에서 웹 페이지가 그대로 움직이는 AI 스킬 (Claude Code · Codex · Gemini CLI)",
+   "created": "2026-11-21T13:56:38Z",
+   "topics": [
+    "agent-skill",
+    "agent-skills",
+    "ai-agent",
+    "ai-ppt"
+   ],
+   "lang": "PowerShell",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "swarmcns/swarmcns",
+   "stars": 176,
+   "desc": "SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP server.",
+   "created": "2026-11-24T17:05:05Z",
+   "topics": [
+    "agent-harness",
+    "agent-orchestration",
+    "agent-swarm",
+    "agentic-coding"
+   ],
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "corpdock-ai/corpdock",
+   "stars": 145,
+   "desc": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent",
+   "created": "2026-12-09T11:25:47Z",
+   "topics": [
+    "agent-workbench",
+    "ai-agent",
+    "deepseek",
+    "dingtalk"
+   ],
+   "lang": "TypeScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "nxtlvlyt/b-line",
+   "stars": 77,
+   "desc": "B-Line: Qwen4-35B-A3B at ~440 tok/s on Intel Arc Pro B70/B65 cards, built on Niluthon's Xenithium. Build, bake and serve cookbook.",
+   "created": "2026-12-04T17:16:35Z",
+   "topics": [
+    "arc-pro-b70",
+    "battlemage",
+    "dflash",
+    "intel-arc"
+   ],
+   "lang": "C++",
+   "sources": [
+    "new on GitHub"
+   ]
+  }
+ ]
 }
