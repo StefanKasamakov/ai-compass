@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-14T21:33:07.821Z",
+ "updated": "2026-12-15T03:28:41.907Z",
  "items": [
+  {
+   "source": "Hugging Face",
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "date": "2026-12-14T21:49:44.000Z",
+   "summary": "Hugging Face shared a method called Programmatic Inference that converts natural-language queries into self-checking executable programs. This approach helps users get more reliable, verifiable reasoning out of language models.",
+   "tags": [
+    "models",
+    "coding",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif"
+  },
   {
    "source": "GitHub release",
    "title": "Claude Code v2.1.347",
@@ -29,6 +44,35 @@
    "big": true,
    "ai": true,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Gemini Agent",
+   "url": "https://gemini.google/overview/agent/",
+   "date": "2026-12-14T17:12:31Z",
+   "discuss": "https://news.ycombinator.com/item?id=50893169",
+   "summary": "Community discussion and updates surfaced around Gemini Agent, highlighting its tool-calling capabilities and practical workflows for autonomous tasks.",
+   "tags": [
+    "agents",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/introducing-reseller-program",
+   "date": "2026-12-14",
+   "title": "Introducing the reseller program for the Claude Partner Network",
+   "summary": "Anthropic introduced a reseller program within its Partner Network allowing organizations to purchase Claude API access through local providers in their regional currencies.",
+   "tags": [
+    "business",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/introducing-reseller-program/opengraph-image/og"
   },
   {
    "source": "Anthropic",
@@ -128,6 +172,37 @@
    "big": false,
    "ai": true,
    "image": "https://blog.github.com/changelog-social/new-releases.jpg"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: No Slop UI",
+   "url": "https://no-slop-ui.dev/",
+   "date": "2026-12-12T12:34:40Z",
+   "discuss": "https://news.ycombinator.com/item?id=50865101",
+   "summary": "A developer launched No Slop UI, a web component toolkit tailored to help developers avoid generic AI-generated design patterns in frontend projects.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://no-slop-ui.dev/comparison.png?v=5"
+  },
+  {
+   "source": "Latent Space",
+   "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+   "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "date": "2026-12-12T01:57:00.000Z",
+   "summary": "A report outlines proposed TRACE Act provisions that would set distinct legal requirements for hosting versus downloading open-weight model weights. Anyone relying on open models should track this, as it may affect open model availability and compliance.",
+   "tags": [
+    "models",
+    "safety",
+    "business"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://latent.space/og/card/post/ainews-template-substack-style-02ee96225573512b/4be979b83a4bb33ce0fb0b38e98322574dd889644aef5b621cca163aea089d4e.png"
   },
   {
    "source": "GitHub",
@@ -994,6 +1069,20 @@
    "big": false,
    "ai": true,
    "image": "https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&h=1260&fit=crop"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nano Banana 3",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "date": "2026-12-08T17:03:55Z",
+   "discuss": "https://news.ycombinator.com/item?id=50810966",
+   "summary": "A new release announcement for Nano Banana 3 sparked community interest as a lightweight, accessible AI model alternative for local and specialized tasks.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
   },
   {
    "source": "Google",
@@ -2094,89 +2183,6 @@
    "big": false,
    "ai": true,
    "image": "https://latent.space/og/card/post/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/feaf1129008c3ec1dad9e92e1d3ad5b1f749970e1f135d50d847cc81bdf48ef2.png"
-  },
-  {
-   "source": "DeepMind",
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "date": "2026-12-01T17:01:46.000Z",
-   "summary": "Google DeepMind announced CellGemma to predict cell responses and accelerate cancer research.",
-   "tags": [
-    "models",
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "date": "2026-12-01T16:58:29.000Z",
-   "summary": "Google DeepMind introduced scientific literature customizations to convert research papers into verified datasets.",
-   "tags": [
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w1200-h630-n-nu-rw",
-   "viaBrowser": true
-  },
-  {
-   "source": "OpenAI",
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026",
-   "date": "2026-12-01T16:30:00.000Z",
-   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "date": "2026-12-01T16:27:59Z",
-   "discuss": "https://news.ycombinator.com/item?id=50717029",
-   "summary": "Users discuss the cost differences between Claude's 5-minute prompt cache and GPT's 30-minute cache.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "date": "2026-12-01T15:56:55.000Z",
-   "summary": "Hugging Face introduced DR Tulu 2, an open deep research agent trained in simulated environments.",
-   "tags": [
-    "agents",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.333",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-   "date": "2026-11-30T22:30:49Z",
-   "summary": "Anthropic released Claude Code version 2.1.333 for its terminal-based AI coding tool.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/8774c9f3dfc09aba6055837a61bda2df4254cc54092ca4c4d47b95932c28a27f/anthropics/claude-code/releases/tag/v2.1.333"
   }
  ]
 }

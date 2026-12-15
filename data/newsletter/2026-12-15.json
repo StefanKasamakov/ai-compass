@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-15",
+ "subject": "OpenAI launches GPT-6.3 Astra and Skydive Mac control",
+ "intro": "OpenAI announced GPT-6.3 Astra alongside Skydive, a tool that lets ChatGPT view and control Mac desktop applications directly. Meanwhile, Anthropic expanded access to its Claude Duet workplace agent and introduced custom mobile widget generation. These releases focus on giving AI assistants direct control over operating systems and workplace applications.",
+ "sections": [
+  {
+   "title": "Top stories",
+   "items": [
+    {
+     "title": "Introducing GPT‑6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "blurb": "OpenAI announced GPT-6.3 Astra, its new flagship AI model engineered to solve complex tasks and advanced reasoning.",
+     "meta": "OpenAI"
+    },
+    {
+     "title": "Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive",
+     "blurb": "OpenAI introduced Skydive, allowing ChatGPT to view and control a Mac directly via voice or text instructions.",
+     "meta": "OpenAI"
+    },
+    {
+     "title": "Work has a new rhythm with Claude Duet",
+     "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+     "blurb": "Anthropic released Claude Duet out of preview to paid users across 150+ countries. It acts as a proactive workplace agent that coordinates tasks continuously across business applications.",
+     "meta": "Anthropic"
+    },
+    {
+     "title": "Make your own phone widgets with Claude",
+     "url": "https://claude.com/resources/articles/make-widgets",
+     "blurb": "Claude subscribers can now ask the assistant to generate custom interactive widgets for iOS and Android home screens.",
+     "meta": "Anthropic"
+    },
+    {
+     "title": "GPT-6.3 Astra in GitHub Copilot",
+     "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+     "blurb": "GitHub integrated OpenAI's GPT-6.3 Astra into GitHub Copilot, giving developers access to a more capable model for multi-step agentic coding.",
+     "meta": "GitHub"
+    }
+   ]
+  },
+  {
+   "title": "Model moves",
+   "items": [
+    {
+     "title": "GPT-6.3 Astra",
+     "url": "https://whichaimap.com/models.html#m-astra",
+     "blurb": "OpenAI's strongest: coding, computer and browser use, science, professional work. 'Astra Pro' is the same model with reasoning mode set to pro: thinks longer, better on hard tasks.",
+     "meta": "$8 / $40 per 1M tokens"
+    },
+    {
+     "title": "Nano Banana 3",
+     "url": "https://whichaimap.com/models.html#m-nano",
+     "blurb": "Image generation and photo editing. Pro does 4K and crisp in-image text. Price depends on size: about $0.03 (1K), $0.05 (2K) or $0.11 (4K) per image.",
+     "meta": "$1.5 / $7.5 per 1M tokens"
+    },
+    {
+     "title": "Qwen4 35B A3B",
+     "url": "https://whichaimap.com/models.html#m-qwen",
+     "blurb": "Alibaba's free-to-download line. Fits on a strong workstation or server. Qwen4 Max, the version in Alibaba's own app, is not downloadable.",
+     "meta": "$0.02 / $0.14 per 1M tokens"
+    },
+    {
+     "title": "GLM 5.4",
+     "url": "https://whichaimap.com/models.html#m-glm",
+     "blurb": "Strongest open-weight model for coding. Needs a server with several graphics cards.",
+     "meta": "$1.4 / $4.4 per 1M tokens"
+    },
+    {
+     "title": "DeepSeek V4.1 Flash 1214",
+     "url": "https://whichaimap.com/models.html#m-deepseek",
+     "blurb": "Near-frontier quality you can download. Even the newer V4.1 Flash (about 763B parameters) needs a server with several graphics cards.",
+     "meta": "$0.15 / $0.6 per 1M tokens"
+    }
+   ]
+  },
+  {
+   "title": "New repos worth a look",
+   "items": [
+    {
+     "title": "oil-oil/oil-slide",
+     "url": "https://whichaimap.com/explore.html#oil-oil/oil-slide",
+     "blurb": "Oil Slide is an AI agent skill that designs presentation decks as images and converts them into editable HTML and PowerPoint files. Heads-up: Uses a paid credit system for image generation beyond 100 free starter credits, though you can configure it to use your agent's own image generator.",
+     "meta": "AI presentation generator skill"
+    },
+    {
+     "title": "f/family-migration-story",
+     "url": "https://whichaimap.com/explore.html#f/family-migration-story",
+     "blurb": "A Claude Code skill that converts family tree files into a researched historical report and a Turkish-narrated migration map video. Heads-up: Requires Node.js 20+, Python 3.10+, and ffmpeg installed. Downloads roughly 5 GB of speech models and rendering tools on first run.",
+     "meta": "Claude Code skill"
+    },
+    {
+     "title": "dialectmaterial/extensa",
+     "url": "https://whichaimap.com/explore.html#dialectmaterial/extensa",
+     "blurb": "A native C++ and CUDA inference engine built to run large language models fast on consumer graphics cards with limited memory. Heads-up: Requires Linux, CUDA 13+, C++20 build tools, and modern NVIDIA GPUs for optimal performance.",
+     "meta": "Local inference engine"
+    },
+    {
+     "title": "Moh4696/inkworks-skill",
+     "url": "https://whichaimap.com/explore.html#Moh4696/inkworks-skill",
+     "blurb": "Inkworks is an agent skill that creates interactive 3D how-it-works pages styled like engineering drawings.",
+     "meta": "3D engineering explainers"
+    },
+    {
+     "title": "Mingo07-dev/Clean_your_phone",
+     "url": "https://whichaimap.com/explore.html#Mingo07-dev/Clean_your_phone",
+     "blurb": "A tool that guides you through safely identifying and removing unwanted apps and security risks from Android and iPhones. Heads-up: While the tool uses reversible commands, modifying system apps can occasionally cause unexpected behavior on some devices; always backup your data first.",
+     "meta": "Phone cleaning agent"
+    },
+    {
+     "title": "yapengl490-cmd/order-policy-assistant",
+     "url": "https://whichaimap.com/explore.html#yapengl490-cmd/order-policy-assistant",
+     "blurb": "Read-only order and after-sales check assistant for buyers and merchants that verifies refund amounts and matches applicable policies. Heads-up: Requires Docker and Docker Compose. Pushed over 4 months ago.",
+     "meta": "Order policy assistant"
+    }
+   ]
+  },
+  {
+   "title": "Rising on GitHub this week",
+   "items": [
+    {
+     "title": "stablyai/orca",
+     "url": "https://github.com/stablyai/orca",
+     "blurb": "An agent development environment designed for running and managing multiple parallel coding agents across isolated git worktrees.",
+     "meta": "+17k stars this week"
+    },
+    {
+     "title": "ccch1mneyyy/dsh-Go",
+     "url": "https://github.com/ccch1mneyyy/dsh-Go",
+     "blurb": "An Android client that runs DeepSeek Harness directly on your phone or remotely controls it running on your PC.",
+     "meta": "+14k stars this week"
+    },
+    {
+     "title": "wrong-nebula/forma",
+     "url": "https://github.com/wrong-nebula/forma",
+     "blurb": "A pure-Rust headless 3D polyhedral modeling engine built specifically for AI agents, offering a declarative pipe language, semantic selectors, and an MCP server.",
+     "meta": "+13k stars this week"
+    },
+    {
+     "title": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "blurb": "A fast, lightweight 3D modeling engine built in Rust for AI agents to create, inspect, and export CAD models without Blender.",
+     "meta": "+13k stars this week"
+    },
+    {
+     "title": "pingdotgg/t3code",
+     "url": "https://github.com/pingdotgg/t3code",
+     "blurb": "An open-source desktop, web, and mobile control surface that lets you remotely manage coding agents running on your machine.",
+     "meta": "+7k stars this week"
+    }
+   ]
+  },
+  {
+   "title": "Most installed this month",
+   "items": [
+    {
+     "title": "modelcontextprotocol/python-sdk",
+     "url": "https://whichaimap.com/explore.html#modelcontextprotocol/python-sdk",
+     "blurb": "The official Python SDK for building Model Context Protocol servers and clients.",
+     "meta": "377.0M installs (npm + PyPI, 30 days)"
+    },
+    {
+     "title": "vercel/ai",
+     "url": "https://whichaimap.com/explore.html#vercel/ai",
+     "blurb": "The AI SDK is Vercel's free TypeScript library for adding AI to web apps. It gives one API across OpenAI, Anthropic, Google and others, plus UI hooks for building chat interfaces in React, Next.js, Svelte and Vue.",
+     "meta": "198.7M installs (npm + PyPI, 30 days)"
+    },
+    {
+     "title": "modelcontextprotocol/typescript-sdk",
+     "url": "https://whichaimap.com/explore.html#modelcontextprotocol/typescript-sdk",
+     "blurb": "Official TypeScript SDK for building Model Context Protocol servers and clients across Node.js, Bun, and Deno.",
+     "meta": "151.9M installs (npm + PyPI, 30 days)"
+    }
+   ]
+  }
+ ],
+ "by": "gemini"
+}

@@ -30617,5 +30617,38 @@
   "repo": "nxtlvlyt/b-line",
   "at": "2026-12-14",
   "source": "trending"
+ },
+ "EveningStudy/verre": {
+  "cat": "harness",
+  "kind": "Coding agent desktop UI",
+  "what": "Verre is a lightweight native desktop application and web interface for running and managing multiple AI coding agents in a single window.",
+  "why": "It replaces separate command-line sessions by combining 22 different coding assistants into one light interface. Reach for it when you want to switch seamlessly between coding tools, inspect logs, or control agents remotely from a mobile device.",
+  "level": "setup",
+  "start": "verre serve --open",
+  "caution": "Desktop installers are not yet signed with commercial operating system certificates, so Windows SmartScreen and macOS Gatekeeper may show untrusted app warnings.",
+  "alts": [
+   "pingdotgg/t3code",
+   "siteboon/claudecodeui",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "A clean desktop app to manage all your AI coding assistants from one single place.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Manage multiple AI coding tools in one desktop window",
+   "Control coding agents remotely from a phone or tablet",
+   "Search and view chat histories across different AI coding assistants"
+  ],
+  "steps": [
+   "Download the installer for your operating system from the Releases page.",
+   "Ensure at least one supported AI coding tool is installed and logged in on your computer.",
+   "Launch Verre to start interacting with your installed coding assistants."
+  ],
+  "repo": "EveningStudy/verre",
+  "at": "2026-12-15",
+  "source": "trending"
  }
 }
