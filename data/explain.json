@@ -31035,5 +31035,45 @@
   "repo": "Zaneris/passenger",
   "at": "2026-12-16",
   "source": "trending"
+ },
+ "future-agi/omega": {
+  "cat": "frameworks",
+  "kind": "Agent framework",
+  "what": "Omega is an open-source TypeScript framework for building long-running, autonomous AI agents and multi-agent teams.",
+  "why": "Traditional agent tools only handle single prompt-and-response interactions. Omega provides durable state, memory, and automated recovery so agent teams can work continuously over long periods.",
+  "level": "dev",
+  "start": "npm i -g @future-agi/omega",
+  "caution": "Requires Node.js version 22.18 or higher, and Windows operating system support is currently partial.",
+  "alts": [
+   "langchain-ai/langgraph",
+   "crewAIInc/crewAI",
+   "microsoft/autogen"
+  ],
+  "packages": [
+   "@future-agi/omega",
+   "@future-agi/omega-core",
+   "@future-agi/omega-sdk",
+   "@future-agi/omega-memory",
+   "omega-client"
+  ],
+  "plain": "A tool for programmers to build smart assistants that run continuously, work in teams, and remember past tasks.",
+  "tags": [
+   "automate",
+   "code",
+   "apps"
+  ],
+  "useFor": [
+   "Build long-running agent teams that act on schedules and events",
+   "Maintain agent state across system crashes and long sessions",
+   "Orchestrate multi-agent collaboration with shared budgets and goal tracking"
+  ],
+  "steps": [
+   "Ensure Node.js 22.18 or higher is installed on macOS or Linux.",
+   "Install the command-line tool globally by running `npm i -g @future-agi/omega`.",
+   "Test the setup without an API key using the offline echo backend."
+  ],
+  "repo": "future-agi/omega",
+  "at": "2026-12-16",
+  "source": "trending"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:37:13.751Z",
+ "updated": "2026-12-16T21:10:49.033Z",
  "window": "last 30 days",
  "repos": {
   "ruvnet/ruflo": {
@@ -846,22 +846,6 @@
     "npm:jevcore"
    ]
   },
-  "Ying-Kai-Liao/jev-browser": {
-   "npm": 2252,
-   "pypi": 0,
-   "total": 2252,
-   "packages": [
-    "npm:jev-browser"
-   ]
-  },
-  "affaan-m/ECC": {
-   "npm": 69111,
-   "pypi": 0,
-   "total": 69111,
-   "packages": [
-    "npm:ecc-universal"
-   ]
-  },
   "earthtojake/text-to-cad": {
    "npm": 0,
    "pypi": 34977,
@@ -1501,6 +1485,23 @@
     "npm:reverse-engineer-marketing"
    ]
   },
+  "ag-ui-protocol/ag-ui": {
+   "npm": 38385640,
+   "pypi": 0,
+   "total": 38385640,
+   "packages": [
+    "npm:@ag-ui/core",
+    "npm:create-ag-ui-app"
+   ]
+  },
+  "Tencent/LoopForge": {
+   "npm": 1569,
+   "pypi": 0,
+   "total": 1569,
+   "packages": [
+    "npm:loopforge-cli"
+   ]
+  },
   "elementalsouls/Claude-BugHunter": {
    "npm": 0,
    "pypi": 630,
@@ -1576,6 +1577,14 @@
     "pypi:tamserve"
    ]
   },
+  "oriliz/agent-crop": {
+   "npm": 2742,
+   "pypi": 0,
+   "total": 2742,
+   "packages": [
+    "npm:agent-crop-dsh"
+   ]
+  },
   "Tracer-Cloud/opensre": {
    "npm": 0,
    "pypi": 174,
@@ -1626,14 +1635,6 @@
     "pypi:flyx"
    ]
   },
-  "hridaya423/phonedriver": {
-   "npm": 4045,
-   "pypi": 0,
-   "total": 4045,
-   "packages": [
-    "npm:phonedriver"
-   ]
-  },
   "jackson-cmd/risk-aware-trading-agents": {
    "npm": 0,
    "pypi": 887,
@@ -1665,14 +1666,6 @@
    "total": 48252,
    "packages": [
     "npm:forma-3d"
-   ]
-  },
-  "erkamyaman/safe-anything": {
-   "npm": 3214,
-   "pypi": 0,
-   "total": 3214,
-   "packages": [
-    "npm:safe-anything"
    ]
   },
   "microsoft/FreeHand": {
@@ -1715,14 +1708,6 @@
     "pypi:decepticon"
    ]
   },
-  "openartifactsai/open-artifacts": {
-   "npm": 4494,
-   "pypi": 0,
-   "total": 4494,
-   "packages": [
-    "npm:@openartifactsai/harness-kit"
-   ]
-  },
   "unslothai/unsloth": {
    "npm": 0,
    "pypi": 963463,
@@ -1748,28 +1733,20 @@
     "pypi:openworker"
    ]
   },
-  "jackwener/OpenCLI": {
-   "npm": 167049,
-   "pypi": 0,
-   "total": 167049,
-   "packages": [
-    "npm:@jackwener/opencli"
-   ]
-  },
-  "EL4CTEO/rust-blender-mcp": {
-   "npm": 7113,
-   "pypi": 0,
-   "total": 7113,
-   "packages": [
-    "npm:@el4cteo/rust-blender-mcp"
-   ]
-  },
   "langbot-app/LangBot": {
    "npm": 0,
    "pypi": 5718,
    "total": 5718,
    "packages": [
     "pypi:langbot"
+   ]
+  },
+  "meka-im/google-trends-for-agent": {
+   "npm": 7333,
+   "pypi": 0,
+   "total": 7333,
+   "packages": [
+    "npm:google-trends-for-agent"
    ]
   },
   "novaspivack/eos": {
@@ -1867,14 +1844,6 @@
     "pypi:llmfit"
    ]
   },
-  "Gradiated/grad": {
-   "npm": 20083,
-   "pypi": 0,
-   "total": 20083,
-   "packages": [
-    "npm:@gradiated/grad"
-   ]
-  },
   "StanislavV01/pdfctx": {
    "npm": 0,
    "pypi": 380,
@@ -1913,6 +1882,18 @@
    "total": 6053,
    "packages": [
     "pypi:vllm-ascend"
+   ]
+  },
+  "future-agi/omega": {
+   "npm": 4232,
+   "pypi": 665,
+   "total": 4897,
+   "packages": [
+    "npm:@future-agi/omega",
+    "npm:@future-agi/omega-core",
+    "npm:@future-agi/omega-sdk",
+    "npm:@future-agi/omega-memory",
+    "pypi:omega-client"
    ]
   }
  }
