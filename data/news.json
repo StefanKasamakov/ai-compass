@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-16T00:42:51.638Z",
+ "updated": "2026-12-16T08:39:55.595Z",
  "items": [
+  {
+   "source": "Simon Willison",
+   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "date": "2026-12-15T23:54:07.000Z",
+   "summary": "A guide demonstrating how to give AI agents safe, isolated code execution environments using Fly Sprites.",
+   "tags": [
+    "agents",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "datasette-agent-sandbox-sprites 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+   "date": "2026-12-15T22:58:14.000Z",
+   "summary": "A new plugin that lets Datasette AI agents execute generated code inside Fly Sprites isolated containers.",
+   "tags": [
+    "agents",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "",
+   "viaBrowser": true
+  },
   {
    "source": "GitHub release",
    "title": "Codex CLI rust-v0.178.0",
@@ -28,6 +58,20 @@
    "big": false,
    "ai": true,
    "image": "https://blog.github.com/media/changelog/github-copilot-models-deprecated-on-december-14-2026/social.jpg"
+  },
+  {
+   "source": "Latent Space",
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "url": "https://latent.space/p/harbor/",
+   "date": "2026-12-15T21:51:03.000Z",
+   "summary": "A podcast deep dive covering Harbor, an open framework used to benchmark and evaluate coding and command-line AI agents.",
+   "tags": [
+    "agents",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/harbor/6602bd3f984ab9f864bf1c0c4c5e9a77fe3d443f014d41e483b9afbcbc9a50c7.png"
   },
   {
    "source": "GitHub",
@@ -85,6 +129,20 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
   {
+   "source": "Hugging Face",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "date": "2026-12-15T18:00:53.000Z",
+   "summary": "NVIDIA released a foundation model architecture designed to let language models perform in-context learning on structured tabular data.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png"
+  },
+  {
    "source": "Google",
    "title": "A more helpful creative agent in Google Flow",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -139,7 +197,8 @@
    ],
    "big": true,
    "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+   "discuss": "https://news.ycombinator.com/item?id=50911482"
   },
   {
    "source": "Latent Space",
@@ -2134,59 +2193,6 @@
    "big": false,
    "ai": false,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "GitHub",
-   "title": "Per-model token breakdown in the AI usage REST API",
-   "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
-   "date": "2026-12-02T18:22:05.000Z",
-   "summary": "GitHub updated its AI usage REST API to provide per-model token usage breakdowns. Administrators can now track API credit consumption by individual AI model across their applications.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://blog.github.com/changelog-social/improvements.jpg"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "url": "https://huggingface.co/blog/allenai/molmoweb2",
-   "date": "2026-12-02T15:59:23.000Z",
-   "summary": "MolmoWeb 2 is a new open visual web agent trained with reinforcement learning to automate website navigation. Developers building visual web browser agents can deploy it as an open-weights foundation.",
-   "tags": [
-    "models",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "date": "2026-12-02T15:06:47.000Z",
-   "summary": "Hugging Face expanded the EVA-Bench benchmark to evaluate AI model performance across multiple languages.",
-   "tags": [
-    "models",
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "date": "2026-12-02T08:00:00.000Z",
-   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill"
   }
  ]
 }

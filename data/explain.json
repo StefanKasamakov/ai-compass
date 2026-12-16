@@ -30895,5 +30895,75 @@
   "repo": "MultipleAIModels/multimodels-python-script",
   "at": "2026-12-16",
   "source": "trending"
+ },
+ "saadkamal/opensky": {
+  "cat": "coding",
+  "kind": "Desktop AI agent",
+  "what": "Opensky is an open-source desktop assistant that controls your computer through voice or text commands across macOS, Windows, and Linux.",
+  "why": "It gives you a hands-free way to operate your computer by clicking buttons, opening apps, and typing. Reach for it when you want an open alternative to proprietary screen-control agents or want to run desktop automation offline.",
+  "level": "easy",
+  "start": "Download the installer for your operating system from GitHub releases",
+  "caution": "Signing in through a consumer ChatGPT subscription may violate provider terms and risk your account. Screen-streaming modes also transmit your live screen and microphone to cloud providers.",
+  "alts": [
+   "openinterpreter/openinterpreter",
+   "To3akaRin/mac-computer-use",
+   "diggerhq/opencomputer"
+  ],
+  "packages": [],
+  "plain": "An app that lets you control your computer with voice or text to click buttons and open files.",
+  "tags": [
+   "automate",
+   "connect",
+   "private"
+  ],
+  "useFor": [
+   "Control your computer hands-free using spoken voice commands",
+   "Automate repetitive clicking, typing, and navigation across desktop applications",
+   "Run desktop automation entirely offline using local models"
+  ],
+  "steps": [
+   "Download and run the installer for macOS, Windows, or Linux.",
+   "Grant screen recording, accessibility, and microphone permissions in system settings.",
+   "Choose a provider or select offline mode to run without cloud accounts.",
+   "Press Ctrl + Space to open the floating bar and speak or type your instruction."
+  ],
+  "repo": "saadkamal/opensky",
+  "at": "2026-12-16",
+  "source": "trending"
+ },
+ "chang416/Qwen4-Max-Astra": {
+  "cat": "local",
+  "kind": "local model recipe",
+  "what": "A merging toolkit, runtime tuning profile, and agent runtime for running an uncensored Traditional Chinese Qwen4-35B model on an 8 GB graphics card.",
+  "why": "Stock 35B models are slow, mix up Simplified Chinese or English, and refuse sensitive prompts when shoehorned into 8 GB graphics cards. Reach for this if you want fast, uncensored Traditional Chinese generation locally without renting cloud servers.",
+  "level": "setup",
+  "start": "python tools/merge_trinity_basalt.py --basalt-tools-dir /path/to/basalt/src/tools --base ./models/base.basalt --out ./models/out.basalt",
+  "caution": "The repository does not contain the actual model binaries; you must download the underlying base models, LoRAs, and the Basalt inference engine separately and merge them.",
+  "alts": [
+   "jesdga95/basalt",
+   "wiseaser/qwen4-35b-on-8gb-vram-80toks",
+   "ggml-org/llama.cpp"
+  ],
+  "packages": [],
+  "plain": "Run an uncensored Traditional Chinese 35B AI model smoothly on an everyday computer with an 8 GB graphics card.",
+  "tags": [
+   "private",
+   "code",
+   "save"
+  ],
+  "useFor": [
+   "Run 35B AI models on consumer 8 GB graphics cards",
+   "Generate pure Traditional Chinese text without simplified leaks or refusals",
+   "Merge LoRA fine-tunes together on your computer using CPU only"
+  ],
+  "steps": [
+   "Download the base Basalt model file and the three required LoRA adapter files.",
+   "Install and build the Basalt inference engine on your computer.",
+   "Run `python tools/merge_trinity_basalt.py` to merge the adapters into the final model.",
+   "Start the inference server with `basalt serve --config configs/basalt_config.rtx5060-8gb.json --more-samplers on`."
+  ],
+  "repo": "chang416/Qwen4-Max-Astra",
+  "at": "2026-12-16",
+  "source": "trending"
  }
 }
