@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-16T08:39:55.595Z",
+ "updated": "2026-12-16T15:37:13.751Z",
  "items": [
+  {
+   "source": "Latent Space",
+   "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+   "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+   "date": "2026-12-16T05:10:37.000Z",
+   "summary": "Coverage of GPT-6.3's vision reasoning capabilities, including reconstructing shredded documents from visual fragments in minutes.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://latent.space/og/card/post/ainews-template-substack-style-bd107cc9b44bc123/5bad35fa05860a34526bfdc067eef2c8d4c512513bba81283835bc69c04a77bc.png"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "date": "2026-12-16T00:00:00.000Z",
+   "summary": "Hugging Face released tokenizers v1.0.0, delivering a major overhaul focused on speed and correctness across platforms.",
+   "tags": [
+    "coding",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif"
+  },
   {
    "source": "Simon Willison",
    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -21,6 +50,22 @@
    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
    "date": "2026-12-15T22:58:14.000Z",
    "summary": "A new plugin that lets Datasette AI agents execute generated code inside Fly Sprites isolated containers.",
+   "tags": [
+    "agents",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Simon Willison",
+   "title": "datasette-agent-sandbox 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+   "date": "2026-12-15T22:50:58.000Z",
+   "summary": "Simon Willison released datasette-agent-sandbox, a library providing safe isolated execution environments for AI agent tasks.",
    "tags": [
     "agents",
     "coding"
@@ -143,6 +188,21 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png"
   },
   {
+   "source": "OpenAI",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "date": "2026-12-15T18:00:00.000Z",
+   "summary": "OpenAI applied GPT-6 Cyber to uncover and exploit complex NGINX vulnerabilities, highlighting advanced model capabilities in automated security research.",
+   "tags": [
+    "models",
+    "safety",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
+  },
+  {
    "source": "Google",
    "title": "A more helpful creative agent in Google Flow",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -155,6 +215,35 @@
    "big": false,
    "ai": true,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png"
+  },
+  {
+   "source": "DeepMind",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "date": "2026-12-15T17:53:30.000Z",
+   "summary": "Google DeepMind detailed Gemini 4's capabilities for accelerating academic and scientific discovery workflows.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "date": "2026-12-15T16:30:49Z",
+   "discuss": "https://news.ycombinator.com/item?id=50906936",
+   "summary": "OpenAI consolidated usage limits across ChatGPT, Work, and Codex into a single shared quota pool.",
+   "tags": [
+    "product",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://help.openai.com/og-image.png"
   },
   {
    "source": "GitHub",
@@ -186,6 +275,20 @@
    "image": "https://blog.github.com/media/changelog/agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/header.png"
   },
   {
+   "source": "Hugging Face",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "date": "2026-12-15T15:13:08.000Z",
+   "summary": "A technical guide on pre-training and fine-tuning domain-adapted foundation models specifically for tabular structured data.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif"
+  },
+  {
    "source": "DeepMind",
    "title": "Gemini Decision 2: A frontier decision model",
    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
@@ -201,6 +304,20 @@
    "discuss": "https://news.ycombinator.com/item?id=50911482"
   },
   {
+   "source": "OpenAI",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "date": "2026-12-15T08:00:00.000Z",
+   "summary": "Meesho automated low-risk pull request approvals using GPT-6.1 Sol and the Codex SDK to streamline developer workflows.",
+   "tags": [
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill"
+  },
+  {
    "source": "Latent Space",
    "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
    "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
@@ -214,6 +331,22 @@
    "ai": true,
    "audience": "dev",
    "image": "https://latent.space/og/card/post/ainews-template-substack-style-6ccd999f58f86e89/11881c3d9ce1a3fe8d1413daa3d11c39b3861f589a37af9472d3c80180f95590.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "date": "2026-12-15T00:05:28Z",
+   "discuss": "https://news.ycombinator.com/item?id=50899093",
+   "summary": "Mathematicians verified formal mathematical proofs produced through collaboration between Claude and human researchers in Lean.",
+   "tags": [
+    "research",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "",
+   "viaBrowser": true
   },
   {
    "source": "Hugging Face",
@@ -268,6 +401,21 @@
    "big": false,
    "ai": true,
    "image": "https://claude.com/resources/articles/salesforce-in-claude/opengraph-image/og"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "Quoting Sarah Drasner",
+   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "date": "2026-12-14T23:01:10.000Z",
+   "summary": "Sarah Drasner noted that AI agents are driving rapid adoption of WebAssembly as low-friction, secure execution sandboxes.",
+   "tags": [
+    "agents",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "",
+   "viaBrowser": true
   },
   {
    "source": "Hugging Face",
@@ -327,6 +475,48 @@
    "big": false,
    "ai": true,
    "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "date": "2026-12-14T00:00:00.000Z",
+   "summary": "MIXI deployed Codex across non-engineering teams to automate mobile game testing and hardware prototyping.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "OpenAI",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "date": "2026-12-14T00:00:00.000Z",
+   "summary": "CodeRabbit showcased how non-technical designers use Codex to build and deploy production code independently.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "date": "2026-12-14T00:00:00.000Z",
+   "summary": "Ollive AI combined the Decisions API and Codex to build liability safeguards and automated fixes for autonomous agents.",
+   "tags": [
+    "agents",
+    "coding",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill"
   },
   {
    "source": "Anthropic",
@@ -2029,170 +2219,6 @@
    "big": false,
    "ai": true,
    "image": "https://blog.github.com/changelog-social/improvements.jpg"
-  },
-  {
-   "source": "Google",
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "date": "2026-12-03T18:00:00.000Z",
-   "summary": "Google updated the Gemini API to support modifying system instructions and tool definitions mid-chat without invalidating cached prompts.",
-   "tags": [
-    "models",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png"
-  },
-  {
-   "source": "Google",
-   "title": "The latest AI news we announced in November 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "date": "2026-12-03T17:00:00.000Z",
-   "summary": "Google released a roundup covering its November product updates, model feature additions, and platform changes.",
-   "tags": [
-    "product",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.width-1300.png"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "url": "https://huggingface.co/blog/allenai/molmo3",
-   "date": "2026-12-03T15:55:32.000Z",
-   "summary": "Allen Institute for AI released Molmo 3, an open vision-language model featuring native 3D spatial understanding and point grounding.",
-   "tags": [
-    "models",
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "date": "2026-12-03T14:00:00.000Z",
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "Google",
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "date": "2026-12-03T14:00:00.000Z",
-   "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.width-1300.png"
-  },
-  {
-   "source": "OpenAI",
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "date": "2026-12-03T12:00:00.000Z",
-   "summary": "OpenAI detailed its framework for measuring model alignment using evaluations, training monitoring, and adversarial auditing.",
-   "tags": [
-    "research",
-    "safety"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "Latent Space",
-   "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-   "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-   "date": "2026-12-03T06:03:43.000Z",
-   "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://latent.space/og/card/post/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/9c7332fea7656e60fb17dab94bde91b89aac7d51033d4cb59383399d7b6da2a7.png"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "Quoting Matthew Prince",
-   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-   "date": "2026-12-03T05:06:41.000Z",
-   "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. &mdash; Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracl",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "Hugging Face",
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "date": "2026-12-03T05:01:31.000Z",
-   "summary": "VisionPsy2 is a new sub-1B parameter open-weights vision-language model designed for on-device deployment. It allows developers to run multimodal vision tasks locally on edge hardware.",
-   "tags": [
-    "models",
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif"
-  },
-  {
-   "source": "Latent Space",
-   "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-   "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
-   "date": "2026-12-03T02:15:24.000Z",
-   "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://latent.space/og/card/post/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/b12342cf489869b5d74aef99e3e211072c8f890d99f32a0c88a274a1da6845a4.png"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.335",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-   "date": "2026-12-03T00:17:36Z",
-   "summary": "Anthropic released Claude Code version 2.1.335 with updates and bug fixes for its CLI coding assistant. Developers using the terminal tool receive stability improvements for automated coding.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/fa4e0d67fda24d45819616170b6d0b95e26fd73c18220c93383074407332cbae/anthropics/claude-code/releases/tag/v2.1.335"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-   "date": "2026-12-03",
-   "title": "Understanding the business value of Claude Code",
-   "summary": "Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code/opengraph-image/og"
-  },
-  {
-   "source": "OpenAI",
-   "title": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "date": "2026-12-02T20:00:00.000Z",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill"
   }
  ]
 }

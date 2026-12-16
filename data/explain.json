@@ -30965,5 +30965,75 @@
   "repo": "chang416/Qwen4-Max-Astra",
   "at": "2026-12-16",
   "source": "trending"
+ },
+ "vllm-project/vllm-ascend": {
+  "cat": "local",
+  "kind": "Ascend NPU plugin",
+  "what": "A hardware plugin that enables the vLLM high-throughput engine to serve language models on Huawei Ascend processors.",
+  "why": "Official vLLM focuses heavily on Nvidia chips. Reach for this plugin when deploying open models on Huawei Ascend Atlas hardware and CANN runtime environments.",
+  "level": "setup",
+  "start": "",
+  "caution": "Requires dedicated Huawei Ascend NPU hardware (such as Atlas 800I or 300I Duo) alongside matching CANN and TorchNPU software stacks.",
+  "alts": [
+   "vllm-project/vllm",
+   "sgl-project/sglang",
+   "openvinotoolkit/openvino"
+  ],
+  "packages": [
+   "vllm-ascend",
+   "vllm"
+  ],
+  "plain": "Runs open AI models quickly on Huawei Ascend processors instead of standard graphics cards.",
+  "tags": [
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Serve open language models on Huawei Ascend Atlas hardware",
+   "Deploy Mixture-of-Experts and embedding models with vLLM on NPUs",
+   "Run local model inference in private enterprise environments"
+  ],
+  "steps": [
+   "Verify compatible Huawei Ascend hardware (such as Atlas 800I series) and Linux OS.",
+   "Install Python 3.12, CANN 9.2.1 toolkit, and TorchNPU 2.13.0.",
+   "Install the matching vLLM and vllm-ascend release packages.",
+   "Launch your model server following the official vLLM Ascend quickstart guide."
+  ],
+  "repo": "vllm-project/vllm-ascend",
+  "at": "2026-12-16",
+  "source": "trending"
+ },
+ "Zaneris/passenger": {
+  "cat": "coding",
+  "kind": "C# .NET IDE",
+  "what": "An open-source cross-platform IDE for C# and .NET featuring step-back debugging, profiling, Hot Reload, and a built-in server for AI agents.",
+  "why": "It offers a telemetry-free, full-featured development environment on Windows, Mac, and Linux that lets coding agents interactively test and debug your projects.",
+  "level": "easy",
+  "start": "",
+  "caution": "Does not support legacy .NET Framework or Mono; projects must target .NET 8 or later.",
+  "alts": [
+   "zed-industries/zed",
+   "continuedev/continue",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "A free code editor for C# and .NET that lets you and your AI assistant build, test, and debug programs.",
+  "tags": [
+   "code",
+   "apps"
+  ],
+  "useFor": [
+   "Debug C# programs with step-back execution and Hot Reload",
+   "Let AI coding assistants build, run, and debug your software",
+   "Profile CPU and memory performance and inspect live database schemas"
+  ],
+  "steps": [
+   "Download and run the installer for Windows, macOS, or Linux from passenger-ide.net",
+   "Open your C# or .NET solution targeting .NET 8 or newer",
+   "Connect your AI coding agent to Passenger's built-in server to build and debug projects"
+  ],
+  "repo": "Zaneris/passenger",
+  "at": "2026-12-16",
+  "source": "trending"
  }
 }
