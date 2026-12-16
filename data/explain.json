@@ -30650,5 +30650,250 @@
   "repo": "EveningStudy/verre",
   "at": "2026-12-15",
   "source": "trending"
+ },
+ "walidboulanouar/freefall": {
+  "cat": "coding",
+  "kind": "voice screen agent",
+  "what": "Freefall is an open-source macOS app that lets you control your computer with voice commands, watching your screen to click and type automatically.",
+  "why": "It gives you hands-free control of your desktop across apps by pairing voice transcription with automated mouse and keyboard actions.",
+  "level": "setup",
+  "start": "brew install --cask walidboulanouar/freefall/freefall",
+  "caution": "The app is not yet signed with an Apple Developer ID, requiring a security bypass on macOS. Supporting subscription logins via Codex CLI may risk terms-of-service violations.",
+  "alts": [
+   "openinterpreter/openinterpreter",
+   "OpenHands/OpenHands",
+   "browser-use/browser-use"
+  ],
+  "packages": [],
+  "plain": "An app that lets you talk to your Mac so it can click buttons and type for you.",
+  "tags": [
+   "automate",
+   "supercharge",
+   "connect"
+  ],
+  "useFor": [
+   "Control desktop applications and browser tabs hands-free using voice",
+   "Automate repetitive clicking and typing workflows across macOS apps",
+   "Guide users by pointing and drawing on screen without executing actions"
+  ],
+  "steps": [
+   "Install via Homebrew with `brew install --cask walidboulanouar/freefall/freefall` or download the DMG.",
+   "Grant screen recording, accessibility, and microphone permissions in macOS settings.",
+   "Select your preferred AI provider or use the offline Demo mode.",
+   "Hold Control+Space to speak instructions and watch Freefall act on screen."
+  ],
+  "repo": "walidboulanouar/freefall",
+  "at": "2026-12-16",
+  "source": "trending"
+ },
+ "PopostAI/popost": {
+  "cat": "harness",
+  "kind": "Social video agent skill",
+  "what": "An agent skill that analyzes viral social media links to recreate editable video and carousel post projects.",
+  "why": "Recreating trending social posts manually requires complex scripting and layout design. Reach for this tool when you want an AI assistant to dissect viral videos or carousels and rebuild them using your own topic.",
+  "level": "setup",
+  "start": "npm install -g popost && popost install",
+  "caution": "The repository does not specify an explicit open-source license, and AI presenter videos require an external video API key.",
+  "alts": [
+   "howseen-ai/claude-motion-design",
+   "charlie947/motion-graphics-skills",
+   "alchaincyf/huashu-motion"
+  ],
+  "packages": [
+   "popost"
+  ],
+  "plain": "A tool that helps your AI assistant recreate viral social media videos and carousel posts from web links.",
+  "tags": [
+   "media",
+   "supercharge",
+   "automate"
+  ],
+  "useFor": [
+   "Remake viral social media videos with custom branding",
+   "Generate editable image carousel posts from web links",
+   "Add video creation capabilities to Claude Code and Codex"
+  ],
+  "steps": [
+   "Install the tool using `npm install -g popost && popost install`.",
+   "Open your AI assistant such as Claude Code or Codex.",
+   "Paste a reference social post link and describe your new content topic."
+  ],
+  "repo": "PopostAI/popost",
+  "at": "2026-12-16",
+  "source": "trending"
+ },
+ "Jaksenc/icon-design": {
+  "cat": "harness",
+  "kind": "Icon design skill",
+  "what": "An add-on for AI coding assistants that creates, matches, and audits SVG product icons.",
+  "why": "AI assistants often generate inconsistent icons that break an app's visual style. Reach for this when you need custom SVG icons that seamlessly fit your existing design system or want to fix alignment bugs.",
+  "level": "easy",
+  "start": "npx skills add Jaksenc/icon-design -g",
+  "caution": "",
+  "alts": [
+   "addyosmani/agent-skills",
+   "google/skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [
+   "skills"
+  ],
+  "plain": "This add-on teaches your AI coding tool to design and fix icons that match your app's style.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Design custom SVG icons that match your existing design system",
+   "Audit icon folders for dark mode and line thickness bugs",
+   "Fix misaligned or off-center graphics in your toolbar"
+  ],
+  "steps": [
+   "Install globally by running `npx skills add Jaksenc/icon-design -g` in your terminal.",
+   "Ask your AI agent in plain English to generate icons or fix misaligned graphics.",
+   "Review the generated SVG icon output directly within your project."
+  ],
+  "repo": "Jaksenc/icon-design",
+  "at": "2026-12-16",
+  "source": "trending"
+ },
+ "xsser/agx": {
+  "cat": "gateway",
+  "kind": "Gemini web bridge",
+  "what": "agx routes tasks through your browser's Google Gemini web session so you can use web account access inside your coding tools.",
+  "why": "It solves strict API quota limits by turning your personal Gemini web session into a local server and proxy for coding assistants. Reach for it when you need extra model capacity for heavy background research or subagent tasks without buying more API credits.",
+  "level": "setup",
+  "start": "`./install.sh`",
+  "caution": "Reusing consumer subscription or free web logins as an API may violate Google's terms of service and risk your account.",
+  "alts": [
+   "router-for-me/CLIProxyAPI",
+   "musistudio/claude-code-router",
+   "BerriAI/litellm"
+  ],
+  "packages": [],
+  "plain": "This tool lets your coding programs talk to your Google Gemini account online to give you extra model usage.",
+  "tags": [
+   "save",
+   "supercharge",
+   "connect"
+  ],
+  "useFor": [
+   "Connect your Google Gemini web account to coding tools",
+   "Offload subagent research tasks to preserve main model limits",
+   "Expose Gemini web models through local standard proxy endpoints"
+  ],
+  "steps": [
+   "Run `./install.sh` to install agx on your system.",
+   "Execute `agx login` to sync active Google sessions from your browser.",
+   "Run `agx gateway start --daemon` to launch the local model relay."
+  ],
+  "repo": "xsser/agx",
+  "at": "2026-12-16",
+  "source": "trending"
+ },
+ "StarKnightt/world-taste": {
+  "cat": "harness",
+  "kind": "3D world assistant",
+  "what": "A toolkit for coding agents to help them build realistic 3D environments in your web browser.",
+  "why": "AI agents often create flat, unconvincing 3D scenes; this tool provides a structured process and a 'critic' system to compare results against real-world references until they look correct.",
+  "level": "setup",
+  "start": "npx skills add StarKnightt/world-taste",
+  "caution": "This tool requires a modern browser and may perform complex visual checks that rely on having a computer with a capable graphics card to ensure the 3D scenes render smoothly.",
+  "alts": [
+   "Leonxlnx/taste-skill"
+  ],
+  "packages": [],
+  "plain": "This tool helps your AI assistant build better-looking 3D digital environments for your browser games or scenes.",
+  "tags": [
+   "code",
+   "media",
+   "supercharge"
+  ],
+  "useFor": [
+   "Design realistic 3D environments in web browsers",
+   "Verify 3D scenes against real-world photo references"
+  ],
+  "steps": [
+   "Run `npx skills add StarKnightt/world-taste` to add the tool to your project.",
+   "Use a goal-setting command for your AI to build your world according to the tool's instructions.",
+   "Run the automated browser check to compare your 3D world screenshots against real references."
+  ],
+  "repo": "StarKnightt/world-taste",
+  "at": "2026-12-16",
+  "source": "trending"
+ },
+ "EschatiaLabs/localdive": {
+  "cat": "coding",
+  "kind": "Voice desktop AI agent",
+  "what": "localdive is an open-source, local alternative to OpenAI Skydive that lets you control your computer through voice or text.",
+  "why": "It solves privacy concerns and online service reliance by running speech recognition, vision, and computer control models directly on your machine. Reach for it when you want hands-free desktop control, screen guidance, or automated clicking and typing.",
+  "level": "setup",
+  "start": "npx localdive",
+  "caution": "Requires Ollama installed locally to manage decision models; Linux users need an X11 desktop session due to Wayland limitations.",
+  "alts": [
+   "openinterpreter/openinterpreter",
+   "browser-use/browser-use"
+  ],
+  "packages": [
+   "localdive"
+  ],
+  "plain": "An open source app that lets you control your computer screen using spoken or typed instructions.",
+  "tags": [
+   "automate",
+   "private",
+   "media"
+  ],
+  "useFor": [
+   "Control desktop apps using voice instructions",
+   "Point at and highlight buttons on screen for visual guidance",
+   "Automate typing and clicking tasks on your computer"
+  ],
+  "steps": [
+   "Install and start Ollama on your computer.",
+   "Run `npx localdive` to install the assistant.",
+   "Execute `localdive setup` to configure models.",
+   "Launch the assistant with `localdive up`."
+  ],
+  "repo": "EschatiaLabs/localdive",
+  "at": "2026-12-16",
+  "source": "trending"
+ },
+ "MultipleAIModels/multimodels-python-script": {
+  "cat": "gateway",
+  "kind": "Python API examples",
+  "what": "This repository provides runnable Python examples for connecting to multiple artificial intelligence models through the AblitModels service.",
+  "why": "It simplifies using different language models by providing a single connection key and standardized format. Reach for it when you want to switch between various models in your Python scripts without rewriting your code structure.",
+  "level": "dev",
+  "start": "`python -m venv .venv`",
+  "caution": "Requires an API key and service credits from the third-party AblitModels platform.",
+  "alts": [
+   "BerriAI/litellm",
+   "songquanpeng/one-api",
+   "Portkey-AI/gateway"
+  ],
+  "packages": [
+   "openai",
+   "anthropic"
+  ],
+  "plain": "Code samples showing how to switch between different smart text helpers using a single account key.",
+  "tags": [
+   "connect",
+   "save",
+   "supercharge"
+  ],
+  "useFor": [
+   "Connect Python scripts to multiple smart models with one key",
+   "Stream text replies and call tools inside Python applications",
+   "Run unmoderated language models using familiar code structures"
+  ],
+  "steps": [
+   "Create a virtual environment using `python -m venv .venv`.",
+   "Install required packages using `pip install -r requirements.txt`.",
+   "Copy `.env.example` to `.env` and add your account key.",
+   "Run a chat script with `python examples/01_chat.py`."
+  ],
+  "repo": "MultipleAIModels/multimodels-python-script",
+  "at": "2026-12-16",
+  "source": "trending"
  }
 }

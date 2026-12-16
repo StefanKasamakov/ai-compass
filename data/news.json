@@ -1,6 +1,215 @@
 {
- "updated": "2026-12-15T03:28:41.907Z",
+ "updated": "2026-12-16T00:42:51.638Z",
  "items": [
+  {
+   "source": "GitHub release",
+   "title": "Codex CLI rust-v0.178.0",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+   "date": "2026-12-15T22:13:51Z",
+   "summary": "OpenAI pushed Codex CLI version 0.178.0 with performance updates for its command-line coding assistant. Developers using the CLI tool benefit from maintenance improvements.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/ace01c2835c68b6410402eeede9fb8bf673343c4f00c99ce0c3fed7616799c67/openai/codex/releases/tag/rust-v0.178.0"
+  },
+  {
+   "source": "GitHub",
+   "title": "GitHub Copilot models deprecated on December 14, 2026",
+   "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+   "date": "2026-12-15T21:59:30.000Z",
+   "summary": "GitHub deprecated older models including Claude Haiku across GitHub Copilot Chat, edits, and agent modes. Developers using Copilot must switch to newer supported alternatives for code completions and agent tasks.",
+   "tags": [
+    "coding",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/media/changelog/github-copilot-models-deprecated-on-december-14-2026/social.jpg"
+  },
+  {
+   "source": "GitHub",
+   "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+   "date": "2026-12-15T21:31:11.000Z",
+   "summary": "Moonshot AI's Kimi K3.1 Pro model is now generally available inside GitHub Copilot for complex coding tasks. Users can now select this open-weight model as their backend for multi-step programming sessions.",
+   "tags": [
+    "coding",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/media/changelog/kimi-k3-1-pro-is-now-available-in-github-copilot/header-kimi-k3-1-pro.png"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Gemini CLI v0.74.0",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+   "date": "2026-12-15T21:16:30Z",
+   "summary": "Google published Gemini CLI v0.74.0, updating its terminal interface for interacting with Gemini models. Users get the latest fixes and API support for terminal-driven AI workflows.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/e79bb8d01aa1a64111800bb646c0c1c3ea1b7a1abdb715711f3076a3d283ddb8/google-gemini/gemini-cli/releases/tag/v0.74.0"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Claude Code v2.1.348",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+   "date": "2026-12-15T20:07:02Z",
+   "summary": "Anthropic released Claude Code v2.1.348, updating its terminal-based agentic coding tool. Developers using Claude Code receive minor stability improvements and bug fixes.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/4c8873bd0a5e8c98347f8535ec908440d4910153f7a18fe941e0df597da9a02f/anthropics/claude-code/releases/tag/v2.1.348"
+  },
+  {
+   "source": "DeepMind",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "date": "2026-12-15T18:01:30.000Z",
+   "summary": "Google DeepMind announced Lyria 4, an upgraded AI model tailored for interactive music co-production. It gives music creators more direct control over composition and arrangement.",
+   "tags": [
+    "models"
+   ],
+   "big": true,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
+  },
+  {
+   "source": "Google",
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "date": "2026-12-15T18:00:00.000Z",
+   "summary": "Google released an experimental preview of Flow agent for AI Ultra subscribers to automate multi-shot video generation from text briefs. This gives creators a unified workspace to produce finished video projects without manual stitching.",
+   "tags": [
+    "agents",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png"
+  },
+  {
+   "source": "GitHub",
+   "title": "Pull request artifacts are now in public preview",
+   "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+   "date": "2026-12-15T15:42:40.000Z",
+   "summary": "GitHub launched a public preview of Pull Request Artifacts, letting agents and developers attach interactive evidence, demos, and analysis to code reviews. This helps developers inspect AI agent pull request outputs without running builds locally.",
+   "tags": [
+    "coding",
+    "agents",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/media/changelog/pull-request-artifacts-public-preview/header.png"
+  },
+  {
+   "source": "GitHub",
+   "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+   "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+   "date": "2026-12-15T15:42:40.000Z",
+   "summary": "GitHub expanded Agent Merge to the cloud, allowing Copilot to automatically fix blockers and review feedback to speed up pull requests. This helps development teams automate mundane review fixes and merge code faster.",
+   "tags": [
+    "agents",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/media/changelog/agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/header.png"
+  },
+  {
+   "source": "DeepMind",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "date": "2026-12-15T09:55:26.000Z",
+   "summary": "DeepMind released Gemini Decision 2, a frontier model optimized for planning and complex autonomous decision-making. Developers can leverage it for multi-step reasoning and autonomous agent systems.",
+   "tags": [
+    "models",
+    "agents"
+   ],
+   "big": true,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
+  },
+  {
+   "source": "Latent Space",
+   "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+   "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+   "date": "2026-12-15T07:03:53.000Z",
+   "summary": "OpenAI introduced Skydive, a computer-use architecture that accelerates realtime desktop interactions by 10x to 26x. This dramatically speeds up autonomous desktop agents performing tasks directly in user environments.",
+   "tags": [
+    "agents",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://latent.space/og/card/post/ainews-template-substack-style-6ccd999f58f86e89/11881c3d9ce1a3fe8d1413daa3d11c39b3861f589a37af9472d3c80180f95590.png"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "date": "2026-12-15T00:00:00.000Z",
+   "summary": "Hugging Face launched Diffusers.js, enabling developers to run image, video, and audio generation models directly in web browsers. This allows web applications to deliver on-device media generation without backend GPU costs.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "date": "2026-12-15T00:00:00.000Z",
+   "summary": "Hugging Face released Phonon, a suite of compact open-source text-to-speech models ranging from 12 MB to 22 MB. Users can run lightweight, natural-sounding voice generation locally on low-resource hardware.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+   "date": "2026-12-15",
+   "title": "Making Claude Science easier to use and share",
+   "summary": "Anthropic updated Claude Science to integrate seamlessly with existing Claude projects and tools. This makes it easier for researchers to collaborate and run specialized workflows inside their regular workspace.",
+   "tags": [
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share/opengraph-image/og"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/salesforce-in-claude",
+   "date": "2026-12-15",
+   "title": "Salesforce in Claude",
+   "summary": "Anthropic released a native Salesforce integration for Claude, enabling users to manage CRM records, research accounts, and prep calls within the chat interface. This brings agentic business actions directly into daily Claude chats.",
+   "tags": [
+    "skills",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/salesforce-in-claude/opengraph-image/og"
+  },
   {
    "source": "Hugging Face",
    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
@@ -1978,211 +2187,6 @@
    "big": false,
    "ai": false,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Gemini CLI v0.72.0",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
-   "date": "2026-12-02T05:40:47Z",
-   "summary": "Google updated Gemini CLI to version 0.72.0 with performance improvements for command-line model interactions. Terminal users can update to receive the latest developer tool fixes.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/9a01690e14407ff640a883a9d7635b873824d8b67cc598c39d9ad9ee07d54177/google-gemini/gemini-cli/releases/tag/v0.72.0"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Codex CLI rust-v0.173.0",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
-   "date": "2026-12-02T02:16:28Z",
-   "summary": "OpenAI released version 0.173.0 of the Codex CLI command-line coding tool.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/7c5017bbeccd16962d74fb50fe471e59c5574f35f3381ec1f1f78f5b113498b4/openai/codex/releases/tag/rust-v0.173.0"
-  },
-  {
-   "source": "OpenAI",
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "date": "2026-12-02T01:05:00.000Z",
-   "summary": "OpenAI expanded its Salesforce integration to bring sales and revenue workflows directly into ChatGPT and dots agents. Users can now access and update CRM data straight from their chat sessions.",
-   "tags": [
-    "product",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "Latent Space",
-   "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-   "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-   "date": "2026-12-02T00:02:51.000Z",
-   "summary": "Amazon released Ergo 1.1T-A55B, a massive 1.1-trillion parameter open-weights model topping open benchmarks.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://latent.space/og/card/post/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/6518cdd9e86822d3836695b898e1352e0feadb4f3a51039868270a0c2a1bd684.png"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Voice Code Bench joins the Open ASR Leaderboard",
-   "url": "https://huggingface.co/blog/voice-code-bench",
-   "date": "2026-12-02T00:00:00.000Z",
-   "summary": "Voice Code Bench was added to the Open ASR Leaderboard to measure how speech recognition models transcribe code.",
-   "tags": [
-    "coding",
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png"
-  },
-  {
-   "source": "OpenAI",
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "url": "https://openai.com/business/customer-stories/godaddy",
-   "date": "2026-12-02T00:00:00.000Z",
-   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Momentic builds software tests that adapt as products change",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "date": "2026-12-02T00:00:00.000Z",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Bringing dots to more people in ChatGPT",
-   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "date": "2026-12-02T00:00:00.000Z",
-   "summary": "OpenAI expanded access to its dots proactive assistant to all ChatGPT Plus subscribers globally. Plus users can now deploy automated agents across their daily personal and work applications.",
-   "tags": [
-    "product",
-    "agents"
-   ],
-   "big": true,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
-   "date": "2026-12-02",
-   "title": "New ways to build with Claude on AWS",
-   "summary": "Anthropic launched Claude Managed Agents on Amazon Bedrock and AWS AI Factories for hosting autonomous agents on AWS. Enterprise users can build and manage Claude agents under their existing AWS cloud infrastructure.",
-   "tags": [
-    "models",
-    "agents",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws/opengraph-image/og"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
-   "date": "2026-12-02",
-   "title": "Claude Managed Agents for Amazon Bedrock",
-   "summary": "Claude Managed Agents for Amazon Bedrock allows enterprise teams to deploy Claude-powered agents within AWS security boundaries. Developers can manage agent execution using standard AWS governance tools.",
-   "tags": [
-    "agents",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.334",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-   "date": "2026-12-01T22:12:28Z",
-   "summary": "GitHub release notes show an update for Claude Code version 2.1.334.",
-   "tags": [
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/042c634aedb3b79b87a554f1c5a41349ea04b39106f7925a307a745f7b888f58/anthropics/claude-code/releases/tag/v2.1.334"
-  },
-  {
-   "source": "GitHub",
-   "title": "Targeted organization model rules are closing down",
-   "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
-   "date": "2026-12-01T22:10:45.000Z",
-   "summary": "GitHub is ending the preview of targeted organization model rules for Copilot Business and Enterprise.",
-   "tags": [
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://blog.github.com/changelog-social/deprecations.jpg"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "ty 1.0",
-   "url": "https://simonwillison.net/2026/Dec/1/ty/",
-   "date": "2026-12-01T21:53:09.000Z",
-   "summary": "Astral released ty 1.0, a fast Python type checker now widely deployed at OpenAI for performance gains.",
-   "tags": [
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "Simon Willison",
-   "title": "AT Protocol: The Spaces Public Beta is Now Live",
-   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-   "date": "2026-12-01T20:48:54.000Z",
-   "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to bui",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "Latent Space",
-   "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-   "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
-   "date": "2026-12-01T20:18:12.000Z",
-   "summary": "Google DeepMind discussed how Gemini 4 enables models to handle software engineering tasks.",
-   "tags": [
-    "models",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://latent.space/og/card/post/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/feaf1129008c3ec1dad9e92e1d3ad5b1f749970e1f135d50d847cc81bdf48ef2.png"
   }
  ]
 }
