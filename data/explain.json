@@ -31075,5 +31075,108 @@
   "repo": "future-agi/omega",
   "at": "2026-12-16",
   "source": "trending"
+ },
+ "lymvista/DeskDive": {
+  "cat": "coding",
+  "kind": "Desktop automation agent",
+  "what": "DeskDive is a lightweight native desktop automation tool that lets AI models or coding assistants view your screen, run actions, and accept voice commands.",
+  "why": "It provides a fast, lightweight open-source alternative to proprietary screen-aware desktop AI tools. Reach for it when you want AI to automate desktop tasks, inspect web browser layouts, or control your computer completely offline.",
+  "level": "setup",
+  "start": "curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh",
+  "caution": "Windows binaries are not digitally signed yet, and granting AI direct control over desktop interactions requires screen permissions and careful oversight.",
+  "alts": [
+   "openinterpreter/openinterpreter",
+   "anthropics/claude-code",
+   "OpenHands/OpenHands"
+  ],
+  "packages": [],
+  "plain": "A small program that lets artificial intelligence control your computer screen and mouse to automate daily tasks.",
+  "tags": [
+   "automate",
+   "code",
+   "private"
+  ],
+  "useFor": [
+   "Automate repetitive desktop tasks using text or voice commands",
+   "Let coding assistants inspect live web browsers to fix visual bugs",
+   "Control your computer screen completely offline with local models"
+  ],
+  "steps": [
+   "Install DeskDive with `curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh`",
+   "Check system readiness with `deskdive doctor --json`",
+   "Start a interactive desktop control session with `deskdive run`"
+  ],
+  "repo": "lymvista/DeskDive",
+  "at": "2026-12-17",
+  "source": "trending"
+ },
+ "codeWithNitish01/OpenUltron": {
+  "cat": "local",
+  "kind": "Voice AI assistant",
+  "what": "Your own voice AI assistant that runs locally on your PC for free and only responds to your voiceprint.",
+  "why": "To have a private, local voice assistant without paying monthly cloud subscriptions or letting it trigger on random room sounds.",
+  "level": "setup",
+  "start": "git clone https://github.com/codeWithNitish01/OpenUltron.git",
+  "caution": "Reuses free cloud APIs and developer tiers (NVIDIA and OpenRouter), which may change or have strict rate limits.",
+  "alts": [
+   "open-webui/open-webui",
+   "ollama/ollama",
+   "OpenHands/OpenHands"
+  ],
+  "packages": [],
+  "plain": "A free personal voice assistant that runs on your computer and answers only to your voice.",
+  "tags": [
+   "media",
+   "private",
+   "automate"
+  ],
+  "useFor": [
+   "Control your computer and apps using voice commands",
+   "Ask questions using free cloud models or local fallback",
+   "Automate repetitive desktop tasks hands-free"
+  ],
+  "steps": [
+   "Clone the repository to your computer using `git clone https://github.com/codeWithNitish01/OpenUltron.git`.",
+   "Install dependencies using the Python package manager and Node.js.",
+   "Start Ollama and pull a local model for offline fallback.",
+   "Launch Ultron and read three short sentences so it learns your voiceprint."
+  ],
+  "repo": "codeWithNitish01/OpenUltron",
+  "at": "2026-12-17",
+  "source": "trending"
+ },
+ "YudiG12/ganeko-skills": {
+  "cat": "harness",
+  "kind": "Claude Code skills",
+  "what": "A set of individual, focused skills for Claude Code that generate interactive lessons, quizzes, flashcards, and architecture diagrams.",
+  "why": "It adds active learning tools and codebase documentation tools directly to Claude Code. Reach for it when you want to study technical concepts, review pull requests with quizzes, or render architecture maps.",
+  "level": "setup",
+  "start": "`git clone https://github.com/YudiG12/ganeko-skills && cd ganeko-skills`",
+  "caution": "This project is currently marked as beta, so skill names and implementations may change over time.",
+  "alts": [
+   "addyosmani/agent-skills",
+   "google/skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "A set of add-ons for your AI coding assistant that generate visual lessons, quizzes, and architecture diagrams.",
+  "tags": [
+   "supercharge",
+   "docs",
+   "knowledge"
+  ],
+  "useFor": [
+   "Create visual HTML lessons and animated video lessons",
+   "Quiz yourself on code changes and technical concepts",
+   "Generate architecture diagrams from your codebase"
+  ],
+  "steps": [
+   "Clone the repository to your machine: `git clone https://github.com/YudiG12/ganeko-skills && cd ganeko-skills`",
+   "Run the installation script to copy skills: `scripts/install.sh`",
+   "Trigger any installed skill in Claude Code using its command, such as `/lesson what is an eval`"
+  ],
+  "repo": "YudiG12/ganeko-skills",
+  "at": "2026-12-17",
+  "source": "trending"
  }
 }

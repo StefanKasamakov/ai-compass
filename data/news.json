@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-16T21:10:49.033Z",
+ "updated": "2026-12-17T06:01:29.357Z",
  "items": [
+  {
+   "source": "GitHub",
+   "title": "GitHub Copilot is now generally available in Xcode",
+   "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+   "date": "2026-12-17T01:09:56.000Z",
+   "summary": "GitHub Copilot is now generally available inside Xcode 27.3 without needing a beta installation. iOS developers can access native agentic coding tools directly within Xcode.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/media/changelog/github-copilot-in-xcode-now-in-stable-ga/header.png"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "date": "2026-12-16T23:54:15.000Z",
+   "summary": "Datasette Enrichments added integration with Datasette Agent to automate table transformations. The agent can now suggest and execute row-level operations directly on database tables.",
+   "tags": [
+    "agents",
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://img.youtube.com/vi/WpLscCvXOCg/maxresdefault.jpg"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Claude Code v2.1.351",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+   "date": "2026-12-16T23:15:14Z",
+   "summary": "Anthropic released Claude Code v2.1.351, delivering maintenance updates to its command-line coding agent.",
+   "tags": [
+    "coding",
+    "agents",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/0d4bd3eeb4e2bd19522edf3bb20773c11d1497ec7da11fbba9ad61aeb689dfbd/anthropics/claude-code/releases/tag/v2.1.351"
+  },
   {
    "source": "DeepMind",
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -2193,46 +2238,6 @@
    "audience": "dev",
    "image": "",
    "viaBrowser": true
-  },
-  {
-   "source": "Latent Space",
-   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-   "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-   "date": "2026-12-04T18:24:42.000Z",
-   "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://latent.space/og/card/post/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/fb6240406d464fa9547d1c28b80aa499d92f3246e8e77b891599bd933e106fd1.png"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Claude still falls for old jailbreak exploits",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "date": "2026-12-04T18:03:19Z",
-   "discuss": "https://news.ycombinator.com/item?id=50764475",
-   "summary": "Hacker News discussion analyzing prompt injection tests showing Claude remains susceptible to older jailbreak techniques.",
-   "tags": [
-    "safety",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Expanding AI access for California’s public servants",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
-   "date": "2026-12-04T16:00:00.000Z",
-   "summary": "OpenAI is offering ChatGPT Enterprise with no per-user platform fee and 50% discounted usage for eligible California public agencies.",
-   "tags": [
-    "product",
-    "business"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
   }
  ]
 }
