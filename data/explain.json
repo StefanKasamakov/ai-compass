@@ -31178,5 +31178,39 @@
   "repo": "YudiG12/ganeko-skills",
   "at": "2026-12-17",
   "source": "trending"
+ },
+ "google-gemini/gemini-skills": {
+  "cat": "harness",
+  "kind": "AI agent skill pack",
+  "what": "A collection of agent skills and reference guides that teach coding assistants how to write accurate, up-to-date Gemini API and SDK code.",
+  "why": "AI models lack knowledge about recent API updates and SDK best practices; reach for this when your coding agent generates outdated or broken Gemini code.",
+  "level": "setup",
+  "start": "npx skills add google-gemini/gemini-skills --list",
+  "caution": "This is not an officially supported Google product and is not eligible for Google's vulnerability reward program.",
+  "alts": [
+   "google/skills",
+   "addyosmani/agent-skills",
+   "anthropics/claude-quickstarts"
+  ],
+  "packages": [],
+  "plain": "Instruction files that teach your coding assistant how to write up-to-date code for Google's Gemini models.",
+  "tags": [
+   "supercharge",
+   "code",
+   "apps"
+  ],
+  "useFor": [
+   "Teach coding assistants modern Gemini API and SDK conventions",
+   "Build real-time audio and video streaming apps with Gemini Live",
+   "Generate code for document search, RAG, and media generation"
+  ],
+  "steps": [
+   "Run `npx skills add google-gemini/gemini-skills --list` to browse available skills.",
+   "Select and install desired skills like `gemini-api-dev` into your AI assistant.",
+   "Prompt your assistant in tools like Claude Code, Cursor, or Codex to write Gemini code."
+  ],
+  "repo": "google-gemini/gemini-skills",
+  "at": "2026-12-17",
+  "source": "trending"
  }
 }

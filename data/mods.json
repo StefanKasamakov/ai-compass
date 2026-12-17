@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T06:17:31.346Z",
- "scanned": "2026-12-16T14:49:45.933Z",
- "claudeVersion": "2.1.348",
- "total": 9761,
+ "updated": "2026-12-17T11:32:21.564Z",
+ "scanned": "2026-12-17T09:29:29.318Z",
+ "claudeVersion": "2.1.351",
+ "total": 9907,
  "categories": [
   [
    "builtin",
@@ -169,16 +169,16 @@
     "AbovePrompt"
    ],
    "validated": "passed",
-   "stars": 521,
+   "stars": 522,
    "license": "MIT",
-   "pushed": "2026-12-16T14:28:03Z",
+   "pushed": "2026-12-17T08:36:56Z",
    "marketplace": null,
    "plugin": "cache-tax",
    "featured": true,
    "media": {
-    "src": "https://raw.githubusercontent.com/karanb192/cache-tax/main/site/assets/refusal.gif",
+    "src": "https://raw.githubusercontent.com/karanb192/cache-tax/HEAD/docs/assets/desktop-guard-test-question.png",
     "type": "image",
-    "kb": 1134
+    "kb": 127
    }
   },
   {
@@ -247,7 +247,7 @@
     "?"
    ],
    "validated": "passed",
-   "stars": 569,
+   "stars": 570,
    "license": "MIT",
    "pushed": "2026-12-14T11:54:30Z",
    "marketplace": null,
@@ -309,6 +309,7 @@
     "reads files",
     "reads env vars",
     "reads settings",
+    "reads machine details",
     "reads mod state",
     "persists state",
     "draws"
@@ -323,10 +324,10 @@
     "AssistantMessage",
     "Pane"
    ],
-   "validated": "warnings",
-   "stars": 562,
+   "validated": "passed",
+   "stars": 564,
    "license": "MIT",
-   "pushed": "2026-12-15T17:27:36Z",
+   "pushed": "2026-12-17T08:04:05Z",
    "marketplace": "claude-code-filetree",
    "plugin": "filetree",
    "featured": true,
@@ -1140,7 +1141,7 @@
     "AbovePromptList"
    ],
    "validated": "passed",
-   "stars": 562,
+   "stars": 563,
    "license": "MIT",
    "pushed": "2026-12-10T09:12:54Z",
    "marketplace": "claude-code-mods",
@@ -1192,13 +1193,13 @@
    "validated": "passed",
    "stars": 10,
    "license": "MIT",
-   "pushed": "2026-12-16T14:11:00Z",
+   "pushed": "2026-12-16T15:07:45Z",
    "marketplace": "claude-mods",
    "plugin": "glanceflow",
    "media": {
-    "src": "https://raw.githubusercontent.com/Antreas-Strb/glanceflow/HEAD/docs/glance-demo.gif",
+    "src": "https://raw.githubusercontent.com/Antreas-Strb/glanceflow/HEAD/docs/glance-working.png",
     "type": "image",
-    "kb": 1632
+    "kb": 45
    }
   },
   {
@@ -2517,7 +2518,7 @@
     "AbovePromptList"
    ],
    "validated": "passed",
-   "stars": 562,
+   "stars": 563,
    "license": "MIT",
    "pushed": "2026-12-10T09:12:54Z",
    "marketplace": "claude-code-mods",
@@ -2590,10 +2591,10 @@
     "AbovePrompt",
     "Pane"
    ],
-   "validated": "passed",
+   "validated": "warnings",
    "stars": 10,
    "license": "MIT",
-   "pushed": "2026-12-16T09:27:57Z",
+   "pushed": "2026-12-17T09:19:55Z",
    "marketplace": "review-inbox",
    "plugin": "review-inbox",
    "media": {
@@ -2909,7 +2910,7 @@
     "AbovePromptList"
    ],
    "validated": "passed",
-   "stars": 562,
+   "stars": 563,
    "license": "MIT",
    "pushed": "2026-12-10T09:12:54Z",
    "marketplace": "claude-code-mods",
@@ -3123,7 +3124,7 @@
    "validated": "warnings",
    "stars": 62,
    "license": "MIT",
-   "pushed": "2026-12-10T04:49:58Z",
+   "pushed": "2026-12-16T20:03:59Z",
    "marketplace": null,
    "plugin": "lcm"
   },
@@ -3151,7 +3152,7 @@
    "validated": "passed",
    "stars": 53,
    "license": "NOASSERTION",
-   "pushed": "2026-12-15T15:38:13Z",
+   "pushed": "2026-12-17T03:44:03Z",
    "marketplace": null,
    "plugin": "kindex-modern"
   },
@@ -3507,9 +3508,9 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 5402,
+   "stars": 5419,
    "license": "MIT",
-   "pushed": "2026-12-16T06:57:01Z",
+   "pushed": "2026-12-17T07:08:08Z",
    "marketplace": "terminal-browser",
    "plugin": "terminal-browser"
   },
@@ -3554,7 +3555,7 @@
     "AskUserQuestion"
    ],
    "validated": "warnings",
-   "stars": 380,
+   "stars": 381,
    "license": "MIT",
    "pushed": "2026-11-22T18:26:55Z",
    "marketplace": "hellosverre-mods",
@@ -3796,7 +3797,7 @@
     "CommandOutput"
    ],
    "validated": "warnings",
-   "stars": 4,
+   "stars": 5,
    "license": "MIT",
    "pushed": "2026-12-14T16:12:11Z",
    "marketplace": "claude-code-latex",
@@ -3832,7 +3833,7 @@
     "Pane"
    ],
    "validated": "warnings",
-   "stars": 562,
+   "stars": 563,
    "license": "MIT",
    "pushed": "2026-12-10T09:12:54Z",
    "marketplace": "claude-code-mods",
@@ -4133,7 +4134,7 @@
    "validated": "passed",
    "stars": 1,
    "license": null,
-   "pushed": "2026-12-16T13:37:28Z",
+   "pushed": "2026-12-17T01:26:55Z",
    "marketplace": "autodev",
    "plugin": "autodev-core"
   },
@@ -4195,7 +4196,7 @@
    "validated": "warnings",
    "stars": 8,
    "license": "Apache-2.0",
-   "pushed": "2026-12-16T11:44:21Z",
+   "pushed": "2026-12-17T08:46:07Z",
    "marketplace": null,
    "plugin": "autotel",
    "media": {
@@ -4541,7 +4542,7 @@
     "AbovePromptList"
    ],
    "validated": "passed",
-   "stars": 562,
+   "stars": 563,
    "license": "MIT",
    "pushed": "2026-12-10T09:12:54Z",
    "marketplace": "claude-code-mods",
@@ -4735,9 +4736,9 @@
    "marketplace": "control-room",
    "plugin": "project-sentinel",
    "media": {
-    "src": "https://raw.githubusercontent.com/Arjun0014/project-sentinel/HEAD/docs/images/desktop-overview.png",
+    "src": "https://raw.githubusercontent.com/Arjun0014/project-sentinel/HEAD/docs/images/desktop-dashboard.webp",
     "type": "image",
-    "kb": 89
+    "kb": 145
    }
   }
  ]
