@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T11:32:21.564Z",
- "scanned": "2026-12-17T09:29:29.318Z",
+ "updated": "2026-12-17T13:44:59.881Z",
+ "scanned": "2026-12-17T12:08:14.127Z",
  "claudeVersion": "2.1.351",
- "total": 9907,
+ "total": 9856,
  "categories": [
   [
    "builtin",
@@ -171,7 +171,7 @@
    "validated": "passed",
    "stars": 522,
    "license": "MIT",
-   "pushed": "2026-12-17T08:36:56Z",
+   "pushed": "2026-12-17T11:23:41Z",
    "marketplace": null,
    "plugin": "cache-tax",
    "featured": true,
@@ -204,7 +204,7 @@
     "AbovePrompt"
    ],
    "validated": "warnings",
-   "stars": 308,
+   "stars": 309,
    "license": "MIT",
    "pushed": "2026-10-12T10:02:19Z",
    "marketplace": "claude-image-view",
@@ -411,7 +411,7 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 1300,
+   "stars": 1301,
    "license": "MIT",
    "pushed": "2026-12-09T20:01:44Z",
    "marketplace": "lot-map",
@@ -1193,7 +1193,7 @@
    "validated": "passed",
    "stars": 10,
    "license": "MIT",
-   "pushed": "2026-12-16T15:07:45Z",
+   "pushed": "2026-12-17T10:09:56Z",
    "marketplace": "claude-mods",
    "plugin": "glanceflow",
    "media": {
@@ -3508,7 +3508,7 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 5419,
+   "stars": 5423,
    "license": "MIT",
    "pushed": "2026-12-17T07:08:08Z",
    "marketplace": "terminal-browser",
@@ -4134,7 +4134,7 @@
    "validated": "passed",
    "stars": 1,
    "license": null,
-   "pushed": "2026-12-17T01:26:55Z",
+   "pushed": "2026-12-17T11:12:44Z",
    "marketplace": "autodev",
    "plugin": "autodev-core"
   },
@@ -4698,15 +4698,18 @@
    "plain": "Context and run progress tracking, Autopilot handoffs, guardrails and an activity view for long sessions in the terminal and Claude Desktop.",
    "cat": "agents",
    "by": "Project Sentinel contributors",
-   "reach": 2,
+   "reach": 3,
    "reachLabels": [
+    "MCP servers",
     "runs processes",
+    "writes files",
     "drives Claude",
     "writes the prompt box",
     "writes the clipboard",
     "reads files",
     "reads env vars",
     "reads settings",
+    "reads machine details",
     "reads the prompt box",
     "reads mod state",
     "persists state",
@@ -4732,7 +4735,7 @@
    "validated": "passed",
    "stars": 59,
    "license": "MIT",
-   "pushed": "2026-11-16T18:27:47Z",
+   "pushed": "2026-12-17T10:40:11Z",
    "marketplace": "control-room",
    "plugin": "project-sentinel",
    "media": {
