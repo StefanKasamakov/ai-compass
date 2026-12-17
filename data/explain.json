@@ -31212,5 +31212,40 @@
   "repo": "google-gemini/gemini-skills",
   "at": "2026-12-17",
   "source": "trending"
+ },
+ "nexu-io/opentv": {
+  "cat": "media",
+  "kind": "short drama studio",
+  "what": "An open-source desktop app and canvas for directing and generating vertical short dramas, motion comics, and AI videos.",
+  "why": "It streamlines scripting, character consistency, shot generation, lip-sync, and video assembly into one workspace so you can produce video content without juggling separate web tools.",
+  "level": "easy",
+  "start": "Download the prebuilt installer from GitHub Releases, or clone the repo and run npm install.",
+  "caution": "Requires bringing your own API keys for video generation services or signing up for paid hosted model plans.",
+  "alts": [
+   "Comfy-Org/ComfyUI",
+   "AUTOMATIC1111/stable-diffusion-webui",
+   "openfilm/openfilm"
+  ],
+  "packages": [],
+  "plain": "A desktop app to plan, generate, and edit short videos and web comics using AI.",
+  "tags": [
+   "media",
+   "automate",
+   "apps"
+  ],
+  "useFor": [
+   "Direct vertical short dramas and motion comics on an infinite canvas",
+   "Automate scene breakdowns and shot generation through coding assistants",
+   "Stitch, subtitle, and lip-sync video clips into finished social videos"
+  ],
+  "steps": [
+   "Download the stable desktop app for your operating system from GitHub Releases.",
+   "Alternatively, clone the repository, install dependencies with `npm install`, and run `npm run build`.",
+   "Optionally run `npm run setup -- --host codex` to connect your coding assistant.",
+   "Add your model API keys in settings and start a project from the template library."
+  ],
+  "repo": "nexu-io/opentv",
+  "at": "2026-12-17",
+  "source": "trending"
  }
 }

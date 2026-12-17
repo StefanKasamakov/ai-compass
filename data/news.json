@@ -1,6 +1,124 @@
 {
- "updated": "2026-12-17T13:20:39.029Z",
+ "updated": "2026-12-17T22:12:19.269Z",
  "items": [
+  {
+   "source": "GitHub",
+   "title": "List GitHub Code Quality findings with the GitHub MCP server",
+   "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+   "date": "2026-12-17T21:38:38.000Z",
+   "summary": "GitHub updated its official MCP server with code quality inspection tools, allowing coding agents to discover repository flaws directly.",
+   "tags": [
+    "mcp",
+    "agents",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/changelog-social/improvements.jpg"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Gemini CLI v0.74.1",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+   "date": "2026-12-17T20:49:21Z",
+   "summary": "Google released Gemini CLI version v0.74.1 for command-line model access and terminal automation.",
+   "tags": [
+    "coding",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/fd0987afa778c86cc2a045e485ade4c2d4ea512d4dd1d15d1e55ef2cad29980c/google-gemini/gemini-cli/releases/tag/v0.74.1"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "date": "2026-12-17T19:24:18.000Z",
+   "summary": "vLLM added segmentation and text-free pointing support for Molmo 3 vision models to optimize multimodal serving.",
+   "tags": [
+    "models",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Claude Code v2.1.352",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "date": "2026-12-17T18:35:15Z",
+   "summary": "Anthropic released Claude Code v2.1.352, providing updates to its terminal-based coding assistant.",
+   "tags": [
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/bb4f62d2c1de8c89fad461385fad4c6a034c1d8de13b000a83c2a75e9d819c5c/anthropics/claude-code/releases/tag/v2.1.352"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "date": "2026-12-17T17:52:43.000Z",
+   "summary": "IBM introduced Granite Switch 4.1.2, a routing model designed to direct prompts between smaller models and frontier LLMs.",
+   "tags": [
+    "models",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png"
+  },
+  {
+   "source": "GitHub",
+   "title": "Customize GitHub Copilot in the cloud with dotfiles",
+   "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+   "date": "2026-12-17T17:45:23.000Z",
+   "summary": "GitHub Copilot cloud sessions can now load personal custom agents, instructions, and skills automatically via dotfile repositories.",
+   "tags": [
+    "coding",
+    "agents",
+    "skills"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/media/changelog/sync-your-copilot-customizations-to-the-cloud-with-dotfiles/header.jpg"
+  },
+  {
+   "source": "Google",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "date": "2026-12-17T17:00:00.000Z",
+   "summary": "Google launched EmbeddingGemma for Biomedicine, an open model for private multimodal search across biological text, images, and single-cell data.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "date": "2026-12-17T16:45:43Z",
+   "discuss": "https://news.ycombinator.com/item?id=50938539",
+   "summary": "Developer reports indicate Google Cloud accounts face total project suspension triggered by automated Gemini API terms flags.",
+   "tags": [
+    "safety",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://canarics.com/og-preview.jpg"
+  },
   {
    "source": "Latent Space",
    "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
@@ -27,6 +145,37 @@
    "image": "https://blog.github.com/media/changelog/github-copilot-in-xcode-now-in-stable-ga/header.png"
   },
   {
+   "source": "Simon Willison",
+   "title": "datasette-enrichments-re2 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+   "date": "2026-12-17T01:02:01.000Z",
+   "summary": "The datasette-enrichments-re2 plugin updated with built-in hints for Datasette Agent and live WebAssembly regex previews.",
+   "tags": [
+    "agents",
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "Hugging Face introduced SmolSwarm, an approach for training lightweight collaborating agents through self-distillation.",
+   "tags": [
+    "agents",
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png"
+  },
+  {
    "source": "OpenAI",
    "title": "PerfectTed is making AI everyone’s advantage",
    "url": "https://openai.com/business/customer-stories/perfectted",
@@ -36,6 +185,48 @@
    "big": false,
    "ai": false,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "date": "2026-12-17",
+   "title": "Talk instead of type with Claude in more apps and languages",
+   "summary": "Anthropic updated Claude with system-wide voice dictation across desktop applications alongside spoken translation tools.",
+   "tags": [
+    "product",
+    "skills"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+   "date": "2026-12-17",
+   "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+   "summary": "Anthropic released Enterprise Frontier Safeguards into public beta, giving developers a zero data retention guarantee for downstream users.",
+   "tags": [
+    "product",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+   "date": "2026-12-17",
+   "title": "The path to an AI-native SDLC: where and how to start",
+   "summary": "Anthropic published an implementation guide for adopting an AI-assisted software development life cycle using Claude Code.",
+   "tags": [
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start/opengraph-image/og"
   },
   {
    "source": "Simon Willison",
@@ -2052,165 +2243,6 @@
    "big": false,
    "ai": true,
    "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "date": "2026-12-08T08:00:00.000Z",
-   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "date": "2026-12-08T05:00:00.000Z",
-   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "Latent Space",
-   "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
-   "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
-   "date": "2026-12-08T04:26:52.000Z",
-   "summary": "Latent Space highlighted the top 100 AI research papers from 2026 alongside key takeaways from the NeurIPS conference.",
-   "tags": [
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://latent.space/og/card/post/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/4863ea70f4c73ab6402176db2780fdef6e4adf1c4b8a593e0c989a465ba41d40.png"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-   "date": "2026-12-08",
-   "title": "Claude Tag is now generally available in Slack",
-   "summary": "Anthropic launched Claude Tag in general availability for Slack, allowing team members to assign tasks to Claude within channel threads.",
-   "tags": [
-    "agents",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/workload-authorization-grant",
-   "date": "2026-12-08",
-   "title": "Workload Authorization Grant: an open standard for secure agent access",
-   "summary": "Anthropic released the Workload Authorization Grant (WAG), an open standard for giving AI agents unique identities and restricted tool access.",
-   "tags": [
-    "agents",
-    "mcp"
-   ],
-   "big": true,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-   "date": "2026-12-08",
-   "title": "Bringing QuickBooks Financial Platform into Claude",
-   "summary": "Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://claude.com/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-   "url": "https://simonwillison.net/2026/Dec/7/llm/",
-   "date": "2026-12-07T23:57:32.000Z",
-   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display ",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "A web app for running live transcription through Cohere Transcribe 2",
-   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-   "date": "2026-12-07T21:46:56.000Z",
-   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano m",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://img.youtube.com/vi/Zru_YHvgCFM/maxresdefault.jpg"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.339",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-   "date": "2026-12-07T21:23:46Z",
-   "summary": "New release of Claude Code.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/3d021634f4ce7775d050717559e65cb1fa8d3a563abc9e113a28a3d4dc4d0e2f/anthropics/claude-code/releases/tag/v2.1.339"
-  },
-  {
-   "source": "Google",
-   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "date": "2026-12-07T18:00:00.000Z",
-   "summary": "Google and Kaggle opened registration for a free five-day intensive course focusing on practical AI model evaluation.",
-   "tags": [
-    "research",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchmarks_Hero.width-1300.png"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Gemini CLI v0.72.1",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
-   "date": "2026-12-07T09:17:40Z",
-   "summary": "New release of Gemini CLI.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/a2b7a79314c61125d3cc4f19446f64a62dea1e580fa40b38656447aaf4bbcb78/google-gemini/gemini-cli/releases/tag/v0.72.1"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-llm 0.3a0",
-   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-   "date": "2026-12-07T07:03:41.000Z",
-   "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . I",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "LLM UI Smells & How to Avoid Them",
-   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-   "date": "2026-12-07T05:33:18.000Z",
-   "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in m",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "",
-   "viaBrowser": true
   }
  ]
 }
