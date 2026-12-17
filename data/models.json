@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "providers": {
   "anthropic": {
    "name": "Anthropic",
@@ -32,7 +32,8 @@
    "in": 8,
    "out": 40,
    "ctx": "1M",
-   "released": "2026-11-09"
+   "released": "2026-11-09",
+   "price": "$8 / $40"
   },
   {
    "id": "opus",
@@ -43,7 +44,8 @@
    "in": 4,
    "out": 20,
    "ctx": "1M",
-   "released": "2026-09-22"
+   "released": "2026-09-22",
+   "price": "$4 / $20"
   },
   {
    "id": "sonnet",
@@ -55,7 +57,8 @@
    "out": 10,
    "ctx": "1M",
    "released": "2026-09-28",
-   "note": "New 28 Sep: 30% faster than Sonnet 5, same price."
+   "note": "New 28 Sep: 30% faster than Sonnet 5, same price.",
+   "price": "$2 / $10"
   },
   {
    "id": "haiku",
@@ -67,8 +70,9 @@
    "out": 0.5,
    "ctx": "1M",
    "released": "2026-10-07",
-   "note": "New 7 Oct: replaces Haiku 4.5 at a tenth of the price. Prompts longer than 100K tokens cost 5x more ($0.50 / $2.50).",
-   "src": "https://platform.claude.com/docs/en/about-claude/pricing"
+   "note": "New 7 Oct: replaces Haiku 4.5. Prompts longer than 100K tokens cost 5x more.",
+   "src": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "price": "$0.10 / $0.50"
   },
   {
    "id": "mythos",
@@ -79,7 +83,8 @@
    "in": 8,
    "out": 40,
    "ctx": "1M",
-   "released": "2026-11-09"
+   "released": "2026-11-09",
+   "price": "$8 / $40"
   },
   {
    "id": "astra",
@@ -91,7 +96,8 @@
    "out": 40,
    "ctx": "1.05M",
    "released": "2026-12-11",
-   "note": "'Astra Pro' is the same model with reasoning mode set to pro: thinks longer, better on hard tasks."
+   "note": "'Astra Pro' is the same model with reasoning mode set to pro.",
+   "price": "$8 / $40"
   },
   {
    "id": "sol",
@@ -103,7 +109,8 @@
    "out": 10,
    "ctx": "1.05M",
    "released": "2026-11-17",
-   "note": "In ChatGPT on Plus and up. 'Sol Pro' = same model, pro reasoning mode."
+   "note": "In ChatGPT on Plus and up. 'Sol Pro' = same model, pro reasoning mode.",
+   "price": "$2 / $10"
   },
   {
    "id": "terra",
@@ -115,7 +122,8 @@
    "out": 5,
    "ctx": "1.05M",
    "released": "2026-10-26",
-   "note": "'Terra Pro' = same model, pro reasoning mode."
+   "note": "'Terra Pro' = same model, pro reasoning mode.",
+   "price": "$1 / $5"
   },
   {
    "id": "luna",
@@ -127,7 +135,8 @@
    "out": 0.5,
    "ctx": "1.05M",
    "released": "2026-09-22",
-   "note": "The model free ChatGPT users get. 'Luna Pro' = same model, pro reasoning mode."
+   "note": "The model free ChatGPT users get. 'Luna Pro' = same model, pro reasoning mode.",
+   "price": "$0.10 / $0.50"
   },
   {
    "id": "gptimage",
@@ -148,18 +157,20 @@
    "out": 15,
    "ctx": "1M",
    "released": "2026-11-18",
-   "note": "Google's latest flagship model."
+   "note": "Google's latest flagship model.",
+   "price": "$3 / $15"
   },
   {
    "id": "gpro",
    "p": "google",
    "name": "Gemini 3.1 Pro",
    "tier": "Older",
-   "best": "Still a preview, and now replaced by Gemini 4 Neon as Google's flagship. Pick Neon for new work.",
+   "best": "Still a preview, and now replaced by Gemini 4 Neon as Google's flagship.",
    "in": 2,
    "out": 12,
    "ctx": "1M",
-   "released": "2026-02-19"
+   "released": "2026-02-19",
+   "price": "$2 / $12"
   },
   {
    "id": "gflash",
@@ -173,32 +184,33 @@
    "released": "2026-09-02",
    "lockPrice": true,
    "src": "https://ai.google.dev/gemini-api/docs/pricing",
-   "note": "Launch price until 31 Dec 2026. From 1 Jan 2027 it doubles to $1.50 / $7.50."
+   "note": "Launch price until 31 Dec 2026."
   },
   {
    "id": "glite",
    "p": "google",
    "name": "Gemini 3.5 Flash-Lite",
    "tier": "Fast",
-   "best": "Cheap and fast Gemini for bulk work. The older 3.1 Flash-Lite costs even less ($0.25 / $1.50).",
+   "best": "Cheap and fast Gemini for bulk work.",
    "in": 0.3,
    "out": 2.5,
    "ctx": "1M",
    "released": "2026-07-21",
-   "src": "https://ai.google.dev/gemini-api/docs/pricing"
+   "src": "https://ai.google.dev/gemini-api/docs/pricing",
+   "price": "$0.30 / $2.50"
   },
   {
    "id": "nano",
    "p": "google",
    "name": "Nano Banana 3",
    "tier": "Image",
-   "best": "Image generation and photo editing. Pro does 4K and crisp in-image text.",
+   "best": "Image generation and photo editing.",
    "in": 1.5,
    "out": 7.5,
    "price": "$0.03–0.11 / image",
    "ctx": "131K",
    "released": "2026-12-08",
-   "note": "Price depends on size: about $0.03 (1K), $0.05 (2K) or $0.11 (4K) per image."
+   "note": "Price depends on size."
   },
   {
    "id": "veo",
@@ -217,7 +229,8 @@
    "in": 1.5,
    "out": 9,
    "ctx": "131K",
-   "released": "2026-11-05"
+   "released": "2026-11-05",
+   "price": "$1.50 / $9"
   },
   {
    "id": "live",
@@ -267,12 +280,13 @@
    "p": "open",
    "name": "DeepSeek V4.1 Flash 1214",
    "tier": "Open",
-   "best": "Near-frontier quality you can download. Even the newer V4.1 Flash (about 763B parameters) needs a server with several graphics cards.",
-   "in": 0.04,
-   "out": 0.22,
+   "best": "Near-frontier quality you can download.",
+   "in": 0.03,
+   "out": 0.46,
    "price": "free*",
    "ctx": "1M",
-   "released": "2026-12-14"
+   "released": "2026-12-14",
+   "note": "Needs a server with several graphics cards."
   },
   {
    "id": "kimi",
