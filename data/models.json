@@ -139,6 +139,17 @@
    "released": "2026-09-08"
   },
   {
+   "id": "helium",
+   "p": "google",
+   "name": "Gemini Helium",
+   "tier": "Balanced",
+   "best": "Google's mid-tier model balancing speed, performance, and cost.",
+   "in": 1.5,
+   "out": 7.5,
+   "ctx": "1M",
+   "released": "2026-12-18"
+  },
+  {
    "id": "argon",
    "p": "google",
    "name": "Gemini 4 Neon",
@@ -243,8 +254,8 @@
    "name": "Qwen4 35B A3B",
    "tier": "Open",
    "best": "Alibaba's free-to-download line. Fits on a strong workstation or server.",
-   "in": 0.06,
-   "out": 0.36,
+   "in": 0.02,
+   "out": 0.15,
    "price": "free*",
    "ctx": "1M",
    "released": "2026-12-04",
@@ -268,8 +279,8 @@
    "name": "DeepSeek V4.1 Flash 1214",
    "tier": "Open",
    "best": "Near-frontier quality you can download. Even the newer V4.1 Flash (about 763B parameters) needs a server with several graphics cards.",
-   "in": 0.03,
-   "out": 0.55,
+   "in": 0.15,
+   "out": 0.6,
    "price": "free*",
    "ctx": "1M",
    "released": "2026-12-14"
