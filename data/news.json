@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-17T22:12:19.269Z",
+ "updated": "2026-12-18T05:32:24.221Z",
  "items": [
+  {
+   "source": "Hugging Face",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "date": "2026-12-18T05:00:13.000Z",
+   "summary": "Hugging Face published an analysis on Arabic Automatic Speech Recognition using NVIDIA Nemotron models.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg"
+  },
+  {
+   "source": "GitHub",
+   "title": "Corrected VS Code agent counts in Copilot usage metrics",
+   "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+   "date": "2026-12-18T00:58:37.000Z",
+   "summary": "GitHub fixed a bug in Copilot usage metrics that double-counted agent activity in Visual Studio Code.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/changelog-social/improvements.jpg"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Codex CLI rust-v0.179.0",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "date": "2026-12-17T22:51:58Z",
+   "summary": "Codex CLI version rust-v0.179.0 has been released with updates for developer command-line workflows.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/14246b5b8c4a9c7b175b39ffd1de403b4022f0bc2d9f3df2de371636c0747347/openai/codex/releases/tag/rust-v0.179.0"
+  },
   {
    "source": "GitHub",
    "title": "List GitHub Code Quality findings with the GitHub MCP server",
@@ -91,6 +134,21 @@
    "image": "https://blog.github.com/media/changelog/sync-your-copilot-customizations-to-the-cloud-with-dotfiles/header.jpg"
   },
   {
+   "source": "Hacker News",
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "date": "2026-12-17T17:05:34Z",
+   "discuss": "https://news.ycombinator.com/item?id=50938868",
+   "summary": "A technical discussion explored Claude conjectures and model reasoning behaviors.",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
+  },
+  {
    "source": "Google",
    "title": "Introducing EmbeddingGemma for Biomedicine",
    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -118,6 +176,33 @@
    "big": false,
    "ai": true,
    "image": "https://canarics.com/og-preview.jpg"
+  },
+  {
+   "source": "Latent Space",
+   "title": "Top 5 AI Software Development Trends of 2026",
+   "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+   "date": "2026-12-17T15:00:00.000Z",
+   "summary": "Latent Space published its curated picks for the top AI software development and engineering trends of 2026.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/top-5-ai-dev-trends-2026/f16c17b8be9667b5d6624c54ff69b8ac3c2a62cf956a755756cf3aab78a031a6.png"
+  },
+  {
+   "source": "Latent Space",
+   "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "url": "https://latent.space/p/langchain-agents/",
+   "date": "2026-12-17T14:07:52.000Z",
+   "summary": "LangChain's leadership discussed the practical challenges and failure modes of agent engineering in production.",
+   "tags": [
+    "agents",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/langchain-agents/9e55b686256e9205d5cc8e9e1c601cad592eddee79d685c353e3035e03e9b1b1.png"
   },
   {
    "source": "Latent Space",
@@ -162,6 +247,20 @@
   },
   {
    "source": "Hugging Face",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "Hugging Face mapped the current AI evaluation ecosystem regarding expertise, access, and openness.",
+   "tags": [
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png"
+  },
+  {
+   "source": "Hugging Face",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
    "date": "2026-12-17T00:00:00.000Z",
@@ -185,6 +284,20 @@
    "big": false,
    "ai": false,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+   "date": "2026-12-17",
+   "title": "How six teams evaluate new models",
+   "summary": "Anthropic shared best practices from multiple engineering teams on how to build effective model evaluations.",
+   "tags": [
+    "research",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/how-teams-evaluate-new-models/opengraph-image/og"
   },
   {
    "source": "Anthropic",
@@ -271,6 +384,20 @@
    "ai": true,
    "audience": "dev",
    "image": "https://opengraph.githubassets.com/0d4bd3eeb4e2bd19522edf3bb20773c11d1497ec7da11fbba9ad61aeb689dfbd/anthropics/claude-code/releases/tag/v2.1.351"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "date": "2026-12-16T23:02:25Z",
+   "discuss": "https://news.ycombinator.com/item?id=50927560",
+   "summary": "An 80-year-old developer built a wisdom playground web application utilizing AI.",
+   "tags": [
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://wisdomtable.ai/og-image-v2.png"
   },
   {
    "source": "Simon Willison",
@@ -427,6 +554,20 @@
    "ai": true,
    "audience": "dev",
    "image": "https://latent.space/og/card/post/ainews-template-substack-style-bd107cc9b44bc123/5bad35fa05860a34526bfdc067eef2c8d4c512513bba81283835bc69c04a77bc.png"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "date": "2026-12-16T00:00:00.000Z",
+   "summary": "Brex is using OpenAI's Daybreak tool to speed up application security reviews and help engineers prioritize alerts.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill"
   },
   {
    "source": "OpenAI",
@@ -850,6 +991,19 @@
    "ai": true,
    "image": "",
    "viaBrowser": true
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "date": "2026-12-15T00:00:00.000Z",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "summary": "Anthropic proposed seven policy principles for embedding independent evaluators directly inside frontier AI laboratories.",
+   "tags": [
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg"
   },
   {
    "source": "Anthropic",
@@ -1500,6 +1654,20 @@
    "image": "https://latent.space/og/card/post/lovable/c2d86f53a41b83e268ed7f6bd56fec95aee0200c46138a7826cbb45eda2a515c.png"
   },
   {
+   "source": "Hacker News",
+   "title": "Visualizing code helps a lot",
+   "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+   "date": "2026-12-10T20:24:57Z",
+   "discuss": "https://news.ycombinator.com/item?id=50843876",
+   "summary": "A discussion highlighted how visual representations of code assist developers with comprehension and debugging.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg"
+  },
+  {
    "source": "GitHub release",
    "title": "Codex CLI rust-v0.176.0",
    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
@@ -1636,6 +1804,22 @@
    "big": false,
    "ai": false,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "date": "2026-12-10T14:04:16Z",
+   "discuss": "https://news.ycombinator.com/item?id=50838361",
+   "summary": "AlphaFold Kinome was released to map the internal wiring of cells.",
+   "tags": [
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
+   "viaBrowser": true
   },
   {
    "source": "OpenAI",
@@ -2072,177 +2256,6 @@
    "ai": true,
    "image": "",
    "viaBrowser": true
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.340",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-   "date": "2026-12-08T22:05:51Z",
-   "summary": "Anthropic released Claude Code v2.1.340, updating its terminal-based coding assistant.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/2dd9a837df24ae4751eac8dfcb37990f972e3a0ad722103c3e3e425e389202a8/anthropics/claude-code/releases/tag/v2.1.340"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "url": "https://huggingface.co/blog/allenai/specter3",
-   "date": "2026-12-08T20:06:21.000Z",
-   "summary": "Hugging Face released SPECTER3, an embedding model specialized for scientific document search and patent retrieval.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "Quoting Anthropic",
-   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-   "date": "2026-12-08T19:17:25.000Z",
-   "summary": "Anthropic updated its usage policy to explicitly ban using Claude models to attack cryptographic algorithms.",
-   "tags": [
-    "safety",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "OpenAI",
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "url": "https://openai.com/index/vulnerability-response-with-ai",
-   "date": "2026-12-08T18:00:00.000Z",
-   "summary": "OpenAI detailed how it employs Codex to manage software vulnerability assessments and test security defenses.",
-   "tags": [
-    "coding",
-    "safety"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-   "date": "2026-12-08T17:19:39Z",
-   "discuss": "https://news.ycombinator.com/item?id=50811208",
-   "summary": "Anthropic updated its Usage Policy to prohibit using Claude models for cryptanalysis and breaking cryptographic safeguards.",
-   "tags": [
-    "safety",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&h=1260&fit=crop"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Nano Banana 3",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "date": "2026-12-08T17:03:55Z",
-   "discuss": "https://news.ycombinator.com/item?id=50810966",
-   "summary": "A new release announcement for Nano Banana 3 sparked community interest as a lightweight, accessible AI model alternative for local and specialized tasks.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-  },
-  {
-   "source": "Google",
-   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "date": "2026-12-08T17:00:00.000Z",
-   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png"
-  },
-  {
-   "source": "Google",
-   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "date": "2026-12-08T17:00:00.000Z",
-   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png"
-  },
-  {
-   "source": "Latent Space",
-   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-   "url": "https://latent.space/p/apify/",
-   "date": "2026-12-08T16:00:00.000Z",
-   "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://latent.space/og/card/post/apify/3e2504204ab9b4b30efba78b1aa81cf4668b88d3023b243015e85ab9bd6adf4d.png"
-  },
-  {
-   "source": "Latent Space",
-   "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-   "url": "https://latent.space/p/time-travel/",
-   "date": "2026-12-08T15:00:00.000Z",
-   "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://latent.space/og/card/post/time-travel/4a38e63ed6f32a4c163c1937a59ddc6b0f40bee27bb98de807842690fe47fea4.png"
-  },
-  {
-   "source": "Hacker News",
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "date": "2026-12-08T14:48:53Z",
-   "discuss": "https://news.ycombinator.com/item?id=50809071",
-   "summary": "359 points, 254 comments",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "date": "2026-12-08T14:20:38.000Z",
-   "summary": "Google DeepMind released Nano Banana 3, an image model designed for higher precision image editing and control.",
-   "tags": [
-    "models",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Local LLM development is here?",
-   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "date": "2026-12-08T11:43:29Z",
-   "discuss": "https://news.ycombinator.com/item?id=50806994",
-   "summary": "A community discussion highlighted the current ecosystem of tools, framework performance, and workflows for local LLM development.",
-   "tags": [
-    "models",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200"
   }
  ]
 }

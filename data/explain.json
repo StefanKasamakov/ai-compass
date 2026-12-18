@@ -31247,5 +31247,34 @@
   "repo": "nexu-io/opentv",
   "at": "2026-12-17",
   "source": "trending"
+ },
+ "kevin-2023-code/job-agent": {
+  "cat": "harness",
+  "kind": "Job Search Skills",
+  "what": "Adds open-source job-search skills and tools to popular AI coding assistants and chat apps.",
+  "why": "Automates finding roles, tailoring résumés, filling out application forms, and prepping for interviews. Reach for it when you want your AI assistant to manage your job search routine.",
+  "level": "setup",
+  "start": "npx -y github:kevin-2023-code/job-agent install",
+  "caution": "Connects to a third-party service (TrueInterview) and modifies your AI assistant's configuration files to add skills.",
+  "alts": [],
+  "packages": [],
+  "plain": "Adds job-hunting commands to your AI assistant so it can find roles and fill out applications for you.",
+  "tags": [
+   "automate",
+   "research"
+  ],
+  "useFor": [
+   "Score open roles against your goals",
+   "Tailor your résumé for specific jobs",
+   "Fill out online job applications automatically"
+  ],
+  "steps": [
+   "Open your terminal or PowerShell.",
+   "Paste the installer command and press Enter.",
+   "Follow the prompts to connect your account and let the assistant read your résumé."
+  ],
+  "repo": "kevin-2023-code/job-agent",
+  "at": "2026-12-18",
+  "source": "trending"
  }
 }
