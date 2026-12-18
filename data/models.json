@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "providers": {
   "anthropic": {
    "name": "Anthropic",
@@ -243,8 +243,8 @@
    "name": "Qwen4 35B A3B",
    "tier": "Open",
    "best": "Alibaba's free-to-download line. Fits on a strong workstation or server.",
-   "in": 0.02,
-   "out": 0.15,
+   "in": 0.06,
+   "out": 0.36,
    "price": "free*",
    "ctx": "1M",
    "released": "2026-12-04",
@@ -269,7 +269,7 @@
    "tier": "Open",
    "best": "Near-frontier quality you can download. Even the newer V4.1 Flash (about 763B parameters) needs a server with several graphics cards.",
    "in": 0.03,
-   "out": 0.46,
+   "out": 0.55,
    "price": "free*",
    "ctx": "1M",
    "released": "2026-12-14"
