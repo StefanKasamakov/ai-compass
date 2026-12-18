@@ -31342,5 +31342,107 @@
   "repo": "NVIDIA/physicsnemo",
   "at": "2026-12-18",
   "source": "trending"
+ },
+ "DeadInternetStudios/unslop-godot": {
+  "cat": "harness",
+  "kind": "Godot 4 agent skill",
+  "what": "Unslop Godot scans GDScript code and scene files to find broken connections and lets AI assistants run fixes in a copy of your game.",
+  "why": "Copy-pasting Godot runtime logs into AI chat windows is tedious and easy to mess up. Reach for this tool when developing games with Godot 4 using Codex, Claude Code, or Cursor to catch signal misconfigurations, delta frame-rate bugs, and export path issues.",
+  "level": "setup",
+  "start": "git clone --depth 1 https://github.com/DeadInternetStudios/unslop-godot.git ../unslop-godot",
+  "caution": "Executing Godot automatically can run project scripts, so only use this tool on game projects you trust.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "addyosmani/agent-skills"
+  ],
+  "packages": [],
+  "plain": "A tool that helps AI coding assistants find and fix broken code and scene connections in Godot games.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Scan GDScript files and scene files for broken connections",
+   "Allow AI agents to run and verify fixes in Godot games",
+   "Fix common frame rate timing and save path bugs automatically"
+  ],
+  "steps": [
+   "Clone the tool repository beside your game folder",
+   "`git clone --depth 1 https://github.com/DeadInternetStudios/unslop-godot.git ../unslop-godot`",
+   "Run the unslop setup script with Node.js to configure your AI assistant",
+   "Ask your AI assistant to scan for Godot errors and test fixes"
+  ],
+  "repo": "DeadInternetStudios/unslop-godot",
+  "at": "2026-12-18",
+  "source": "trending"
+ },
+ "web-casa/divemakeup": {
+  "cat": "media",
+  "kind": "desktop assistant companion",
+  "what": "An open-source, cross-platform desktop visual tutor and AI voice companion.",
+  "why": "When you want a real-time voice and screen assistant like OpenAI Skydive that supports Windows and Linux, runs locally or with your own model keys, and starts in a read-only safe mode.",
+  "level": "easy",
+  "start": "",
+  "caution": "Giving an AI desktop control or screen access requires careful handling of private data, passwords, and sensitive windows.",
+  "alts": [
+   "openinterpreter/openinterpreter",
+   "OpenHands/OpenHands",
+   "browser-use/browser-use"
+  ],
+  "packages": [],
+  "plain": "A voice-controlled AI helper that looks at your screen, draws highlights, and answers your questions.",
+  "tags": [
+   "media",
+   "automate",
+   "private"
+  ],
+  "useFor": [
+   "Ask questions about your screen using your voice",
+   "Connect local models or cloud AI to help you work",
+   "Practice desktop tasks safely in built-in offline sandboxes"
+  ],
+  "steps": [
+   "Download the latest release for your operating system from the official GitHub repository.",
+   "Launch the application and select your preferred AI model or local engine.",
+   "Use the floating bar to start voice interaction and screen viewing."
+  ],
+  "repo": "web-casa/divemakeup",
+  "at": "2026-12-18",
+  "source": "trending"
+ },
+ "V3sr/chonk.cpp": {
+  "cat": "local",
+  "kind": "llama.cpp performance patch",
+  "what": "A patch and configuration bundle for llama.cpp that accelerates running large mixture-of-experts AI models on consumer graphics cards.",
+  "why": "Running massive models like Mistral 5 Nano on a single GPU normally suffers from severe performance bottlenecks. Reach for this to achieve higher text generation speeds on consumer hardware by combining system RAM prefetching with custom CUDA optimizations.",
+  "level": "setup",
+  "start": "& .\\release_bundle\\run_nemochonk_3090_108tps.ps1 -BinDir '.\\bin' -ModelRoot 'E:\\models\\nemochonk-nano'",
+  "caution": "Requires patching and compiling a specific version of llama.cpp from source with CUDA tools enabled.",
+  "alts": [
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm",
+   "LostRuins/koboldcpp"
+  ],
+  "packages": [],
+  "plain": "A free tool to make giant artificial intelligence models run much faster on your home gaming computer.",
+  "tags": [
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Run large 95B AI models on a single graphics card",
+   "Speed up local offline text generation",
+   "Process long text prompts faster using system RAM prefetching"
+  ],
+  "steps": [
+   "Clone llama.cpp at commit 80ca635 and apply the patch with `git apply release_bundle/chonk-v1.1.patch`.",
+   "Rebuild llama.cpp from source with CUDA support enabled.",
+   "Download the recommended model weights into your models folder.",
+   "Run the launcher script using `& .\\release_bundle\\run_nemochonk_3090_108tps.ps1`."
+  ],
+  "repo": "V3sr/chonk.cpp",
+  "at": "2026-12-18",
+  "source": "trending"
  }
 }
