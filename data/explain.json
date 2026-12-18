@@ -31276,5 +31276,71 @@
   "repo": "kevin-2023-code/job-agent",
   "at": "2026-12-18",
   "source": "trending"
+ },
+ "fastrepl/anarlog": {
+  "cat": "media",
+  "kind": "AI meeting notepad",
+  "what": "Anarlog is an open-source, local-first meeting notetaker that records audio directly from your device and produces notes and transcripts.",
+  "why": "Standard meeting AI bots must join video calls visibly and send conversations to third-party clouds. Reach for Anarlog when you need private meeting summaries and action items stored on your computer without a bot joining the call.",
+  "level": "easy",
+  "start": "brew install --cask anarlog",
+  "caution": "Windows and Linux builds are in beta. Live on-device transcription requires an Apple Silicon Mac, and optional cloud features are hosted in the United States.",
+  "alts": [
+   "openai/whisper",
+   "SYSTRAN/faster-whisper",
+   "ollama/ollama"
+  ],
+  "packages": [],
+  "plain": "A private meeting notepad that listens to your calls, writes transcripts, and creates summaries entirely on your computer.",
+  "tags": [
+   "meetings",
+   "private",
+   "media"
+  ],
+  "useFor": [
+   "Record and transcribe meetings without inviting a bot to the call",
+   "Generate meeting summaries and action items on your device",
+   "Export meeting transcripts and notes to Markdown files"
+  ],
+  "steps": [
+   "Install on macOS with `brew install --cask anarlog`, or download the Windows/Linux installer from their website.",
+   "Open the app and configure device audio capture permissions.",
+   "Choose built-in on-device transcription or connect a local server like Ollama.",
+   "Start your meeting to generate live transcripts and structured notes."
+  ],
+  "repo": "fastrepl/anarlog",
+  "at": "2026-12-18",
+  "source": "trending"
+ },
+ "NVIDIA/physicsnemo": {
+  "cat": "frameworks",
+  "kind": "Physics AI framework",
+  "what": "A library for building and training artificial intelligence models that simulate physical processes, such as weather patterns or structural stress.",
+  "why": "It allows scientists and engineers to integrate complex physical simulations into AI workflows, making it easier to research and deploy models that understand real-world physics.",
+  "level": "dev",
+  "start": "pip install \"nvidia-physicsnemo[cu13]\"",
+  "caution": "This tool requires a high-performance computer with a strong graphics card to handle heavy scientific calculations.",
+  "alts": [],
+  "packages": [
+   "nvidia-physicsnemo"
+  ],
+  "plain": "A toolkit for scientists to teach computer models how to simulate physical things like weather or airflow.",
+  "tags": [
+   "research",
+   "code"
+  ],
+  "useFor": [
+   "Predict weather patterns using generative models",
+   "Simulate structural damage during vehicle crashes",
+   "Model heat and airflow in data centers"
+  ],
+  "steps": [
+   "Install the software using `pip install \"nvidia-physicsnemo[cu13]\"`.",
+   "Browse the library of pre-built recipes for different physical domains.",
+   "Customize the code to match your specific physics simulation data."
+  ],
+  "repo": "NVIDIA/physicsnemo",
+  "at": "2026-12-18",
+  "source": "trending"
  }
 }
