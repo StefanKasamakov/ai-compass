@@ -31444,5 +31444,39 @@
   "repo": "V3sr/chonk.cpp",
   "at": "2026-12-18",
   "source": "trending"
+ },
+ "thebigseadev/shanflow": {
+  "cat": "coding",
+  "kind": "desktop coding agent workspace",
+  "what": "ShanFlow is a desktop application that runs Claude Code, Codex, and Antigravity side by side with built-in diff review, project management, and terminal tools.",
+  "why": "It replaces messy terminal windows when multitasking across multiple coding agents by unifying sessions, file diffs, and project commands in one visual interface.",
+  "level": "easy",
+  "start": "Download and run the installer from shanflow.dev",
+  "caution": "It connects using your personal consumer subscription logins (Claude, ChatGPT, or Google accounts), which can risk violating provider terms of service. It uses a restrictive non-commercial license (PolyForm Strict 1.0.0).",
+  "alts": [
+   "siteboon/claudecodeui",
+   "anthropics/claude-code",
+   "OpenHands/OpenHands"
+  ],
+  "packages": [],
+  "plain": "A desktop app that lets you run and review multiple AI coding assistants side by side.",
+  "tags": [
+   "code",
+   "apps",
+   "supercharge"
+  ],
+  "useFor": [
+   "Run Claude, Codex, and Antigravity coding tasks in one window",
+   "Review code diffs and git changes before applying them",
+   "Monitor token usage and subscription limits across sessions"
+  ],
+  "steps": [
+   "Download and install the app for macOS or Windows from shanflow.dev.",
+   "Launch the app and sign in to your Anthropic, OpenAI, or Google account.",
+   "Open a project folder and create a new session to run coding tasks."
+  ],
+  "repo": "thebigseadev/shanflow",
+  "at": "2026-12-19",
+  "source": "trending"
  }
 }
