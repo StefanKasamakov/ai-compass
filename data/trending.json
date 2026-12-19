@@ -1,18 +1,208 @@
 {
- "updated": "2026-12-19T10:16:59.375Z",
+ "updated": "2026-12-19T21:26:42.524Z",
  "items": [
   {
-   "repo": "tongxuanrui/ai-iteration-cockpit",
-   "stars": 161,
-   "desc": "面向迭代需求的开源 AI 研发员工脚手架。编排 AI 编码助手完成开发与验证，支持按提交验收、人工审批和创建待人工合入的 GitHub PR。",
-   "created": "2026-12-01T01:59:33Z",
+   "repo": "shanraisshan/claude-code-best-practice",
+   "stars": 74061,
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "created": "2025-10-31T14:15:28Z",
    "topics": [
-    "ai-agents",
-    "ai-coding",
-    "ai-employee",
-    "ci-cd"
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-engineering",
+    "agentic-workflow"
+   ],
+   "lang": "HTML",
+   "sources": [
+    "GitHub Trending (weekly)"
+   ]
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "stars": 40631,
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "created": "2026-04-01T09:52:20Z",
+   "topics": [
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech"
    ],
    "lang": "Python",
+   "sources": [
+    "GitHub Trending (daily)"
+   ]
+  },
+  {
+   "repo": "0x4m4/hexstrike-ai",
+   "stars": 15673,
+   "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+   "created": "2025-07-10T17:53:18Z",
+   "topics": [
+    "0x4m4",
+    "ai",
+    "ai-agents",
+    "ai-cybersecurity"
+   ],
+   "lang": "Python",
+   "sources": [
+    "GitHub Trending (daily)"
+   ]
+  },
+  {
+   "repo": "danielwh2/ply2d",
+   "stars": 2888,
+   "desc": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
+   "created": "2026-11-20T14:32:43Z",
+   "topics": [
+    "agent-skills",
+    "aseprite",
+    "canvas",
+    "claude-code"
+   ],
+   "lang": "TypeScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "google/GNM",
+   "stars": 2823,
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "created": "2026-03-23T14:54:38Z",
+   "topics": [
+    "3dmm",
+    "digital-human",
+    "gnm",
+    "parametric-model"
+   ],
+   "lang": "Python",
+   "sources": [
+    "GitHub Trending (daily)"
+   ]
+  },
+  {
+   "repo": "51bodila/awesome-chatgpt-trading",
+   "stars": 1192,
+   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+   "created": "2026-12-11T21:31:11Z",
+   "topics": [
+    "ai-trading",
+    "algorithmic-trading",
+    "alpaca",
+    "backtesting"
+   ],
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "O2eg/prompt-and-agent-engineering",
+   "stars": 1099,
+   "desc": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+   "created": "2026-12-10T21:52:25Z",
+   "topics": [
+    "agent-skills",
+    "agentic-coding",
+    "ai-agents",
+    "code-review"
+   ],
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "HiveForensics-AI/knolo-core",
+   "stars": 419,
+   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "created": "2025-08-24T20:27:08Z",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "deterministic-search",
+    "gemini-cli-extension"
+   ],
+   "lang": "JavaScript",
+   "sources": [
+    "GitHub Trending (daily)"
+   ]
+  },
+  {
+   "repo": "priyankavergadia/fde-cookbook",
+   "stars": 340,
+   "desc": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+   "created": "2026-12-11T06:53:10Z",
+   "topics": [
+    "agents",
+    "ai-agents",
+    "ai-engineer",
+    "ai-engineering"
+   ],
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "Offgrid-Research/awesome-abliterated-models",
+   "stars": 205,
+   "desc": "Abliterated and uncensored AI models: Kimi K3.1 Pro, DeepSeek 1017, Deepseek 1214, GLM 5.3, Gemma and Qwen. Compare benchmarks and find Hugging Face weights, Heretic builds, GGUF, FP8 and MLX downloads.",
+   "created": "2026-12-02T13:29:40Z",
+   "topics": [
+    "abliterated",
+    "abliterated-models",
+    "deepseek-harness",
+    "deepseek-uncensored"
+   ],
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "felipebossolani/roadmap-engenharia-ia",
+   "stars": 141,
+   "desc": "Roadmap de Engenharia de IA em português, do backend à produção, com fontes para cada etapa",
+   "created": "2026-12-07T02:56:34Z",
+   "topics": [
+    "agents",
+    "ai-engineering",
+    "llm",
+    "portugues"
+   ],
+   "lang": "Astro",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "RitOnchain/llm-inference-engineering",
+   "stars": 127,
+   "desc": "LLM inference engineering from zero to frontier scale: the maths, GPU physics, serving engines, quantization, speculative decoding, CUDA kernels, MoE clusters and unit economics.",
+   "created": "2026-12-18T16:38:56Z",
+   "topics": [
+    "inference-engineering",
+    "llm-inference"
+   ],
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "Mechres/ocak",
+   "stars": 102,
+   "desc": "LLM inference engine and OpenAI/Anthropic-compatible server written from scratch in Rust, with its own Vulkan compute kernels (optional HIP backend). Runs GGUF models - Inkling 2 Mini, Qwen3.5/3.8/4 hybrids, LFM, 29B MoE - on consumer AMD GPUs with speculative decoding and long contexts.",
+   "created": "2026-11-26T15:25:24Z",
+   "topics": [
+    "amd",
+    "anthropic-api",
+    "gguf",
+    "glsl"
+   ],
+   "lang": "Rust",
    "sources": [
     "new on GitHub"
    ]

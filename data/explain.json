@@ -31511,5 +31511,408 @@
   "repo": "tongxuanrui/ai-iteration-cockpit",
   "at": "2026-12-19",
   "source": "trending"
+ },
+ "shanraisshan/claude-code-best-practice": {
+  "cat": "harness",
+  "kind": "Claude Code guide",
+  "what": "A reference library and collection of best practices for configuring Claude Code with custom subagents, rules, skills, and commands.",
+  "why": "It helps software developers transition from basic prompt chats to structured agent workflows. Reach for it when you want to customize Claude Code settings, manage project rules, or structure multi-agent workflows.",
+  "level": "setup",
+  "start": "",
+  "caution": "Contains sponsored referral links in the repository documentation.",
+  "alts": [
+   "anthropics/claude-code",
+   "obra/superpowers",
+   "addyosmani/agent-skills"
+  ],
+  "packages": [],
+  "plain": "A collection of tips and setup files to make your AI coding assistant smarter and more reliable.",
+  "tags": [
+   "supercharge",
+   "code",
+   "automate"
+  ],
+  "useFor": [
+   "Set up custom subagents and rules for Claude Code",
+   "Organize reusable commands and skills for team projects",
+   "Optimize agent workflows and memory settings"
+  ],
+  "steps": [
+   "Browse the best practice guides for subagents, rules, and commands",
+   "Copy sample configuration files into your project `.claude/` directory",
+   "Customize settings and rules to match your development workflow"
+  ],
+  "repo": "shanraisshan/claude-code-best-practice",
+  "at": "2026-12-19",
+  "source": "trending"
+ },
+ "HKUDS/Vibe-Trading": {
+  "cat": "frameworks",
+  "kind": "Trading agent framework",
+  "what": "Vibe-Trading is an artificial intelligence engine for quantitative market research, strategy backtesting, and portfolio analysis.",
+  "why": "It simplifies algorithmic trading research by letting users test investment strategies on historical stock data and manage portfolio alerts. Reach for it when you want to automate market analysis or evaluate custom trading signals before executing trades.",
+  "level": "setup",
+  "start": "pip install vibe-trading-ai",
+  "caution": "Automated financial research and trading tools carry inherent risk of financial loss; always review simulated backtest results before risking real money.",
+  "alts": [
+   "tradermonty/claude-trading-skills",
+   "Jakeschincariol/trader-skill",
+   "Jakeschincariol/day-trader-skill"
+  ],
+  "packages": [
+   "vibe-trading-ai"
+  ],
+  "plain": "A tool that uses artificial intelligence to research stock markets, test trading strategies, and help manage investment portfolios.",
+  "tags": [
+   "research",
+   "automate",
+   "connect"
+  ],
+  "useFor": [
+   "Backtest stock trading strategies against historical price data",
+   "Monitor portfolio weight changes and set custom alerts",
+   "Run market research tasks and export backtest reports"
+  ],
+  "steps": [
+   "Install the core package by running `pip install vibe-trading-ai`.",
+   "Configure your model provider and optional market data sources.",
+   "Execute trading research and backtests using the command line interface."
+  ],
+  "repo": "HKUDS/Vibe-Trading",
+  "at": "2026-12-19",
+  "source": "trending"
+ },
+ "0x4m4/hexstrike-ai": {
+  "cat": "harness",
+  "kind": "MCP security harness",
+  "what": "HexStrike AI connects AI agents to over 150 security testing tools for automated penetration testing and vulnerability analysis.",
+  "why": "Manual pentesting requires running dozens of terminal security utilities individually. Reach for this tool when you want AI assistants like Claude or VS Code Copilot to trigger network scans and security tests directly.",
+  "level": "setup",
+  "start": "git clone https://github.com/0x4m4/hexstrike-ai.git",
+  "caution": "Provides automated execution of offensive security utilities; ensure you only scan targets and networks you have explicit authorization to test.",
+  "alts": [
+   "ZeroDayEvil/ai-security-tool",
+   "cloudflare/security-audit-skill"
+  ],
+  "packages": [],
+  "plain": "Connects your AI assistant to security software so it can automatically check computer networks for vulnerabilities.",
+  "tags": [
+   "automate",
+   "connect",
+   "supercharge"
+  ],
+  "useFor": [
+   "Run network scans through AI chat interfaces",
+   "Automate bug bounty security research workflows",
+   "Connect Claude Desktop to command-line security tools"
+  ],
+  "steps": [
+   "Clone the project with `git clone https://github.com/0x4m4/hexstrike-ai.git`.",
+   "Install Python dependencies using `pip3 install -r requirements.txt`.",
+   "Launch the background server using `python3 hexstrike_server.py`.",
+   "Configure your AI desktop app to link to the server address."
+  ],
+  "repo": "0x4m4/hexstrike-ai",
+  "at": "2026-12-19",
+  "source": "trending"
+ },
+ "danielwh2/ply2d": {
+  "cat": "media",
+  "kind": "2.5D pixel-art engine",
+  "what": "ply2d is a lightweight 2.5D pixel-art engine and sprite-stacking library that renders fake-3D models directly onto a standard 2D canvas without WebGL.",
+  "why": "Rendering pseudo-3D pixel art usually requires complex WebGL setups, custom shaders, or high overhead. Reach for ply2d when you need fast, dependency-free sprite stacking for web projects or game engines like React, Godot, Phaser, and Unity.",
+  "level": "dev",
+  "start": "npm i ply2d",
+  "caution": "",
+  "alts": [
+   "danielwh2/sprite-stacking"
+  ],
+  "packages": [
+   "ply2d"
+  ],
+  "plain": "A lightweight tool for displaying 2.5D pixel-art graphics on web pages and game engines without complex graphics code.",
+  "tags": [
+   "media",
+   "code",
+   "apps"
+  ],
+  "useFor": [
+   "Render 2.5D sprite-stacked models on a standard 2D canvas",
+   "Convert 3D models and voxels into pixel-art slice strips",
+   "Add interactive pixel-art graphics to React and game engines"
+  ],
+  "steps": [
+   "Install the engine by running `npm i ply2d` in your terminal.",
+   "Import SpriteStack or createVolume into your project code.",
+   "Pass a slice strip image or 3D voxel file to render spinning 2.5D sprites."
+  ],
+  "repo": "danielwh2/ply2d",
+  "at": "2026-12-19",
+  "source": "trending"
+ },
+ "google/GNM": {
+  "cat": "media",
+  "kind": "3D face modeling framework",
+  "what": "GNM is Google's open-source library for generating, controlling, and fitting parametric 3D human head models from images and video.",
+  "why": "Creating realistic 3D face meshes with fine-grained control over identity, expression, and pose requires complex graphics stacks. Reach for GNM when building AR/VR avatars or computer vision applications that convert 2D media into 3D head geometry.",
+  "level": "dev",
+  "start": "pip install -e \".[all]\"",
+  "caution": "Requires Python 3.12 or higher and system-level dependencies including LLVM and ffmpeg for rendering and video processing.",
+  "alts": [
+   "viettranx/3dviz-pro-max",
+   "shinshin86/mesh-avatar-studio"
+  ],
+  "packages": [
+   "kagglehub"
+  ],
+  "plain": "A software library for creating editable 3D human face models from standard pictures and video clips.",
+  "tags": [
+   "media",
+   "apps"
+  ],
+  "useFor": [
+   "Convert video and images into 3D face meshes",
+   "Control facial expressions and pose in 3D human head models"
+  ],
+  "steps": [
+   "Create a fresh environment with Python 3.12 or higher.",
+   "Install required system tools LLVM and ffmpeg for your operating system.",
+   "Clone the repository and install all packages using `pip install -e \".[all]\"`."
+  ],
+  "repo": "google/GNM",
+  "at": "2026-12-19",
+  "source": "trending"
+ },
+ "51bodila/awesome-chatgpt-trading": {
+  "cat": "harness",
+  "kind": "AI trading harness",
+  "what": "A quant trading learning guide and AI agent framework for backtesting and running trading strategies using OpenAI models.",
+  "why": "It brings together 44 quantitative trading strategies, 13 Python backtests, and multi-agent workflows for financial market analysis. Reach for it when you want to learn systematic trading or simulate automated trading decisions.",
+  "level": "setup",
+  "start": "git clone https://github.com/51bodila/awesome-chatgpt-trading.git",
+  "caution": "Trading financial markets involves high risk of financial loss. Reusing consumer ChatGPT subscription sessions programmatically may violate OpenAI terms of service and risk account suspension.",
+  "alts": [
+   "HKUDS/Vibe-Trading",
+   "openai/codex",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "Provides interactive lessons and automated helper agents for learning quantitative finance and running simulated trade strategies.",
+  "tags": [
+   "automate",
+   "code",
+   "research"
+  ],
+  "useFor": [
+   "Learn quantitative trading strategies with step-by-step guidance",
+   "Backtest market trading ideas using Python scripts",
+   "Simulate automated paper trading before using real money"
+  ],
+  "steps": [
+   "Clone the repository with `git clone https://github.com/51bodila/awesome-chatgpt-trading.git`",
+   "Navigate into the desk folder with `cd awesome-chatgpt-trading/desk`",
+   "Run the setup script `./install.sh` to install python dependencies",
+   "Test a stock simulation safely with `.venv/bin/openai-tradingagents AAPL --dry-run`"
+  ],
+  "repo": "51bodila/awesome-chatgpt-trading",
+  "at": "2026-12-19",
+  "source": "trending"
+ },
+ "O2eg/prompt-and-agent-engineering": {
+  "cat": "harness",
+  "kind": "Agent skills and guide",
+  "what": "A practical textbook and collection of 16 custom skills for guiding AI coding assistants like Claude Code and OpenAI Codex.",
+  "why": "Helps software teams structure instructions, audit tests, and set up project rules so AI assistants complete tasks reliably. Reach for it when training your team on AI-driven development or expanding your coding assistant's capabilities.",
+  "level": "easy",
+  "start": "",
+  "caution": "",
+  "alts": [
+   "addyosmani/agent-skills",
+   "anthropics/claude-code",
+   "openai/codex"
+  ],
+  "packages": [],
+  "plain": "A free guide and reusable skills list that teach automated coding helpers how to review and test code properly.",
+  "tags": [
+   "supercharge",
+   "code",
+   "knowledge"
+  ],
+  "useFor": [
+   "Learn prompt engineering and agentic coding techniques",
+   "Add reusable skills like test auditing to Claude Code or Codex",
+   "Set up project rules to prevent AI agents from making mistakes"
+  ],
+  "steps": [
+   "Read the free online textbook in your preferred language",
+   "Copy a skill folder like `skills/test-audit/` into your project `.claude/skills/` directory",
+   "Run the new skill in your coding assistant session using `/test-audit`"
+  ],
+  "repo": "O2eg/prompt-and-agent-engineering",
+  "at": "2026-12-19",
+  "source": "trending"
+ },
+ "HiveForensics-AI/knolo-core": {
+  "cat": "memory",
+  "kind": "Verifiable knowledge package framework",
+  "what": "Knolo is an open-source framework for packaging knowledge into portable, verifiable files that AI agents can mount and share locally.",
+  "why": "Standard AI retrieval relies on opaque vector databases and discards source evidence after generating an answer. Use Knolo when you need deterministic, inspectable, and verifiable knowledge files shared across local multi-agent systems.",
+  "level": "dev",
+  "start": "import { createKarSession } from '@knolo/core/kar';",
+  "caution": "Knolo checks evidence integrity and declared requirement coverage, but verification does not guarantee that an underlying factual claim is true.",
+  "alts": [
+   "mem0ai/mem0",
+   "getzep/graphiti",
+   "Graphify-Labs/graphify"
+  ],
+  "packages": [
+   "@knolo/core",
+   "@knolo/cli",
+   "@knolo/mcp",
+   "@knolo/tools"
+  ],
+  "plain": "A tool that lets helper programs package facts into single files so other programs can verify their exact source.",
+  "tags": [
+   "knowledge",
+   "private",
+   "connect"
+  ],
+  "useFor": [
+   "Package facts into portable files for AI agents to share",
+   "Verify source evidence integrity across local agent workflows",
+   "Mount inspectable knowledge files locally without using vector databases"
+  ],
+  "steps": [
+   "Install the core package using `npm install @knolo/core`.",
+   "Import KAR session functions from `@knolo/core/kar` into your codebase.",
+   "Pack your evidence sources into a Knowledge Image and verify requirements locally."
+  ],
+  "repo": "HiveForensics-AI/knolo-core",
+  "at": "2026-12-19",
+  "source": "trending"
+ },
+ "priyankavergadia/fde-cookbook": {
+  "cat": "builders",
+  "kind": "AI System Design",
+  "what": "Thirty AI system design recipes with runnable apps and customer skills for forward-deployed engineers.",
+  "why": "To help engineers master AI architecture design, system evaluation, and customer-facing technical roles using practical blueprints and runnable code.",
+  "level": "setup",
+  "start": "cd apps/01-answer-framework",
+  "caution": "The repository is actively updated with daily recipes, so some later modules and apps may be placeholders.",
+  "alts": [
+   "langchain-ai/langgraph",
+   "crewAIInc/crewAI",
+   "dify-ai/dify"
+  ],
+  "packages": [],
+  "plain": "A collection of architectural designs and runnable sample apps for building artificial intelligence systems.",
+  "tags": [
+   "code",
+   "research",
+   "knowledge"
+  ],
+  "useFor": [
+   "Design complex artificial intelligence architectures",
+   "Run sample apps demonstrating enterprise system designs",
+   "Prepare for technical interviews for customer-facing engineering roles"
+  ],
+  "steps": [
+   "Open your terminal and navigate to one of the app folders, such as apps/01-answer-framework.",
+   "Run the python script using the command `python3 app.py`."
+  ],
+  "repo": "priyankavergadia/fde-cookbook",
+  "at": "2026-12-19",
+  "source": "trending"
+ },
+ "Offgrid-Research/awesome-abliterated-models": {
+  "cat": "local",
+  "kind": "community model index",
+  "what": "A community index for abliterated and uncensored artificial intelligence models.",
+  "why": "Helps you find benchmarks, weights, and downloads for modified models like Kimi, DeepSeek, GLM, Gemma, and Qwen.",
+  "level": "easy",
+  "start": "Browse MODELS.md or CHECKPOINTS.md in the repository to find links and file sizes.",
+  "caution": "Some downloads are extremely large, requiring massive server hardware or multiple terabytes of storage.",
+  "alts": [
+   "ollama/ollama",
+   "lmstudio-ai/lms",
+   "vllm-project/vllm"
+  ],
+  "packages": [],
+  "plain": "A directory of modified artificial intelligence models that have had their built-in restrictions removed, complete with download links and test scores.",
+  "tags": [
+   "private",
+   "research"
+  ],
+  "useFor": [
+   "Compare benchmarks for abliterated and uncensored models",
+   "Find Hugging Face weights and GGUF builds",
+   "Choose local models based on your hardware"
+  ],
+  "steps": [
+   "Open the model index or download size guide in the repository.",
+   "Choose a model family such as DeepSeek, GLM, Kimi, Gemma, or Qwen.",
+   "Follow the provided links to download weights or access hosted APIs."
+  ],
+  "repo": "Offgrid-Research/awesome-abliterated-models",
+  "at": "2026-12-19",
+  "source": "trending"
+ },
+ "felipebossolani/roadmap-engenharia-ia": {
+  "cat": "frameworks",
+  "kind": "AI Engineering Roadmap",
+  "what": "A structured guide for learning how to put AI systems into production, ranging from backend foundations to architecture.",
+  "why": "Provides a curated learning path with essential sources, checklists, and role-based tracks to help developers build practical AI applications instead of just writing prompts.",
+  "level": "easy",
+  "start": "",
+  "caution": "The repository was last updated in December 2026.",
+  "alts": [],
+  "packages": [],
+  "plain": "A structured online guide for learning how to build and launch AI apps.",
+  "tags": [
+   "code",
+   "research"
+  ],
+  "useFor": [
+   "Learn AI engineering steps",
+   "Follow role-based learning tracks",
+   "Find curated sources for AI topics"
+  ],
+  "steps": [
+   "Visit the navigable website version of the roadmap.",
+   "Pick your profile track to see which stages to focus on.",
+   "Follow the essential source marked with a star for each topic."
+  ],
+  "repo": "felipebossolani/roadmap-engenharia-ia",
+  "at": "2026-12-19",
+  "source": "trending"
+ },
+ "RitOnchain/llm-inference-engineering": {
+  "cat": "frameworks",
+  "kind": "LLM inference handbook",
+  "what": "A comprehensive 36-chapter guide on how artificial intelligence models are run efficiently at scale in production.",
+  "why": "Helps engineers learn how to make AI run faster, cheaper, and reliably on large clusters of graphics cards. Reach for this when designing high-throughput AI serving infrastructure or preparing for infrastructure engineering interviews.",
+  "level": "easy",
+  "start": "Visit the repository on GitHub and open the first chapter.",
+  "caution": "The repository uses sponsored links and redirects users to external web chats.",
+  "alts": [],
+  "packages": [],
+  "plain": "A free online textbook that teaches you how to run large AI models efficiently on computer hardware.",
+  "tags": [
+   "code",
+   "research"
+  ],
+  "useFor": [
+   "Learn how AI serving engines work inside",
+   "Understand hardware math and graphics card physics",
+   "Calculate running costs and optimize production systems"
+  ],
+  "steps": [
+   "Go to the GitHub repository page.",
+   "Choose a chapter from the table of contents.",
+   "Click the built-in links to get simple explanations from online AI assistants."
+  ],
+  "repo": "RitOnchain/llm-inference-engineering",
+  "at": "2026-12-19",
+  "source": "trending"
  }
 }
