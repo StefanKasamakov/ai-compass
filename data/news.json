@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-19T05:23:36.566Z",
+ "updated": "2026-12-19T10:16:59.375Z",
  "items": [
+  {
+   "source": "Latent Space",
+   "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+   "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+   "date": "2026-12-19T06:17:33.000Z",
+   "summary": "OpenAI, Google, and Thinking Machines introduced real-time duplex interaction models that drastically reduce latency in voice and conversational applications. Users can experience faster, uninterrupted back-and-forth speech interactions.",
+   "tags": [
+    "models",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png"
+  },
   {
    "source": "GitHub release",
    "title": "Claude Code v2.1.353",
@@ -14,6 +29,21 @@
    "ai": true,
    "audience": "dev",
    "image": "https://opengraph.githubassets.com/be0943120d040a6f67a93f20037b11cd9d7625794742ce59ecec873d10ca10fe/anthropics/claude-code/releases/tag/v2.1.353"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "date": "2026-12-18T19:57:18Z",
+   "discuss": "https://news.ycombinator.com/item?id=50956530",
+   "summary": "Community benchmarks show Mistral 5 Nano (95B) running at 107 tokens per second on a single consumer RTX 3090 GPU. Developers and hobbyists can run powerful large models locally with high inference throughput.",
+   "tags": [
+    "models",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://opengraph.githubassets.com/fac6cf9f41c0b5e56a51b6bef98c5493e8e8d1788ca3fd593e827d599e168ed3/V3sr/chonk.cpp"
   },
   {
    "source": "GitHub",
@@ -142,6 +172,21 @@
    "big": false,
    "ai": true,
    "image": "https://blog.github.com/changelog-social/improvements.jpg"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "date": "2026-12-18T00:00:00.000Z",
+   "title": "Expanding our safeguards on AI research",
+   "summary": "Anthropic announced it will limit Claude's ability to conduct automated AI pretraining research and deliberately slow capability gains in autonomous LLM development. This policy change directly affects how Claude can be used for automated model training.",
+   "tags": [
+    "safety",
+    "models",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
   {
    "source": "OpenAI",
@@ -2216,49 +2261,6 @@
    "ai": true,
    "audience": "dev",
    "image": "https://opengraph.githubassets.com/8f6717cbf4b22026866eaf8137e78499536915000cd2fee73acb7136dce87b4c/anthropics/claude-code/releases/tag/v2.1.341"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "date": "2026-12-09T19:14:53.000Z",
-   "summary": "Hugging Face released a practical guide on building fast local AI applications using small language models on workstation hardware.",
-   "tags": [
-    "models",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "date": "2026-12-09T18:24:12Z",
-   "discuss": "https://news.ycombinator.com/item?id=50826435",
-   "summary": "A community evaluation reported that Kimi K3.1 Pro performs comparably to Claude Mythos 5 on cybersecurity benchmarks.",
-   "tags": [
-    "models",
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png"
-  },
-  {
-   "source": "OpenAI",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "date": "2026-12-09T18:00:00.000Z",
-   "summary": "OpenAI partnered with Moonshot to add in-chat warnings and temporary account pauses in ChatGPT to prevent violence-related harm.",
-   "tags": [
-    "product",
-    "safety"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill"
   }
  ]
 }

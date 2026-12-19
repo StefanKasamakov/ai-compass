@@ -31478,5 +31478,38 @@
   "repo": "thebigseadev/shanflow",
   "at": "2026-12-19",
   "source": "trending"
+ },
+ "tongxuanrui/ai-iteration-cockpit": {
+  "cat": "coding",
+  "kind": "AI developer orchestrator",
+  "what": "An open-source scaffolding framework that coordinates AI coding assistants to develop, test, and package software requirements into verified GitHub pull requests with human approvals.",
+  "why": "Reach for it when you want to automate multi-step or multi-repository feature changes using coding tools like Codex CLI or Copilot CLI while keeping strict human reviews and test verification gates.",
+  "level": "setup",
+  "start": "python3 -m delivery_orchestrator demo --full --ui --fail-first",
+  "caution": "Requires configuring your own external AI coding tools and credentials; commands and plugins run with full local machine permissions.",
+  "alts": [
+   "OpenHands/OpenHands",
+   "Aider-AI/aider",
+   "aaif-goose/goose"
+  ],
+  "packages": [],
+  "plain": "An automated supervisor that coordinates AI coders across code projects and asks for your review before creating changes.",
+  "tags": [
+   "code",
+   "automate"
+  ],
+  "useFor": [
+   "Coordinate AI coders across one or multiple code repositories",
+   "Review technical plans and approve test results in a browser dashboard",
+   "Generate verified candidate changes and draft GitHub pull requests"
+  ],
+  "steps": [
+   "Clone the repository with `git clone https://github.com/tongxuanrui/ai-iteration-cockpit.git` and enter the directory.",
+   "Run `python3 -m delivery_orchestrator demo --full --ui --fail-first` to launch the offline demonstration dashboard.",
+   "Open the printed local browser URL to review technical proposals and manage task approvals."
+  ],
+  "repo": "tongxuanrui/ai-iteration-cockpit",
+  "at": "2026-12-19",
+  "source": "trending"
  }
 }
