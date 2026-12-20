@@ -32181,5 +32181,39 @@
   "repo": "Mechres/ocak",
   "at": "2026-12-20",
   "source": "trending"
+ },
+ "chen9965/shift": {
+  "cat": "harness",
+  "kind": "Coding agent harness",
+  "what": "A harness for coding agents that creates competing bug fixes in isolated Git worktrees and tests them independently.",
+  "why": "It prevents missed edge cases by running multiple solution approaches in parallel while a separate AI worker designs test checks. Reach for it when fixing complex software bugs where single-agent attempts frequently fail.",
+  "level": "setup",
+  "start": "`npx skills add chen9965/shift`",
+  "caution": "Reusing consumer subscription logins from native CLI tools to access models may break provider terms of service and risk account suspension.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "anomalyco/opencode"
+  ],
+  "packages": [],
+  "plain": "Runs multiple coding bots at once in isolated folders to test different bug fixes side-by-side.",
+  "tags": [
+   "code",
+   "supercharge",
+   "automate"
+  ],
+  "useFor": [
+   "Run competing code patches in parallel worktrees",
+   "Generate independent tests to evaluate bug fixes",
+   "Connect parallel worker skills to existing coding tools"
+  ],
+  "steps": [
+   "Add the Shift skill to your existing coding tool: `npx skills add chen9965/shift`",
+   "Launch the web interface inside your repository: `npx -y https://github.com/chen9965/shift/releases/download/v0.3.0/shift-run-cli-0.3.0.tgz`",
+   "Run parallel bug fixes directly from your terminal or connected coding assistant"
+  ],
+  "repo": "chen9965/shift",
+  "at": "2026-12-20",
+  "source": "trending"
  }
 }

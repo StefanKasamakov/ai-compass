@@ -1,130 +1,18 @@
 {
- "updated": "2026-12-20T05:13:56.541Z",
+ "updated": "2026-12-20T10:23:20.387Z",
  "items": [
   {
-   "repo": "Bndrwe/bob",
-   "stars": 1492,
-   "desc": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
-   "created": "2026-12-18T20:56:48Z",
+   "repo": "chen9965/shift",
+   "stars": 968,
+   "desc": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+   "created": "2026-11-30T17:27:36Z",
    "topics": [
-    "3d",
-    "agents",
+    "agent-harness",
     "ai-agents",
-    "cad"
-   ],
-   "lang": "Python",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "TiElixir/blender-anything",
-   "stars": 1106,
-   "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "created": "2026-12-16T12:56:18Z",
-   "topics": [
-    "3d-reconstruction",
-    "agent-skills",
-    "blender",
-    "camera-tracking"
-   ],
-   "lang": "Python",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "sherwinvishesh/Intelligent-Model-Router",
-   "stars": 1071,
-   "desc": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
-   "created": "2026-11-25T20:49:21Z",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "anthropic",
-    "claude"
-   ],
-   "lang": "Python",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "ThinkOffApp/tensorfold-android",
-   "stars": 163,
-   "desc": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
-   "created": "2026-12-08T08:49:38Z",
-   "topics": [
-    "adreno",
-    "android",
-    "llm",
-    "local-llm"
-   ],
-   "lang": "Java",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "Joker-x-dev/DeftHand",
-   "stars": 162,
-   "desc": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
-   "created": "2026-12-12T03:41:07Z",
-   "topics": [
-    "ai-agent",
-    "android",
-    "automation",
-    "jetpack-compose"
-   ],
-   "lang": "Kotlin",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "JAY201368/codex-castor",
-   "stars": 148,
-   "desc": "Gemini talks human. Codex shuts up and ships. Zero tokens spent waiting. Zero-dep async MCP server, live Monitor app & skill for Antigravity + Codex CLI.",
-   "created": "2026-11-24T17:51:48Z",
-   "topics": [
-    "ai-agents",
-    "ai-coding",
-    "antigravity",
+    "claude-code",
     "codex"
    ],
-   "lang": "Python",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "nanafy/memhole",
-   "stars": 112,
-   "desc": "The #1 benchmarked open-source AI memory at 99.1% LongMemEval recall. See mem ✓ in your footer, sit back and relax. Handles handoffs and decision reversals, with receipts. Works in Claude Code, Codex, Antigravity, pi and opencode. Runs on your machine, no account, no API key.",
-   "created": "2026-12-03T13:17:10Z",
-   "topics": [
-    "agent-memory",
-    "ai-agents",
-    "ai-memory",
-    "antigravity"
-   ],
-   "lang": "TypeScript",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "Mechres/ocak",
-   "stars": 106,
-   "desc": "LLM inference engine and OpenAI/Anthropic-compatible server written from scratch in Rust, with its own Vulkan compute kernels (optional HIP backend). Runs GGUF models - Inkling 2 Mini, Qwen3.5/3.8/4 hybrids, LFM, 29B MoE - on consumer AMD GPUs with speculative decoding and long contexts.",
-   "created": "2026-11-26T15:25:24Z",
-   "topics": [
-    "amd",
-    "anthropic-api",
-    "gguf",
-    "glsl"
-   ],
-   "lang": "Rust",
+   "lang": "JavaScript",
    "sources": [
     "new on GitHub"
    ]
