@@ -32215,5 +32215,110 @@
   "repo": "chen9965/shift",
   "at": "2026-12-20",
   "source": "trending"
+ },
+ "1jehuang/jcode": {
+  "cat": "coding",
+  "kind": "coding agent harness",
+  "what": "A high-performance coding agent harness written in Rust that supports parallel multi-agent workflows.",
+  "why": "Helps developers run multiple AI coding agents simultaneously in the same repository with automatic conflict notification and a shared background process.",
+  "level": "setup",
+  "start": "curl -fsSL https://jcode.sh/install | bash",
+  "caution": "Reuses consumer subscription logins (Claude, ChatGPT, Gemini, Copilot apps) as an API or pools free tiers: that may break the provider's terms and risk the account.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "anomalyco/opencode"
+  ],
+  "packages": [],
+  "plain": "A program you control by typing instructions to have AI write code, edit files, and build apps for you.",
+  "tags": [
+   "code",
+   "automate",
+   "private"
+  ],
+  "useFor": [
+   "Run multiple AI coding agents in parallel on your project",
+   "Have AI edit its own source code in self-development mode",
+   "Coordinate multiple AI agents working on the same repository"
+  ],
+  "steps": [
+   "Open your terminal application.",
+   "Run the install command: `curl -fsSL https://jcode.sh/install | bash`",
+   "Type `jcode` to start using the coding agent."
+  ],
+  "repo": "1jehuang/jcode",
+  "at": "2026-12-20",
+  "source": "trending"
+ },
+ "openhackai/OpenHack": {
+  "cat": "coding",
+  "kind": "AI security scanner",
+  "what": "OpenHack is a local security scanner that uses AI to review source code and perform penetration testing on running web applications.",
+  "why": "Detecting security vulnerabilities manually or with traditional tools can be slow and produce false positives. Reach for OpenHack when you want an automated tool that reviews codebases, tests web applications in sandboxes, and verifies findings with proofs of concept.",
+  "level": "setup",
+  "start": "curl -fsSL https://install.openhack.com | sh",
+  "caution": "Reusing consumer subscription logins (such as Codex or Claude Code CLI) as an API backend may violate provider terms of service and risk your account.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "cloudflare/security-audit-skill"
+  ],
+  "packages": [],
+  "plain": "A local tool that uses AI to scan your code and web apps for security flaws.",
+  "tags": [
+   "code",
+   "private",
+   "automate"
+  ],
+  "useFor": [
+   "Scan source code repositories for security vulnerabilities and bugs",
+   "Pentest running web applications in isolated Docker containers",
+   "Generate reproducible proofs of concept for confirmed security findings"
+  ],
+  "steps": [
+   "Install OpenHack by running `curl -fsSL https://install.openhack.com | sh` in your terminal.",
+   "Launch the application by running `openhack`.",
+   "Open `http://127.0.0.1:6969` in your browser to complete setup and connect an AI provider.",
+   "Select a project directory and start your first security scan."
+  ],
+  "repo": "openhackai/OpenHack",
+  "at": "2026-12-20",
+  "source": "trending"
+ },
+ "bubu-brain-com/skills": {
+  "cat": "harness",
+  "kind": "Agent skill catalog",
+  "what": "A library of standardized skill packages that teach AI assistants how to search long-term memory, manage remote files, and follow structured task workflows.",
+  "why": "AI assistants often lack standard procedures for looking up past decisions or managing vault files safely. Reach for this repository when you want to plug verified memory retrieval and file management capabilities into your coding agent.",
+  "level": "setup",
+  "start": "npx skills add bubu-brain-com/skills --skill pia-mrna-skill-system",
+  "caution": "Memory and repository management skills require running and granting permissions to a separate BUBU DATA or BUBU Brain server.",
+  "alts": [
+   "addyosmani/agent-skills",
+   "google/skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [
+   "skills"
+  ],
+  "plain": "A collection of instruction packages that give your computer helper long-term memory and standard task procedures.",
+  "tags": [
+   "supercharge",
+   "knowledge",
+   "code"
+  ],
+  "useFor": [
+   "Search past chat history to trace decisions and missing evidence",
+   "Browse, upload, and manage files in authorized vault directories",
+   "Create and verify modular skill instruction packages offline"
+  ],
+  "steps": [
+   "Run `npx skills add bubu-brain-com/skills` to pick and install skills interactively into your project",
+   "Validate skill files manually with `python3 -B scripts/lint_skills.py .` if installing without Node",
+   "Copy package folders directly into your assistant skills directory such as `.claude/skills/`"
+  ],
+  "repo": "bubu-brain-com/skills",
+  "at": "2026-12-20",
+  "source": "trending"
  }
 }
