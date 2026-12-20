@@ -31914,5 +31914,272 @@
   "repo": "RitOnchain/llm-inference-engineering",
   "at": "2026-12-19",
   "source": "trending"
+ },
+ "Bndrwe/bob": {
+  "cat": "media",
+  "kind": "3D render engine",
+  "what": "A 3D modeling, lighting, and rendering engine designed for AI agents to build shapes, scenes, and animations.",
+  "why": "When you want an AI agent to generate 3D models, product mockups, or animations with built-in error checks so it can fix its own mistakes. Reach for this when building 3D assets automatically via terminal or an assistant.",
+  "level": "setup",
+  "start": "tools/install.sh",
+  "caution": "Requires x86-64 Linux natively or Docker/WSL on macOS and Windows.",
+  "alts": [],
+  "packages": [],
+  "plain": "A tiny tool that lets an AI agent build 3D shapes and pictures without needing a heavy graphics program.",
+  "tags": [
+   "media",
+   "code",
+   "automate"
+  ],
+  "useFor": [
+   "Generate 3D printable objects like brackets and parts",
+   "Render photorealistic product shots and animations from text",
+   "Let coding agents test and fix their own 3D models"
+  ],
+  "steps": [
+   "Run the installer script for your operating system in your terminal.",
+   "Ask your coding agent to build a 3D model using Bob.",
+   "Export the result as an STL, GLB, or PNG file."
+  ],
+  "repo": "Bndrwe/bob",
+  "at": "2026-12-20",
+  "source": "trending"
+ },
+ "TiElixir/blender-anything": {
+  "cat": "harness",
+  "kind": "Blender video reconstruction",
+  "what": "Turn a phone video of a real place into a 3D Blender scene at real size using an agent skill.",
+  "why": "Useful for 3D artists, architects, or game developers who want to quickly reconstruct real-world rooms and objects inside Blender without manual measuring.",
+  "level": "setup",
+  "start": "/plugin marketplace add TiElixir/blender-anything\n/plugin install blender-anything@blender-anything",
+  "caution": "The coding agent sends video frames to its provider, so the provider's privacy terms apply to your footage.",
+  "alts": [
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "An add-on for coding assistants that turns phone videos into 3D rooms inside Blender.",
+  "tags": [
+   "media",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Rebuild real rooms in Blender from a phone video",
+   "Calculate real-world dimensions and camera paths from video footage",
+   "Match lighting and camera angles from a real video inside a 3D scene"
+  ],
+  "steps": [
+   "Install the plugin inside your coding assistant using the marketplace command.",
+   "Ask your coding assistant to rebuild a room in Blender using your phone video path and any known measurements."
+  ],
+  "repo": "TiElixir/blender-anything",
+  "at": "2026-12-20",
+  "source": "trending"
+ },
+ "sherwinvishesh/Intelligent-Model-Router": {
+  "cat": "gateway",
+  "kind": "AI model router",
+  "what": "Routes each prompt to the cheapest AI model that can handle it based on local difficulty scoring.",
+  "why": "To cut down high AI model costs by sending simple requests to cheaper models and hard requests to powerful ones without changing your workflow. Reach for this when you want to save money on API bills.",
+  "level": "setup",
+  "start": "pip install intelligent-model-router",
+  "caution": "Reuses consumer subscription logins or API keys; verify provider terms to avoid account risk.",
+  "alts": [
+   "BerriAI/litellm",
+   "Portkey-AI/gateway",
+   "router-for-me/CLIProxyAPI"
+  ],
+  "packages": [
+   "intelligent-model-router"
+  ],
+  "plain": "An app that automatically sends easy AI questions to cheap models and hard questions to powerful ones to save money.",
+  "tags": [
+   "save",
+   "supercharge",
+   "code"
+  ],
+  "useFor": [
+   "Route easy coding prompts to cheaper AI models",
+   "Reduce monthly AI subscription and token costs",
+   "Control which AI model handles specific tasks"
+  ],
+  "steps": [
+   "Install the package using your terminal with `pip install intelligent-model-router`.",
+   "Run the setup command to configure your preferred models and routing style.",
+   "Start your coding assistant through the router to begin automatic cost optimization."
+  ],
+  "repo": "sherwinvishesh/Intelligent-Model-Router",
+  "at": "2026-12-20",
+  "source": "trending"
+ },
+ "ThinkOffApp/tensorfold-android": {
+  "cat": "local",
+  "kind": "offline android chat",
+  "what": "Offline voice and text chat on Android that runs large language models fully on the phone's graphics card.",
+  "why": "Lets you chat with capable models completely offline on your mobile device for maximum privacy and no cloud costs. Reach for it when you want on-device AI capabilities on Android.",
+  "level": "easy",
+  "start": "",
+  "caution": "Requires a high-end Android phone with at least 12 GB of RAM, Vulkan 1.2 support, and tens of gigabytes of free storage space. Some phone models fail the initial compatibility checks.",
+  "alts": [
+   "ollama/ollama",
+   "janhq/jan",
+   "nomic-ai/gpt4all"
+  ],
+  "packages": [],
+  "plain": "An Android app that lets you run smart AI models directly on your phone without internet access.",
+  "tags": [
+   "private",
+   "media",
+   "code"
+  ],
+  "useFor": [
+   "Chat with AI completely offline on your phone",
+   "Generate code and run live HTML pages in a canvas",
+   "Execute on-device tool actions like setting alarms and managing notes"
+  ],
+  "steps": [
+   "Ensure your phone has at least 12 GB of RAM, Vulkan 1.2 support, and enough free storage space.",
+   "Install the app from the Google Play beta or download the APK from the releases page.",
+   "Open the app, tap the model name at the top to choose a model, and download it over Wi-Fi."
+  ],
+  "repo": "ThinkOffApp/tensorfold-android",
+  "at": "2026-12-20",
+  "source": "trending"
+ },
+ "Joker-x-dev/DeftHand": {
+  "cat": "coding",
+  "kind": "Android phone agent",
+  "what": "An all-purpose phone agent that operates your device based on descriptions or automates repeat work with rules and macros.",
+  "why": "Use this when you want an artificial intelligence assistant to perform tasks directly on your phone or handle repetitive device interactions automatically.",
+  "level": "easy",
+  "start": "Download the app from the official website or releases page.",
+  "caution": "Requires granting deep accessibility and display permissions on your Android device to operate other apps.",
+  "alts": [
+   "trycua/cua",
+   "ComputerUseAgent/AutoCua"
+  ],
+  "packages": [],
+  "plain": "An app that lets artificial intelligence control your phone to perform tasks or automate repetitive actions.",
+  "tags": [
+   "automate",
+   "connect",
+   "private"
+  ],
+  "useFor": [
+   "Operate your phone using natural language descriptions",
+   "Automate repetitive mobile tasks with rules and macros",
+   "Record and replay screen taps and swipes"
+  ],
+  "steps": [
+   "Download and install the app package on an Android 8.0 or later device.",
+   "Grant the requested permissions during the onboarding flow.",
+   "Describe what you want or set up rules to start automating."
+  ],
+  "repo": "Joker-x-dev/DeftHand",
+  "at": "2026-12-20",
+  "source": "trending"
+ },
+ "JAY201368/codex-castor": {
+  "cat": "harness",
+  "kind": "Antigravity & Codex Add-on",
+  "what": "Pairs Gemini as an architect with Codex as a background worker for zero-token waiting and parallel git worktrees.",
+  "why": "Eliminates token-burning polling loops, robotic jargon, and context collisions when running Codex locally alongside Gemini.",
+  "level": "setup",
+  "start": "git clone https://github.com/JAY201368/codex-castor.git && cd codex-castor && ./scripts/install.sh --install-statusline",
+  "caution": "Requires local Codex CLI, Antigravity, Python 3.9+, and Git. Reuses consumer subscription logins which may break provider terms of service.",
+  "alts": [
+   "anthropic/claude-code",
+   "codex",
+   "openinterpreter/openinterpreter"
+  ],
+  "packages": [],
+  "plain": "Lets Gemini design your software while Codex quietly writes the code in the background without wasting your money on waiting.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Delegate coding tasks from Gemini to background Codex workers",
+   "Manage isolated git worktrees for parallel development tasks",
+   "Monitor Codex quotas and fast mode right from the chat bar"
+  ],
+  "steps": [
+   "Clone the repository and run the install script using `git clone https://github.com/JAY201368/codex-castor.git && cd codex-castor && ./scripts/install.sh --install-statusline`",
+   "Reload Antigravity to load the new server, widget, and orchestration rules",
+   "Verify your installation by running `python3 scripts/doctor.py`"
+  ],
+  "repo": "JAY201368/codex-castor",
+  "at": "2026-12-20",
+  "source": "trending"
+ },
+ "nanafy/memhole": {
+  "cat": "memory",
+  "kind": "local agent memory",
+  "what": "Indexes your AI chats locally so coding assistants remember past decisions across sessions.",
+  "why": "Solves the problem of AI agents starting from scratch in every new chat by maintaining a local SQLite index of your actual conversations without needing cloud accounts or API keys.",
+  "level": "setup",
+  "start": "npm i -g memhole",
+  "caution": "Requires Node 22 or newer.",
+  "alts": [
+   "mem0ai/mem0",
+   "getzep/graphiti",
+   "letta-ai/letta"
+  ],
+  "packages": [
+   "memhole"
+  ],
+  "plain": "An offline assistant memory tool that remembers your previous chats so your coding helper never forgets what you discussed.",
+  "tags": [
+   "code",
+   "knowledge",
+   "private"
+  ],
+  "useFor": [
+   "Resume coding tasks without re-explaining previous failures",
+   "Search past chat histories across different coding agents",
+   "Track decision reversals and fixed bugs automatically"
+  ],
+  "steps": [
+   "Install the package globally using your terminal with `npm i -g memhole`.",
+   "Add memhole hooks to your preferred coding agent like Claude Code or Codex.",
+   "Check your footer for the mem checkmark to confirm your chats are being indexed locally."
+  ],
+  "repo": "nanafy/memhole",
+  "at": "2026-12-20",
+  "source": "trending"
+ },
+ "Mechres/ocak": {
+  "cat": "local",
+  "kind": "GPU LLM Server",
+  "what": "Fast local LLM inference engine and API server written in Rust with its own Vulkan compute kernels.",
+  "why": "Runs large open-source and Mixture-of-Experts models locally on consumer graphics cards without needing heavy setups like CUDA or ROCm. Reach for it when you want to run powerful language models efficiently on consumer hardware.",
+  "level": "setup",
+  "start": "cargo run --release",
+  "caution": "Requires compiling from source using Rust and setting up Vulkan drivers. Performance depends heavily on your GPU VRAM and system memory configuration.",
+  "alts": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm"
+  ],
+  "packages": [],
+  "plain": "A program that lets you run advanced artificial intelligence models locally on your own graphics card.",
+  "tags": [
+   "private",
+   "code",
+   "connect"
+  ],
+  "useFor": [
+   "Run large language models locally on consumer graphics cards",
+   "Serve OpenAI and Anthropic compatible APIs locally",
+   "Handle large mixture-of-experts models on modest VRAM budgets"
+  ],
+  "steps": [
+   "Clone the repository to your computer",
+   "Build the project using `cargo build --release`",
+   "Run the server executable to start hosting models locally"
+  ],
+  "repo": "Mechres/ocak",
+  "at": "2026-12-20",
+  "source": "trending"
  }
 }

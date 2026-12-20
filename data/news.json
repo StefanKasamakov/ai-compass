@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:26:42.524Z",
+ "updated": "2026-12-20T05:13:56.541Z",
  "items": [
   {
    "source": "Hacker News",
@@ -121,6 +121,21 @@
   },
   {
    "source": "OpenAI",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "date": "2026-12-18T11:30:00.000Z",
+   "summary": "OpenAI published research measuring how effectively human researchers oversight Codex agents during automated experiment design.",
+   "tags": [
+    "agents",
+    "coding",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "OpenAI",
    "title": "How we built Intelligent UI in ChatGPT",
    "url": "https://openai.com/index/how-we-built-intelligent-ui",
    "date": "2026-12-18T08:00:00.000Z",
@@ -189,6 +204,34 @@
    "big": false,
    "ai": true,
    "image": "https://blog.github.com/changelog-social/improvements.jpg"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "date": "2026-12-18T00:00:00.000Z",
+   "summary": "Qodo reported that newer GPT models speed up automated code reviews and cut token usage while improving bug detection accuracy.",
+   "tags": [
+    "models",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "OpenAI",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "date": "2026-12-18T00:00:00.000Z",
+   "summary": "OpenAI demonstrated faster model inference by optimizing model kernels on specialized Etched hardware.",
+   "tags": [
+    "models",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
   },
   {
    "source": "Anthropic",
@@ -2217,52 +2260,6 @@
    "audience": "dev",
    "image": "",
    "viaBrowser": true
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-llama-server 0.1a0",
-   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-   "date": "2026-12-09T22:49:53.000Z",
-   "summary": "Simon Willison released datasette-llama-server to connect local GGUF models running in llama.cpp to Datasette. It exposes an OpenAI-compatible endpoint for local database querying.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://static.simonwillison.net/static/2026/datasette-llama-server.webp"
-  },
-  {
-   "source": "Google",
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "date": "2026-12-09T22:30:00.000Z",
-   "summary": "Google AI Ultra subscribers can now use Gemini 4 across third-party coding tools and agents including Vercel fx and OpenCode.",
-   "tags": [
-    "models",
-    "agents",
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Anthropic announces Explore, a Claude artifacts app store",
-   "url": "https://claude.com/resources/articles/explore-artifacts",
-   "date": "2026-12-09T21:50:25Z",
-   "discuss": "https://news.ycombinator.com/item?id=50829443",
-   "summary": "Anthropic launched Explore, an official directory for discovering and sharing Claude Artifacts. Users can now browse, test, and remix mini-applications and interactive tools created with Claude.",
-   "tags": [
-    "product",
-    "skills"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og"
   }
  ]
 }
