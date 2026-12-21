@@ -32320,5 +32320,38 @@
   "repo": "bubu-brain-com/skills",
   "at": "2026-12-20",
   "source": "trending"
+ },
+ "Sudhendra/pretrain-index": {
+  "cat": "memory",
+  "kind": "Pre-training knowledge index",
+  "what": "A Markdown-first knowledge base and connected graph detailing AI model pre-training techniques, hardware setups, and recipes.",
+  "why": "It gives engineers and AI assistants structured facts on model training methods, compatibility checks, and failure fixes. Reach for it when designing training stacks or querying model pre-training knowledge via MCP.",
+  "level": "setup",
+  "start": "npm install",
+  "caution": "Requires Node.js version 22.12 or higher.",
+  "alts": [
+   "crow-hq/llm-wiki-v2",
+   "modelcontextprotocol/typescript-sdk"
+  ],
+  "packages": [],
+  "plain": "A searchable collection of rules and facts about how AI models are trained.",
+  "tags": [
+   "knowledge",
+   "research",
+   "supercharge"
+  ],
+  "useFor": [
+   "Search training methods by scale and data type",
+   "Check compatibility between model training techniques",
+   "Provide model training context to AI assistants"
+  ],
+  "steps": [
+   "Install project dependencies with `npm install`",
+   "Validate the schema and build local database files using `npm run check`",
+   "Launch the workbench UI and server using `npm start`"
+  ],
+  "repo": "Sudhendra/pretrain-index",
+  "at": "2026-12-21",
+  "source": "trending"
  }
 }
