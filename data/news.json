@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:50:18.044Z",
+ "updated": "2026-12-21T12:18:21.061Z",
  "items": [
   {
    "source": "Hacker News",
@@ -33,6 +33,36 @@
    "image": "https://paul.koeck.dev/og/gemini-chat-titles.png"
   },
   {
+   "source": "Simon Willison",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "date": "2026-12-19T23:56:01.000Z",
+   "summary": "Simon Willison breaks down his real-world workflow using MacWhisper and Claude Code to build video transcript tooling and static web pages.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "date": "2026-12-19T22:47:07Z",
+   "discuss": "https://news.ycombinator.com/item?id=50971112",
+   "summary": "Developer discussion sharing strategies, self-hosting options, and alternative models to avoid high Claude API costs.",
+   "tags": [
+    "models",
+    "coding",
+    "business"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://lukasschwab.me/blog/img/dont-pay-claude-api-rates/intelligence-index-cost.png",
+   "viaBrowser": true
+  },
+  {
    "source": "Hacker News",
    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
    "url": "https://news.ycombinator.com/item?id=50968353",
@@ -48,6 +78,21 @@
    "ai": true,
    "image": "https://news.ycombinator.com/y18.svg",
    "viaBrowser": true
+  },
+  {
+   "source": "Hacker News",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "date": "2026-12-19T16:14:51Z",
+   "discuss": "https://news.ycombinator.com/item?id=50966598",
+   "summary": "A viral open-source license variant, MITNC-1.0, restricts code use by Anthropic's Claude models, reflecting developer pushback against AI training scrapers.",
+   "tags": [
+    "coding",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://opengraph.githubassets.com/0de484f07c706e6e3d88e437c2fcd9435c40455df44012ef8c31a45e861f3bf5/the-shop/mitnc"
   },
   {
    "source": "Latent Space",
@@ -135,6 +180,22 @@
    "big": false,
    "ai": true,
    "image": "https://latent.space/og/card/post/databricks-unity-ontology/010a47a8ef35af2439194be294bb0c035499ea085c9bccd2e6140dc5882c5266.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "date": "2026-12-18T16:59:32Z",
+   "discuss": "https://news.ycombinator.com/item?id=50954030",
+   "summary": "Community debate examining how traditional open-source software licenses function or fail when source code is absorbed into LLM training sets.",
+   "tags": [
+    "coding",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://news.ycombinator.com/y18.svg",
+   "viaBrowser": true
   },
   {
    "source": "Hacker News",
@@ -2208,58 +2269,6 @@
    "ai": true,
    "audience": "dev",
    "image": "https://latent.space/og/card/post/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/acf12919275dd7968be5a40eb3c46efcc26aec51336aa87cf56b74b67f480cb0.png"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Accelerating Color’s beta development with open models",
-   "url": "https://huggingface.co/blog/color-speech",
-   "date": "2026-12-10T00:00:00.000Z",
-   "summary": "",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://huggingface.co/blog/assets/color-speech/thumbnail.png"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "date": "2026-12-10T00:00:00.000Z",
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-   "summary": "Anthropic updated its safety risk reports addressing alignment challenges and catastrophic risks from automated AI development.",
-   "tags": [
-    "safety",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Phonon TTS now speaks 15 languages",
-   "url": "https://huggingface.co/blog/phonon-15-languages",
-   "date": "2026-12-10T00:00:00.000Z",
-   "summary": "The open-source Phonon text-to-speech model added support for 15 languages. Developers can deploy it locally for lightweight multilingual voice generation.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-   "date": "2026-12-10",
-   "title": "Work has a new rhythm with Claude Duet",
-   "summary": "Anthropic released Claude Duet out of preview to paid users across 150+ countries. It acts as a proactive workplace agent that coordinates tasks continuously across business applications.",
-   "tags": [
-    "agents",
-    "product"
-   ],
-   "big": true,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og"
   }
  ]
 }

@@ -32353,5 +32353,234 @@
   "repo": "Sudhendra/pretrain-index",
   "at": "2026-12-21",
   "source": "trending"
+ },
+ "MengTo/Skills": {
+  "cat": "harness",
+  "kind": "agent skill collection",
+  "what": "A curated collection of agent skill files and code examples for building advanced 3D web designs, browser games, visual effects, and animated landing pages.",
+  "why": "AI coding tools often struggle with intricate web animations, custom shaders, and 3D scenes without specialized instructions. Use these skills when you want coding agents like Codex or Claude to build polished interactive web experiences.",
+  "level": "setup",
+  "start": "Pass any relevant SKILL.md file to Codex, Claude Code, or Cursor alongside your prompt.",
+  "caution": "",
+  "alts": [
+   "addyosmani/agent-skills",
+   "anthropics/claude-code-templates",
+   "obra/superpowers"
+  ],
+  "packages": [],
+  "plain": "Instruction guides that teach AI coding assistants how to build interactive 3D websites, games, and web animations.",
+  "tags": [
+   "supercharge",
+   "apps",
+   "media"
+  ],
+  "useFor": [
+   "Guide AI agents to build 3D Three.js scenes and interactive websites",
+   "Teach coding assistants how to construct web game mechanics and shaders",
+   "Generate interactive portfolio effects like liquid glass or parallax scrolling"
+  ],
+  "steps": [
+   "Clone or download the repository to access the skill markdown files.",
+   "Choose a skill matching your goal, such as 3D scenes, UI shaders, or game physics.",
+   "Provide the selected `SKILL.md` file to your AI assistant alongside your prompt."
+  ],
+  "repo": "MengTo/Skills",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "deepseek-ai/3FS": {
+  "cat": "local",
+  "kind": "Distributed AI storage",
+  "what": "Fire-Flyer File System (3FS) is a high-throughput distributed file system built for large-scale AI training, checkpointing, and inference caching.",
+  "why": "AI training and inference face huge storage bottlenecks when loading datasets or saving model checkpoints. Reach for 3FS when running cluster-scale AI infrastructure that needs multi-terabyte-per-second storage throughput across SSDs and fast network links.",
+  "level": "dev",
+  "start": "git submodule update --init --recursive",
+  "caution": "Requires advanced cluster infrastructure (enterprise SSDs, RDMA networks, FoundationDB) and significant build resources (around 32 GiB RAM and 60 GiB disk). Not meant for single-PC use.",
+  "alts": [
+   "vllm-project/vllm",
+   "mudler/LocalAI",
+   "ggml-org/llama.cpp"
+  ],
+  "packages": [],
+  "plain": "A super-fast network file storage system built for huge AI clusters running model training and response caching.",
+  "tags": [
+   "save",
+   "automate"
+  ],
+  "useFor": [
+   "Speed up AI model checkpoints across hundreds of server nodes",
+   "Cache AI conversation context across fast solid-state drives",
+   "Serve huge AI training datasets without manual file shuffling"
+  ],
+  "steps": [
+   "Clone the repository and initialize submodules using `git submodule update --init --recursive`.",
+   "Launch the build container with `docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker`.",
+   "Compile the project binaries using CMake and Clang 18 inside the container.",
+   "Deploy the storage, metadata, and management daemons across your server cluster."
+  ],
+  "repo": "deepseek-ai/3FS",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "NVIDIA/garak": {
+  "cat": "evals",
+  "kind": "vulnerability scanner",
+  "what": "An automated security scanner for large language models that checks for hallucinations, prompt injections, data leaks, and toxicity.",
+  "why": "Helps developers and security teams stress-test AI models before deploying them to production.",
+  "level": "setup",
+  "start": "python -m pip install -U garak",
+  "caution": "Some probes attempt aggressive jailbreak and toxicity tests which can trigger provider safety flags or result in unintended API costs.",
+  "alts": [
+   "promptfoo/promptfoo",
+   "confident-ai/deepeval",
+   "comet-ml/opik"
+  ],
+  "packages": [
+   "garak"
+  ],
+  "plain": "A security scanner that tests artificial intelligence models for weaknesses, harmful outputs, and security flaws.",
+  "tags": [
+   "monitor",
+   "code"
+  ],
+  "useFor": [
+   "Scan AI models for prompt injection vulnerabilities",
+   "Test language models for data leakage and toxicity",
+   "Evaluate LLM safety guardrails before release"
+  ],
+  "steps": [
+   "Install the scanner package using your terminal by running `python -m pip install -U garak`.",
+   "Run a scan on an open-weight model with a command like `python3 -m garak --target_type huggingface --target_name gpt2`."
+  ],
+  "repo": "NVIDIA/garak",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "stencil-hq/tern": {
+  "cat": "coding",
+  "kind": "Rust terminal emulator",
+  "what": "A native, cross-platform terminal emulator and workspace built in Rust with built-in graphical components and session persistence.",
+  "why": "It keeps your terminal sessions alive across reboots and window closes, and lets you view rich media, diagrams, and app panes right beside your shell without a web browser stack.",
+  "level": "easy",
+  "start": "curl -fsSL https://stencil.so/tern.sh | sh",
+  "caution": "",
+  "alts": [
+   "ghostty/ghostty",
+   "zed-industries/zed"
+  ],
+  "packages": [],
+  "plain": "A fast command-line window that stays open when you quit and shows pictures, diagrams, and files beside your text.",
+  "tags": [
+   "code",
+   "connect"
+  ],
+  "useFor": [
+   "Run terminal commands and shell sessions with persistent state",
+   "View diagrams, Markdown, and code editors inside your terminal",
+   "Connect to remote servers securely over QUIC connections"
+  ],
+  "steps": [
+   "Download and run the installer script for your operating system in your terminal.",
+   "Launch Tern to open your default shell workspace with persistent session tracking."
+  ],
+  "repo": "stencil-hq/tern",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "rustyardorg/rustyard": {
+  "cat": "harness",
+  "kind": "Rust app store",
+  "what": "An app store and package manager for programs written in Rust, featuring an add-on server for AI assistants.",
+  "why": "Helps you find and install fast, modern alternatives to everyday software, and lets AI assistants manage them via standard add-ons.",
+  "level": "easy",
+  "start": "brew install --cask rustyardorg/tap/rustyard",
+  "caution": "",
+  "alts": [],
+  "packages": [],
+  "plain": "An app store for finding and installing fast programs written in Rust, with an add-on so AI assistants can manage them.",
+  "tags": [
+   "code",
+   "automate",
+   "supercharge"
+  ],
+  "useFor": [
+   "Find Rust alternatives to common apps",
+   "Install software packages from the terminal or GUI",
+   "Connect AI assistants to manage software"
+  ],
+  "steps": [
+   "Open your terminal and run the installation command for your operating system.",
+   "Run rustyard to open the graphical app store.",
+   "Search for tools you currently use to find their Rust replacements and install them with one click."
+  ],
+  "repo": "rustyardorg/rustyard",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "henryk149/langchain-ai-sdk-kit": {
+  "cat": "harness",
+  "kind": "AI engineering skills",
+  "what": "Provides instruction packages for AI coding assistants covering Vercel AI SDK, LangChain, RAG pipelines, and local models.",
+  "why": "Helps coding assistants write better, more accurate code for complex AI frameworks and retrieval systems without guessing API changes.",
+  "level": "easy",
+  "start": "npx skills add henryk149/langchain-ai-sdk-kit",
+  "caution": "",
+  "alts": [
+   "anthropics/claude-code",
+   "cursor/plugins"
+  ],
+  "packages": [],
+  "plain": "Adds specialized knowledge modules to your coding assistant so it knows how to build search systems and AI apps.",
+  "tags": [
+   "code",
+   "knowledge",
+   "supercharge"
+  ],
+  "useFor": [
+   "Add LangChain and RAG knowledge to coding assistants",
+   "Configure Vercel AI SDK patterns in your project",
+   "Guide local model orchestration with Ollama and vLLM"
+  ],
+  "steps": [
+   "Open your terminal in your project folder.",
+   "Run `npx skills add henryk149/langchain-ai-sdk-kit` to install all skills interactively."
+  ],
+  "repo": "henryk149/langchain-ai-sdk-kit",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "yaojingang/AIChat": {
+  "cat": "coding",
+  "kind": "Enterprise AI Customer Service",
+  "what": "An open-source customer service, lead conversion, and human-in-the-loop platform driven by multi-site AI agents.",
+  "why": "Helps businesses handle customer support and capture leads automatically using hybrid search and AI agents while allowing human staff to step in seamlessly when needed.",
+  "level": "setup",
+  "start": "docker compose up -d",
+  "caution": "Requires configuring multiple backend services (PostgreSQL, Redis, MinIO) and external AI provider keys, and it handles customer data and chat histories.",
+  "alts": [
+   "Open-WebUI/open-webui",
+   "LibreChat-AI/LibreChat",
+   "dify-ai/dify"
+  ],
+  "packages": [],
+  "plain": "A customer service chat system powered by artificial intelligence that answers questions on your website and collects sales leads.",
+  "tags": [
+   "connect",
+   "knowledge",
+   "automate"
+  ],
+  "useFor": [
+   "Automate customer support using your own knowledge base documents",
+   "Capture and clean marketing leads automatically during chats",
+   "Switch seamlessly from AI responses to human staff when necessary"
+  ],
+  "steps": [
+   "Clone the repository and configure your environment variables.",
+   "Start the database and core services using Docker.",
+   "Access the management console to configure your site and knowledge base."
+  ],
+  "repo": "yaojingang/AIChat",
+  "at": "2026-12-21",
+  "source": "trending"
  }
 }
