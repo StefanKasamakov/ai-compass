@@ -1,91 +1,16 @@
 {
- "updated": "2026-12-21T12:18:21.061Z",
+ "updated": "2026-12-21T15:40:10.586Z",
  "items": [
   {
-   "repo": "MengTo/Skills",
-   "stars": 11965,
-   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-   "created": "2026-02-03T10:10:55Z",
-   "topics": [],
-   "lang": "HTML",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "deepseek-ai/3FS",
-   "stars": 11356,
-   "desc": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-   "created": "2025-02-27T13:36:53Z",
-   "topics": [
-    "ai-infra",
-    "distributed-file-system",
-    "erasure-coding",
-    "kvcache"
-   ],
-   "lang": "C++",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "NVIDIA/garak",
-   "stars": 11254,
-   "desc": "the LLM vulnerability scanner",
-   "created": "2023-05-10T18:52:16Z",
-   "topics": [
-    "ai",
-    "llm-evaluation",
-    "llm-security",
-    "security-scanners"
-   ],
-   "lang": "Python",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "stencil-hq/tern",
-   "stars": 2238,
-   "desc": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-   "created": "2026-12-08T23:15:03Z",
-   "topics": [
-    "ai-agents",
-    "cross-platform",
-    "developer-tools",
-    "gpu-rendering"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "rustyardorg/rustyard",
-   "stars": 970,
-   "desc": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-   "created": "2026-12-14T13:17:13Z",
-   "topics": [
-    "ai-agents",
-    "app-store",
-    "cli",
-    "cross-platform"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "henryk149/langchain-ai-sdk-kit",
-   "stars": 235,
-   "desc": "AI engineering Agent Skills for Vercel AI SDK v4, LangChain, LangGraph, RAG pipelines, hybrid vector search, and local LLM orchestration.",
-   "created": "2026-12-21T08:37:54Z",
+   "repo": "dwayne3677/fastapi-async-kit",
+   "stars": 349,
+   "desc": "FastAPI, Pydantic v2, SQLAlchemy 2.0 & AsyncIO Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+   "created": "2026-12-21T09:18:53Z",
    "topics": [
     "agent-skills",
-    "ai-sdk",
-    "embeddings",
-    "langchain"
+    "ai-agents",
+    "anthropic",
+    "claude-code"
    ],
    "lang": "JavaScript",
    "sources": [
@@ -93,17 +18,81 @@
    ]
   },
   {
-   "repo": "yaojingang/AIChat",
-   "stars": 153,
-   "desc": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
-   "created": "2026-12-21T00:41:51Z",
+   "repo": "yogurtharbour7092/mcp-claude-kit",
+   "stars": 349,
+   "desc": "Official-format Agent Skills for building Model Context Protocol (MCP) servers, Claude Code subagents, Cursor rules, and OpenAI Agents.",
+   "created": "2026-12-21T08:35:55Z",
    "topics": [
-    "ai-agent",
-    "aichat",
-    "customer-service",
-    "faq-portal"
+    "agent-skills",
+    "ai-agents",
+    "anthropic",
+    "claude"
    ],
-   "lang": "TypeScript",
+   "lang": "JavaScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "covehypervisor/playwright-testing-kit",
+   "stars": 349,
+   "desc": "Quality engineering Agent Skills for Playwright E2E automation, Vitest unit testing, TDD workflows, systematic debugging, and code review.",
+   "created": "2026-12-21T08:35:08Z",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "anthropic",
+    "claude-code"
+   ],
+   "lang": "JavaScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "wagonerhawk/docker-multistage-kit",
+   "stars": 349,
+   "desc": "Docker Multi-Stage Builds, Compose & Container Hardening Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+   "created": "2026-12-21T09:22:50Z",
+   "topics": [
+    "agent-skills",
+    "agent-tools",
+    "ai-agents",
+    "anthropic"
+   ],
+   "lang": "JavaScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "teresamelendez/kling-ai-video-luma-dream-machine-kit",
+   "stars": 349,
+   "desc": "Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+   "created": "2026-12-21T10:59:27Z",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "anthropic",
+    "claude-code"
+   ],
+   "lang": "JavaScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "kotlin57/kubernetes-helm-kit",
+   "stars": 349,
+   "desc": "Kubernetes Workloads, Helm Charts & GitOps ArgoCD Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+   "created": "2026-12-21T09:23:17Z",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "anthropic",
+    "claude-batch-api"
+   ],
+   "lang": "JavaScript",
    "sources": [
     "new on GitHub"
    ]

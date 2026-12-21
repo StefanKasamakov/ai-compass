@@ -32582,5 +32582,102 @@
   "repo": "yaojingang/AIChat",
   "at": "2026-12-21",
   "source": "trending"
+ },
+ "dwayne3677/fastapi-async-kit": {
+  "cat": "harness",
+  "kind": "coding agent skills",
+  "what": "Curated collection of agent skills for video processing, GPU optimization, and backend development.",
+  "why": "Helps coding assistants write better code for specific media and backend tasks by injecting specialized instructions and patterns.",
+  "level": "easy",
+  "start": "npx skills add dwayne3677/fastapi-async-kit",
+  "caution": "",
+  "alts": [
+   "mattpocock/skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "Adds specialized rules and instructions to coding assistants so they know how to work with video tools and graphics cards.",
+  "tags": [
+   "code",
+   "supercharge",
+   "media"
+  ],
+  "useFor": [
+   "Optimize video generation and GPU memory usage",
+   "Set up media processing pipelines with FFmpeg and Python",
+   "Add structured backend development guides to coding tools"
+  ],
+  "steps": [
+   "Open your terminal.",
+   "Run the command to install all skills interactively: `npx skills add dwayne3677/fastapi-async-kit`",
+   "Or install a single skill using its specific name in the command."
+  ],
+  "repo": "dwayne3677/fastapi-async-kit",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "yogurtharbour7092/mcp-claude-kit": {
+  "cat": "harness",
+  "kind": "coding agent skills",
+  "what": "Provides official-format agent skills for building Model Context Protocol servers, Claude Code subagents, and Cursor rules.",
+  "why": "Helps you configure and extend coding assistants like Claude Code, Cursor, and Codex with specialized development workflows.",
+  "level": "easy",
+  "start": "npx skills add yogurtharbour7092/mcp-claude-kit",
+  "caution": "",
+  "alts": [
+   "mattpocock/skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "Adds instructions and rules to your coding assistant [AI program that writes code] so it builds things correctly.",
+  "tags": [
+   "code",
+   "supercharge",
+   "connect"
+  ],
+  "useFor": [
+   "Build Model Context Protocol servers",
+   "Configure Cursor rules and subagents",
+   "Extend Claude Code capabilities"
+  ],
+  "steps": [
+   "Open your terminal application.",
+   "Run the installation command to fetch the skills.",
+   "Follow the interactive prompts to select the skills you want to add."
+  ],
+  "repo": "yogurtharbour7092/mcp-claude-kit",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "covehypervisor/playwright-testing-kit": {
+  "cat": "harness",
+  "kind": "Testing Agent Skills",
+  "what": "Quality engineering agent skills for Playwright E2E automation, Vitest unit testing, TDD workflows, debugging, and code reviews.",
+  "why": "Helps coding assistants write better, more reliable tests and catch bugs before merging code. Reach for this when you want your AI assistant to follow strict testing best practices.",
+  "level": "easy",
+  "start": "npx skills add covehypervisor/playwright-testing-kit",
+  "caution": "Requires the external skills command-line tool.",
+  "alts": [
+   "anthropics/claude-code",
+   "cline/cline",
+   "RooCodeInc/Roo-Code"
+  ],
+  "packages": [],
+  "plain": "Adds pre-made testing instructions to coding assistants so they write better browser and unit tests.",
+  "tags": [
+   "code"
+  ],
+  "useFor": [
+   "Write Playwright end-to-end tests",
+   "Run test-driven development workflows",
+   "Review code for bugs and security issues"
+  ],
+  "steps": [
+   "Open your terminal.",
+   "Run `npx skills add covehypervisor/playwright-testing-kit` to install all skills interactively."
+  ],
+  "repo": "covehypervisor/playwright-testing-kit",
+  "at": "2026-12-21",
+  "source": "trending"
  }
 }
