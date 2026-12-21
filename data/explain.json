@@ -32679,5 +32679,204 @@
   "repo": "covehypervisor/playwright-testing-kit",
   "at": "2026-12-21",
   "source": "trending"
+ },
+ "trailansible/rust-golang-kit": {
+  "cat": "harness",
+  "kind": "Systems Coding Skills",
+  "what": "Systems engineering Agent Skills for Rust, Go, Tokio, Tauri, and WebAssembly.",
+  "why": "Provides specialized patterns and rules to make coding assistants better at low-level systems programming and backend development.",
+  "level": "easy",
+  "start": "npx skills add trailansible/rust-golang-kit",
+  "caution": "",
+  "alts": [
+   "anthropics/claude-code",
+   "cursor/plugins"
+  ],
+  "packages": [],
+  "plain": "Adds specialized rules to your coding assistant so it writes better Rust, Go, and systems software.",
+  "tags": [
+   "supercharge",
+   "code"
+  ],
+  "useFor": [
+   "Build Rust and Go backends",
+   "Develop Tauri desktop apps",
+   "Write systems software with AI assistance"
+  ],
+  "steps": [
+   "Choose a specific skill or install all of them using the command line.",
+   "Run `npx skills add trailansible/rust-golang-kit` in your terminal.",
+   "Use your AI coding assistant, which will now follow the installed systems programming rules."
+  ],
+  "repo": "trailansible/rust-golang-kit",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "osprey-valley/typescript-nodejs-kit": {
+  "cat": "harness",
+  "kind": "coding agent skills",
+  "what": "A collection of rule sets and configuration guides that help coding assistants follow best practices for Node.js and TypeScript projects.",
+  "why": "It provides standardized rules to ensure your AI coding assistant writes code that follows specific patterns for tools like tRPC, Hono, NestJS, and Bun.",
+  "level": "setup",
+  "start": "npx skills add osprey-valley/typescript-nodejs-kit",
+  "caution": "",
+  "alts": [
+   "mattpocock/skills",
+   "cline/cline",
+   "anthropics/claude-code"
+  ],
+  "packages": [
+   "skills"
+  ],
+  "plain": "This tool adds helpful instructions to your coding assistant so it writes better, more consistent programming code.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Improve code quality using expert-written rules",
+   "Enforce standard architecture patterns in projects",
+   "Help AI assistants follow specific technical guidelines"
+  ],
+  "steps": [
+   "Make sure you have the skills tool installed",
+   "Run `npx skills add osprey-valley/typescript-nodejs-kit` in your project folder",
+   "Select the specific coding skills you want to add for your project"
+  ],
+  "repo": "osprey-valley/typescript-nodejs-kit",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "rupert863/security-auth-kit": {
+  "cat": "harness",
+  "kind": "Security & Auth Skills",
+  "what": "Adds security and authentication capabilities to AI coding assistants.",
+  "why": "Helps your coding assistant write secure code, configure authentication providers properly, and audit applications for vulnerabilities when you need reliable security patterns.",
+  "level": "easy",
+  "start": "npx skills add rupert863/security-auth-kit",
+  "caution": "",
+  "alts": [
+   "anthropics/claude-code",
+   "cursor/cursor",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "Adds security and login instructions to your AI coding helper so it writes safer code.",
+  "tags": [
+   "code",
+   "connect"
+  ],
+  "useFor": [
+   "Configure authentication with Better Auth or Clerk",
+   "Run security audits and check for vulnerabilities",
+   "Harden JWT sessions and implement OAuth"
+  ],
+  "steps": [
+   "Open your terminal application.",
+   "Run the installation command to add security skills to your AI assistant."
+  ],
+  "repo": "rupert863/security-auth-kit",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "fHudson68/astro-svelte-kit": {
+  "cat": "harness",
+  "kind": "web framework skills",
+  "what": "Modern web framework Agent Skills for Astro, Svelte, Vue, Nuxt, Angular, and more.",
+  "why": "Helps coding assistants understand modern frontend frameworks so they write accurate code instead of outdated patterns. Reach for it when building sites with newer framework versions.",
+  "level": "easy",
+  "start": "npx skills add fHudson68/astro-svelte-kit",
+  "caution": "",
+  "alts": [
+   "mattpocock/skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [
+   "skills"
+  ],
+  "plain": "Teaches your AI coding assistant [coding assistant: an AI tool that writes code for you] how to use modern web frameworks correctly.",
+  "tags": [
+   "code",
+   "apps",
+   "supercharge"
+  ],
+  "useFor": [
+   "Add modern Astro framework rules to your coding assistant",
+   "Teach your AI helper latest Svelte 5 syntax",
+   "Configure Nuxt and Vue guidelines for your workspace"
+  ],
+  "steps": [
+   "Open your terminal.",
+   "Run `npx skills add fHudson68/astro-svelte-kit` to install interactively."
+  ],
+  "repo": "fHudson68/astro-svelte-kit",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "teresamelendez/kling-ai-video-luma-dream-machine-kit": {
+  "cat": "harness",
+  "kind": "video and smart contract skills",
+  "what": "A collection of production engineering guides and workflow rules for AI coding assistants.",
+  "why": "Helps your AI coding helper write better code for video generation tools and smart contract development.",
+  "level": "easy",
+  "start": "npx skills add teresamelendez/kling-ai-video-luma-dream-machine-kit",
+  "caution": "",
+  "alts": [
+   "mattpocock/skills",
+   "alirezarezvani/claude-skills",
+   "google/skills"
+  ],
+  "packages": [],
+  "plain": "Add extra guides and rules to your AI helper so it better understands video tools and smart contracts.",
+  "tags": [
+   "code",
+   "media",
+   "supercharge"
+  ],
+  "useFor": [
+   "Generate video clips with AI models",
+   "Write and test smart contracts",
+   "Upgrade your coding assistant capabilities"
+  ],
+  "steps": [
+   "Open your terminal application.",
+   "Run the installation command to add all skills or a specific one using `npx skills add teresamelendez/kling-ai-video-luma-dream-machine-kit`."
+  ],
+  "repo": "teresamelendez/kling-ai-video-luma-dream-machine-kit",
+  "at": "2026-12-21",
+  "source": "trending"
+ },
+ "openidumber/tailwind-shadcn-kit": {
+  "cat": "harness",
+  "kind": "Tailwind UI Skills",
+  "what": "Curated agent skills for Tailwind CSS v4, shadcn/ui components, Radix primitives, and accessible UI architecture.",
+  "why": "Helps coding assistants write modern, accessible user interfaces using Tailwind v4 and component libraries without relying on generic default templates.",
+  "level": "easy",
+  "start": "npx skills add openidumber/tailwind-shadcn-kit",
+  "caution": "",
+  "alts": [
+   "anthropics/claude-code",
+   "RooCodeInc/Roo-Code",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "Adds reusable design rules to your coding assistant for building modern websites with Tailwind and component libraries.",
+  "tags": [
+   "code",
+   "apps",
+   "supercharge"
+  ],
+  "useFor": [
+   "Build user interfaces using Tailwind CSS v4",
+   "Generate accessible components with shadcn/ui and Radix",
+   "Audit and elevate visual hierarchy and design polish"
+  ],
+  "steps": [
+   "Open your terminal in your project folder.",
+   "Run `npx skills add openidumber/tailwind-shadcn-kit` to install the skills interactively."
+  ],
+  "repo": "openidumber/tailwind-shadcn-kit",
+  "at": "2026-12-21",
+  "source": "trending"
  }
 }
