@@ -33047,5 +33047,41 @@
   "repo": "nickhuuu/OfferBuddy",
   "at": "2026-12-22",
   "source": "trending"
+ },
+ "kalil0321/reverse-api-engineer": {
+  "cat": "coding",
+  "kind": "Website to API",
+  "what": "Turn any website into a clean, typed API client by capturing browser network traffic.",
+  "why": "It solves the tedious task of manually opening browser development tools and copying network requests when building scrapers or integrations.",
+  "level": "setup",
+  "start": "reverse-api-engineer",
+  "caution": "Requires Node.js and browser tooling, and relies on capturing web traffic which can break if target websites change their internal endpoints.",
+  "alts": [
+   "browser-use/browser-use",
+   "firecrawl/firecrawl",
+   "unclecode/crawl4ai"
+  ],
+  "packages": [
+   "reverse-api-engineer"
+  ],
+  "plain": "Turns any website into clean code that fetches its data automatically.",
+  "tags": [
+   "code",
+   "research",
+   "automate"
+  ],
+  "useFor": [
+   "Generate API clients from website network traffic",
+   "Automate data extraction from web pages",
+   "Build typed scrapers for web applications"
+  ],
+  "steps": [
+   "Install the tool using your terminal with `uv tool install reverse-api-engineer` or pip.",
+   "Run `reverse-api-engineer` to start the interactive tool.",
+   "Type your goal, such as fetching items from a careers page, and let the browser capture traffic."
+  ],
+  "repo": "kalil0321/reverse-api-engineer",
+  "at": "2026-12-22",
+  "source": "trending"
  }
 }

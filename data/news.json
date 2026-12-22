@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-22T12:03:08.991Z",
+ "updated": "2026-12-22T14:15:24.175Z",
  "items": [
+  {
+   "source": "DeepMind",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "date": "2026-12-22T14:02:46.000Z",
+   "summary": "Google DeepMind shared an early look at a built-in security oversight agent designed to monitor AI agent actions in real time.",
+   "tags": [
+    "agents",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw",
+   "viaBrowser": true
+  },
   {
    "source": "Hacker News",
    "title": "Ask HN: Where did you move to from Claude Code",
@@ -103,6 +118,21 @@
    "image": "https://blog.github.com/media/changelog/claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/header.png"
   },
   {
+   "source": "Latent Space",
+   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "date": "2026-12-21T19:58:55.000Z",
+   "summary": "Y Combinator partner Jared Friedman discusses how AI-native companies and coding tools are transforming early-stage startups.",
+   "tags": [
+    "business",
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/be02f778918c1aaeb6104245fa3fe6f5d5072a550091acfb0e964b18df8ee90f.png"
+  },
+  {
    "source": "Hacker News",
    "title": "Opus 5.6 and Sonnet 5.6",
    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
@@ -190,6 +220,20 @@
    "big": false,
    "ai": true,
    "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png"
+  },
+  {
+   "source": "Latent Space",
+   "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+   "url": "https://latent.space/p/yc-ai/",
+   "date": "2026-12-21T16:00:00.000Z",
+   "summary": "A podcast episode detailing Y Combinator's internal shift toward funding AI-native startups and coding tools.",
+   "tags": [
+    "business",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/yc-ai/d0d6ba213959f76ab3513db28f3d3e9cffea045636c5ada3e7ed6e86ff321598.png"
   },
   {
    "source": "Hacker News",
@@ -758,6 +802,20 @@
   },
   {
    "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+   "date": "2026-12-18",
+   "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+   "summary": "Salesforce's Chief Trust Officer discusses why security safeguards must be built directly into AI architecture.",
+   "tags": [
+    "safety",
+    "business"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture/opengraph-image/og"
+  },
+  {
+   "source": "Anthropic",
    "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
    "date": "2026-12-18",
    "title": "Seven security projects for defenders to start now",
@@ -896,6 +954,19 @@
    "big": false,
    "ai": true,
    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
+  },
+  {
+   "source": "Google",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "date": "2026-12-17T17:00:00.000Z",
+   "summary": "The Google Finance app is now available on iOS, featuring real-time market data and built-in AI insights.",
+   "tags": [
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784x1566_1.max-1440x810.png"
   },
   {
    "source": "OpenAI",
@@ -2177,81 +2248,6 @@
    "big": false,
    "ai": true,
    "image": "https://blog.github.com/changelog-social/improvements.jpg"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-   "date": "2026-12-11T23:52:35.000Z",
-   "summary": "A new Datasette plugin update enables Datasette Agent to automatically write and validate GraphQL queries over SQLite databases.",
-   "tags": [
-    "agents",
-    "skills",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Codex CLI rust-v0.177.3",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
-   "date": "2026-12-11T23:26:08Z",
-   "summary": "OpenAI published an update to the Codex command-line interface with the release of rust-v0.177.3.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/1904f7feca43ff16f5fd930d1a49428fe6db89d96f453187fd297b2cf1dbcaeb/openai/codex/releases/tag/rust-v0.177.3"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "GPT-6.3 Astra",
-   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-   "date": "2026-12-11T22:30:41.000Z",
-   "discuss": "https://news.ycombinator.com/item?id=50857431",
-   "summary": "OpenAI launched GPT-6.3 Astra, a new flagship model delivering strong terminal and coding performance at significantly lower operating costs.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
-   "viaBrowser": true
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-graphql 3.2a0",
-   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-   "date": "2026-12-11T21:16:05.000Z",
-   "summary": "The datasette-graphql 3.2a0 release adds agent tools so users of Datasette Agent can compose and execute GraphQL queries interactively.",
-   "tags": [
-    "agents",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "Hacker News",
-   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "date": "2026-12-11T21:12:51Z",
-   "discuss": "https://news.ycombinator.com/item?id=50859326",
-   "summary": "Independent benchmarks showed GPT-6.3 Astra performing near Claude Fable 5.2 while cutting task inference costs by approximately seventy-five percent.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format"
   }
  ]
 }
