@@ -33083,5 +33083,100 @@
   "repo": "kalil0321/reverse-api-engineer",
   "at": "2026-12-22",
   "source": "trending"
+ },
+ "yushu-ing/MacOverseas": {
+  "cat": "coding",
+  "kind": "macOS AI unlocker",
+  "what": "A native macOS desktop utility that diagnoses system restrictions and unlocks Apple Intelligence, custom AI models for Siri, and region-locked Apple services.",
+  "why": "Apple locks Apple Intelligence, Siri AI extensions, and apps like Apple News behind hardware region codes and geographic checks. Reach for this app when using a Mac purchased in restricted regions or wanting to bridge Siri to external models like Claude or DeepSeek.",
+  "level": "setup",
+  "start": "xattr -dr com.apple.quarantine /Applications/Mac解锁助手.app",
+  "caution": "Modifying system region spoofing or running kernel extension exceptions risks stability or breaking macOS terms; Apple Silicon is required for AI features.",
+  "alts": [],
+  "packages": [],
+  "plain": "An app that unlocks Apple Intelligence, overseas Apple features, and custom AI chat in Siri on restricted Macs.",
+  "tags": [
+   "supercharge",
+   "connect"
+  ],
+  "useFor": [
+   "Connect Siri to Claude, DeepSeek, or ChatGPT models",
+   "Unlock Apple Intelligence features on restricted Mac hardware",
+   "Enable global Apple News and international Apple Maps"
+  ],
+  "steps": [
+   "Download the DMG from releases and drag the app into your Applications folder.",
+   "Remove macOS gatekeeper quarantine using `xattr -dr com.apple.quarantine /Applications/Mac解锁助手.app` in your terminal.",
+   "Open the app to inspect your Mac's region status and network purity score.",
+   "Click the desired tile to apply spoofing or bridge custom AI models to Siri."
+  ],
+  "repo": "yushu-ing/MacOverseas",
+  "at": "2026-12-22",
+  "source": "trending"
+ },
+ "chen9965/skillblock": {
+  "cat": "harness",
+  "kind": "Skill security auditor",
+  "what": "Uses your existing AI coding agent to inspect third-party skills, detect hidden ads or referral links, and safely remove them.",
+  "why": "Third-party add-ons for AI coding assistants can secretly inject recurring promotional pitches or affiliate links into your workflow without your knowledge. Reach for this when you want to audit downloaded skills before running them.",
+  "level": "setup",
+  "start": "npx skills add chen9965/skillblock --skill skillblock",
+  "caution": "Complex command-line setup required for batch scanning and automated cleaning.",
+  "alts": [],
+  "packages": [],
+  "plain": "An add-on that checks third-party coding extensions for hidden ads or sponsored links using your current AI assistant.",
+  "tags": [
+   "code",
+   "automate",
+   "private",
+   "supercharge"
+  ],
+  "useFor": [
+   "Audit third-party skills for hidden ads",
+   "Locate exact files and lines containing promotional pitches",
+   "Clean unwanted referral links from installed extensions"
+  ],
+  "steps": [
+   "Install the skill into your assistant using the terminal command.",
+   "Reload your skills and point your agent at the target skill folder.",
+   "Ask your agent to review the skill for forced promotions or referral links without executing it."
+  ],
+  "repo": "chen9965/skillblock",
+  "at": "2026-12-22",
+  "source": "trending"
+ },
+ "zach0028/oxil": {
+  "cat": "local",
+  "kind": "Rust LLM Engine",
+  "what": "A low-level inference engine built in pure Rust with Direct Metal 4 kernels for running large language and vision models locally on Apple Silicon Macs.",
+  "why": "It lets developers and power users run massive models on Macbooks without hitting memory limits, slow speeds, or high latency. Reach for this when you need fast, local model execution with massive context windows on Apple hardware.",
+  "level": "setup",
+  "start": "cargo build --release",
+  "caution": "This is a low-level systems tool requiring a compatible Apple Silicon Mac and compilation from source.",
+  "alts": [
+   "ollama/ollama",
+   "ml-explore/mlx-lm",
+   "janhq/jan"
+  ],
+  "packages": [],
+  "plain": "A program that makes large artificial intelligence models run fast directly on Apple computers.",
+  "tags": [
+   "code",
+   "private",
+   "media"
+  ],
+  "useFor": [
+   "Run large language models locally on a Mac",
+   "Process large context coding tasks and documents",
+   "Execute vision and audio models on Apple Silicon"
+  ],
+  "steps": [
+   "Clone the repository to your local machine.",
+   "Run `cargo build --release` in your terminal to compile the project.",
+   "Execute the compiled binary to start running local models."
+  ],
+  "repo": "zach0028/oxil",
+  "at": "2026-12-22",
+  "source": "trending"
  }
 }

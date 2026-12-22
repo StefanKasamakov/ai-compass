@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-22T14:15:24.175Z",
+ "updated": "2026-12-22T23:14:43.136Z",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "date": "2026-12-22T19:47:35Z",
+   "discuss": "https://news.ycombinator.com/item?id=51012173",
+   "summary": "Developers analyzed benchmarks showing that Google's latest Gemini model updates have caught up to rival frontier systems.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg"
+  },
+  {
+   "source": "OpenAI",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "date": "2026-12-22T19:00:00.000Z",
+   "summary": "OpenAI updated ChatGPT for Financial Services with its new GPT-6.3 Astra model, adding specialized financial reasoning and screening tools.",
+   "tags": [
+    "product",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Claude Code v2.1.356",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+   "date": "2026-12-22T18:45:18Z",
+   "summary": "Anthropic published version 2.1.356 of Claude Code, delivering maintenance updates and stability fixes to its command-line coding agent.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/78e7bdda77eb153b01add59fc9c46f19e72a8709cc8c125dfab5bf115fb76703/anthropics/claude-code/releases/tag/v2.1.356"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "date": "2026-12-22T18:13:58Z",
+   "discuss": "https://news.ycombinator.com/item?id=51010756",
+   "summary": "Software professionals debated organizational policies and privacy restrictions around using Anthropic's Claude models at work.",
+   "tags": [
+    "business",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://news.ycombinator.com/y18.svg",
+   "viaBrowser": true
+  },
+  {
+   "source": "Hacker News",
+   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "date": "2026-12-22T17:56:45Z",
+   "discuss": "https://news.ycombinator.com/item?id=51010508",
+   "summary": "A developer discussion analyzed Rattle, Anthropic's new programming language, and its composition relative to existing open-source codebases.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://www.garygitton.com/assets/card_rattle_audit_og.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "date": "2026-12-22T17:21:32Z",
+   "discuss": "https://news.ycombinator.com/item?id=51009951",
+   "summary": "Developers highlighted that Claude Opus 5.6 enables data retention by default, raising privacy and enterprise data management concerns.",
+   "tags": [
+    "safety",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop"
+  },
   {
    "source": "DeepMind",
    "title": "Bringing real-time security oversight to AI agents",
@@ -14,6 +102,22 @@
    "big": false,
    "ai": true,
    "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw",
+   "viaBrowser": true
+  },
+  {
+   "source": "Hacker News",
+   "title": "Astra refuses to write code",
+   "url": "https://news.ycombinator.com/item?id=51004152",
+   "date": "2026-12-22T09:46:26Z",
+   "discuss": "https://news.ycombinator.com/item?id=51004152",
+   "summary": "Developers reported frequent refusal behaviors in OpenAI's new Astra model when prompted to write and debug code.",
+   "tags": [
+    "models",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://news.ycombinator.com/y18.svg",
    "viaBrowser": true
   },
   {
@@ -2145,109 +2249,6 @@
    "big": false,
    "ai": true,
    "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-auth-atproto 0.1",
-   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-   "date": "2026-12-12T23:35:39.000Z",
-   "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kic",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "audience": "dev",
-   "image": "",
-   "viaBrowser": true
-  },
-  {
-   "source": "GitHub release",
-   "title": "Codex CLI rust-v0.177.4",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-   "date": "2026-12-12T21:59:07Z",
-   "summary": "Codex CLI released version rust-v0.177.4 with maintenance updates and improvements. Users relying on OpenAI Codex for command-line code workflows should update to get the latest fixes.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/b753ae3d75e87a0e5d7840cbed97391ae54ce023a3799c38e3af1615e1ab4921/openai/codex/releases/tag/rust-v0.177.4"
-  },
-  {
-   "source": "GitHub",
-   "title": "Decision models in GitHub Copilot",
-   "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-   "date": "2026-12-12T20:14:56.000Z",
-   "summary": "GitHub launched a public preview of decision models across the Copilot SDK and client apps. This lets developers build custom, intelligent branching logic and routing directly into Copilot extensions.",
-   "tags": [
-    "coding",
-    "agents",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://blog.github.com/changelog-social/new-releases.jpg"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Show HN: No Slop UI",
-   "url": "https://no-slop-ui.dev/",
-   "date": "2026-12-12T12:34:40Z",
-   "discuss": "https://news.ycombinator.com/item?id=50865101",
-   "summary": "A developer launched No Slop UI, a web component toolkit tailored to help developers avoid generic AI-generated design patterns in frontend projects.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://no-slop-ui.dev/comparison.png?v=5"
-  },
-  {
-   "source": "Latent Space",
-   "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-   "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-   "date": "2026-12-12T01:57:00.000Z",
-   "summary": "A report outlines proposed TRACE Act provisions that would set distinct legal requirements for hosting versus downloading open-weight model weights. Anyone relying on open models should track this, as it may affect open model availability and compliance.",
-   "tags": [
-    "models",
-    "safety",
-    "business"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://latent.space/og/card/post/ainews-template-substack-style-02ee96225573512b/4be979b83a4bb33ce0fb0b38e98322574dd889644aef5b621cca163aea089d4e.png"
-  },
-  {
-   "source": "GitHub",
-   "title": "GPT-6.3 Astra in GitHub Copilot",
-   "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-   "date": "2026-12-12T00:36:06.000Z",
-   "summary": "GitHub integrated OpenAI's GPT-6.3 Astra into GitHub Copilot, giving developers access to a more capable model for multi-step agentic coding.",
-   "tags": [
-    "coding",
-    "models",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://blog.github.com/media/changelog/gpt-6-3-astra-in-github-copilot/header.png"
-  },
-  {
-   "source": "GitHub",
-   "title": "Improvements to GitHub Copilot usage reporting",
-   "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
-   "date": "2026-12-12T00:11:13.000Z",
-   "summary": "GitHub fixed Copilot usage tracking to separate code reviews from cloud agent sessions, preventing inaccurate billing and usage counts.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://blog.github.com/changelog-social/improvements.jpg"
   }
  ]
 }
