@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "providers": {
   "anthropic": {
    "name": "Anthropic",
@@ -37,25 +37,25 @@
   {
    "id": "opus",
    "p": "anthropic",
-   "name": "Claude Opus 5.5",
+   "name": "Claude Opus 5.6",
    "tier": "Default",
    "best": "Anthropic's recommended default. Coding (it powers Claude Code), long tasks, documents.",
    "in": 4,
    "out": 20,
    "ctx": "1M",
-   "released": "2026-09-22"
+   "released": "2026-12-21"
   },
   {
    "id": "sonnet",
    "p": "anthropic",
-   "name": "Claude Sonnet 5.5",
+   "name": "Claude Sonnet 5.6",
    "tier": "Balanced",
    "best": "Fast and smart: writing, bug fixes, polished docs, slides and spreadsheets, high-volume apps.",
    "in": 2,
    "out": 10,
    "ctx": "1M",
-   "released": "2026-09-28",
-   "note": "New 28 Sep: 30% faster than Sonnet 5, same price."
+   "released": "2026-12-21",
+   "note": "Latest Sonnet release."
   },
   {
    "id": "haiku",
@@ -246,7 +246,9 @@
    "best": "Full songs with verse/chorus structure.",
    "price": "API",
    "ctx": "1M",
-   "released": "2026-12-15"
+   "released": "2026-12-15",
+   "in": 0,
+   "out": 0
   },
   {
    "id": "qwen",
@@ -280,7 +282,7 @@
    "tier": "Open",
    "best": "Near-frontier quality you can download. Even the newer V4.1 Flash (about 763B parameters) needs a server with several graphics cards.",
    "in": 0.03,
-   "out": 0.6,
+   "out": 0.46,
    "price": "free*",
    "ctx": "1M",
    "released": "2026-12-14"
