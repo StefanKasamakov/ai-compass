@@ -32878,5 +32878,174 @@
   "repo": "openidumber/tailwind-shadcn-kit",
   "at": "2026-12-21",
   "source": "trending"
+ },
+ "Jakubantalik/transitions.dev": {
+  "cat": "harness",
+  "kind": "UI motion skill",
+  "what": "A library of crafted CSS transitions and an agent skill that applies smooth motion effects directly inside your coding workflow.",
+  "why": "Helps developers and AI coding assistants add professional UI animations without writing complex CSS from scratch. Reach for it when you want your web app components to have polished open, close, and transition effects.",
+  "level": "easy",
+  "start": "npx skills add Jakubantalik/transitions.dev",
+  "caution": "Some advanced transitions require a passwordless browser sign-in.",
+  "alts": [],
+  "packages": [
+   "transitions-dev",
+   "transitions-refine"
+  ],
+  "plain": "A collection of ready-to-use animations and an add-on for AI coding tools that adds smooth motion to websites.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Add animated transitions to web elements",
+   "Apply UI motion using AI coding assistants",
+   "Preview CSS animation snippets on your site"
+  ],
+  "steps": [
+   "Install the skill into your AI coding tool using `npx skills add Jakubantalik/transitions.dev`.",
+   "Ask your coding assistant to apply a transition from the library to your components.",
+   "Alternatively, pull individual CSS snippets into your project using the command line."
+  ],
+  "repo": "Jakubantalik/transitions.dev",
+  "at": "2026-12-22",
+  "source": "trending"
+ },
+ "NVIDIA/NOCA": {
+  "cat": "coding",
+  "kind": "Nvidia desktop agent",
+  "what": "NVIDIA Open Computer Agent (NOCA) is a computer-use agent and command-line toolkit for running tasks across desktops, browsers, and terminal workflows on isolated machines.",
+  "why": "It helps researchers and developers safely test AI computer-use agents by isolating the target machine from the agent sandbox and enforcing runtime controls.",
+  "level": "setup",
+  "start": "noca quickstart",
+  "caution": "Requires external AI service API keys and isolated virtual machines or test environments to prevent unwanted actions on your main operating system.",
+  "alts": [
+   "OpenHands/OpenHands",
+   "browser-use/browser-use",
+   "Skyvern-AI/skyvern"
+  ],
+  "packages": [],
+  "plain": "An AI assistant that controls computer screens, browsers, and terminals to complete tasks automatically.",
+  "tags": [
+   "automate",
+   "code",
+   "research"
+  ],
+  "useFor": [
+   "Run automated desktop and browser workflows",
+   "Test computer-use agents in isolated environments",
+   "Monitor agent actions and audit security controls"
+  ],
+  "steps": [
+   "Install the NOCA command-line tool on your machine.",
+   "Configure your target virtual machine or remote connection.",
+   "Set up your preferred AI model provider credentials.",
+   "Run a task or experiment from your terminal using `noca`."
+  ],
+  "repo": "NVIDIA/NOCA",
+  "at": "2026-12-22",
+  "source": "trending"
+ },
+ "day50-dev/unrefuse": {
+  "cat": "harness",
+  "kind": "refusal fallback plugin",
+  "what": "A plugin for Claude Code, pi, and OpenCode that spots AI refusals and automatically retries the turn with a different model.",
+  "why": "Solves interrupted workflows when strict safety filters decline harmless programming tasks, instantly offering alternative providers like DeepSeek or OpenAI.",
+  "level": "setup",
+  "start": "claude plugin install unrefuse --marketplace day50-dev/unrefuse",
+  "caution": "Uses a non-commercial license (MITNC-1.0), which restricts commercial use, and sending rejected queries across third-party providers sends your prompt data to another company.",
+  "alts": [
+   "musistudio/claude-code-router",
+   "anomalyco/opencode",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "Switches your coding assistant to a different AI model whenever your current one refuses to answer.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Bypass false safety refusals in your coding assistant",
+   "Rerun blocked turns across alternative models like DeepSeek",
+   "Automate fallback provider switching when working on sensitive code"
+  ],
+  "steps": [
+   "Install the plugin using `claude plugin install unrefuse --marketplace day50-dev/unrefuse` or the pi and OpenCode equivalents.",
+   "Add fallback keys to your environment, such as `OPENROUTER_API_KEY` or `DEEPSEEK_API_KEY`.",
+   "Choose a new model from the prompt when a refusal occurs, or set autopilot mode to switch automatically."
+  ],
+  "repo": "day50-dev/unrefuse",
+  "at": "2026-12-22",
+  "source": "trending"
+ },
+ "loperdev/wingsuit": {
+  "cat": "coding",
+  "kind": "Mac voice agent",
+  "what": "An open-source AI agent that controls your Mac when you speak out loud.",
+  "why": "Automates desktop tasks and app navigation using voice commands, letting you choose your own AI provider or run locally.",
+  "level": "easy",
+  "start": "open build/Wingsuit.app",
+  "caution": "Requires macOS 26 or later and Apple silicon.",
+  "alts": [
+   "browser-use/browser-use",
+   "OpenHands/OpenHands",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "Control your Mac apps, windows, and browser using only your voice.",
+  "tags": [
+   "automate",
+   "private",
+   "code"
+  ],
+  "useFor": [
+   "Control Mac apps and windows with your voice",
+   "Automate tasks like sorting files and drafting emails",
+   "Build Keynote presentations and spreadsheets by speaking"
+  ],
+  "steps": [
+   "Download the Wingsuit app and drag it into your Applications folder.",
+   "Hold Control, Option, and Spacebar, then talk to give a command.",
+   "Press the escape key twice to stop the agent at any time."
+  ],
+  "repo": "loperdev/wingsuit",
+  "at": "2026-12-22",
+  "source": "trending"
+ },
+ "nickhuuu/OfferBuddy": {
+  "cat": "coding",
+  "kind": "AI interview coach",
+  "what": "An AI technical interview coach that provides resume-driven practice, live coding judgment, and session reviews.",
+  "why": "Helps job seekers prepare for technical interviews with realistic multi-agent simulations and personalized feedback. Reach for this when you want to practice mock interviews tailored to your own resume and target roles.",
+  "level": "setup",
+  "start": "git clone https://github.com/nickhuuu/OfferBuddy.git && cd OfferBuddy && ./deploy/start-local.sh",
+  "caution": "Requires Docker and a personal AI provider API key. Depending on usage volume, external model API calls will incur costs.",
+  "alts": [
+   "OpenHands/OpenHands",
+   "Aider-AI/aider",
+   "continuedev/continue"
+  ],
+  "packages": [],
+  "plain": "An AI coach that runs mock technical interviews based on your resume, tests your code, and reviews your past interviews.",
+  "tags": [
+   "code",
+   "knowledge",
+   "research"
+  ],
+  "useFor": [
+   "Practice mock technical interviews with a multi-agent AI interviewer",
+   "Run and judge live coding problems in multiple programming languages",
+   "Review interview recordings and generate structured performance reports"
+  ],
+  "steps": [
+   "Clone the repository to your computer using git clone",
+   "Ensure Docker Desktop or Docker Engine is installed and running",
+   "Execute the startup script in your terminal to launch the containers",
+   "Open the local URL in your browser, configure your API key, and upload your resume"
+  ],
+  "repo": "nickhuuu/OfferBuddy",
+  "at": "2026-12-22",
+  "source": "trending"
  }
 }
