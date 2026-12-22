@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-21T16:47:08.953Z",
+ "updated": "2026-12-22T00:45:03.351Z",
  "items": [
+  {
+   "source": "Simon Willison",
+   "title": "Quoting Artificial Analysis",
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "date": "2026-12-21T23:59:32.000Z",
+   "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the top rank on the Artificial Analysis Intelligence Index.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Simon Willison",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "date": "2026-12-21T23:47:39.000Z",
+   "summary": "Anthropic launched its next-generation Claude 5.6 Sonnet and Opus models at current pricing alongside temporary 2x usage limits.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg"
+  },
+  {
+   "source": "GitHub",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "date": "2026-12-21T22:00:36.000Z",
+   "summary": "GitHub made Anthropic's new Claude Opus 5.6 and Claude Sonnet 5.6 models generally available inside GitHub Copilot.",
+   "tags": [
+    "models",
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://blog.github.com/media/changelog/claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/header.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21T19:36:02Z",
+   "discuss": "https://news.ycombinator.com/item?id=50995718",
+   "summary": "Anthropic officially released Claude Opus 5.6 and Sonnet 5.6 with major improvements in reasoning and coding benchmarks.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Claude Code v2.1.354",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+   "date": "2026-12-21T19:35:06Z",
+   "summary": "Anthropic updated Claude Code to version 2.1.354, improving its command-line coding agent tool.",
+   "tags": [
+    "coding",
+    "agents",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/3e912f568b265017679c533690e75d662f7cf6592be057e764b48e194780ea7c/anthropics/claude-code/releases/tag/v2.1.354"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+   "date": "2026-12-21T19:20:53Z",
+   "discuss": "https://news.ycombinator.com/item?id=50995436",
+   "summary": "Anthropic published the detailed System Card for Claude Opus 5.6 and Claude Sonnet 5.6 covering evaluations, alignment data, and safety interventions.",
+   "tags": [
+    "models",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "date": "2026-12-21T18:12:39.000Z",
+   "summary": "Hugging Face released DFlash2 speculative decoding drafters to accelerate LFM3 model inference on consumer hardware by up to 4.5x.",
+   "tags": [
+    "models",
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif"
+  },
+  {
+   "source": "Hacker News",
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "date": "2026-12-21T15:50:02Z",
+   "discuss": "https://news.ycombinator.com/item?id=50992330",
+   "summary": "Researchers uncovered over 4,000 compromised AI agent skills on skills.sh carrying Windows infostealer malware, highlighting risks in unvetted agent tools.",
+   "tags": [
+    "skills",
+    "agents",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/thumbnail.png",
+   "viaBrowser": true
+  },
   {
    "source": "GitHub",
    "title": "GPT-Ada is now in private preview for GitHub Copilot",
@@ -66,6 +185,62 @@
    "big": false,
    "ai": true,
    "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "date": "2026-12-21T00:00:00.000Z",
+   "summary": "OpenAI introduced GPT-6.2 Cyber, a model specialized in binary reverse engineering and vulnerability research.",
+   "tags": [
+    "models",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "date": "2026-12-21T00:00:00.000Z",
+   "title": "Updating Claude’s constitution",
+   "summary": "Anthropic updated Claude's constitution, adjusting the guiding behavioral principles used during safety and alignment training.",
+   "tags": [
+    "models",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "date": "2026-12-21T00:00:00.000Z",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "summary": "Anthropic published findings from a 14-day study testing artificial rate limits on autonomous model self-improvement research.",
+   "tags": [
+    "safety",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg"
+  },
+  {
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/claude-3d-builds",
+   "date": "2026-12-21",
+   "title": "Turn ideas into physical objects with Claude 3D Builds",
+   "summary": "Anthropic launched Claude 3D Builds in beta, allowing users to generate 3D models directly from prompt descriptions.",
+   "tags": [
+    "models",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://claude.com/resources/articles/claude-3d-builds/opengraph-image/og"
   },
   {
    "source": "Hacker News",
@@ -2076,177 +2251,6 @@
    "big": false,
    "ai": true,
    "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
-   "date": "2026-12-11",
-   "title": "Giving defenders the advantage in the AI transition",
-   "summary": "Anthropic published cybersecurity guidance outlining how security teams can use AI defenders to combat automated threat actors.",
-   "tags": [
-    "safety",
-    "business"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://assets.claude.com/82dd60222408c011206142a9cde8015608e4407e.png?w=2400&h=1260&fit=crop"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Claude Code v2.1.345",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-   "date": "2026-12-10T22:04:55Z",
-   "summary": "Anthropic shipped Claude Code version 2.1.345, releasing bug fixes and enhancements for its terminal-based coding assistant. Developers using Claude directly in their terminal workflows should update to get the latest reliability fixes.",
-   "tags": [
-    "coding",
-    "agents",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/61b661deb21d1d84f7fe9e4c13c53250ac7c048cd65aaa2e0338387530c5fce7/anthropics/claude-code/releases/tag/v2.1.345"
-  },
-  {
-   "source": "Latent Space",
-   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-   "url": "https://latent.space/p/lovable/",
-   "date": "2026-12-10T21:51:50.000Z",
-   "summary": "Lovable's engineering team discussed the architecture behind its full-stack AI coding platform, focusing on agent compilation loops. It provides useful context on how modern automated coding tools handle multi-agent software generation.",
-   "tags": [
-    "coding",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://latent.space/og/card/post/lovable/c2d86f53a41b83e268ed7f6bd56fec95aee0200c46138a7826cbb45eda2a515c.png"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Visualizing code helps a lot",
-   "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-   "date": "2026-12-10T20:24:57Z",
-   "discuss": "https://news.ycombinator.com/item?id=50843876",
-   "summary": "A discussion highlighted how visual representations of code assist developers with comprehension and debugging.",
-   "tags": [
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg"
-  },
-  {
-   "source": "GitHub release",
-   "title": "Codex CLI rust-v0.176.0",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
-   "date": "2026-12-10T19:52:23Z",
-   "summary": "OpenAI released version 0.176.0 of its Codex CLI terminal client. Developers using Codex for local terminal coding should update to access recent bug fixes and tooling improvements.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://opengraph.githubassets.com/f4122daa1b730ad47155c19edb05a844a447d841388ac4e94352612aa34defee/openai/codex/releases/tag/rust-v0.176.0"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "The Open Data Behind Nemotron Models",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "date": "2026-12-10T19:15:09.000Z",
-   "summary": "Hugging Face released information on the open training datasets behind Nvidia's Nemotron models. This transparency helps developers evaluate dataset quality and provenance when choosing models.",
-   "tags": [
-    "models",
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png"
-  },
-  {
-   "source": "GitHub",
-   "title": "Issue artifacts are now generally available",
-   "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
-   "date": "2026-12-10T18:37:50.000Z",
-   "summary": "GitHub made Issue Artifacts generally available, providing a designated place to store AI agent plans and outputs. This helps teams inspect and manage work produced by autonomous coding agents.",
-   "tags": [
-    "coding",
-    "agents",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://blog.github.com/media/changelog/issue-artifacts-ga/hero.png"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini Transcribe 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "date": "2026-12-10T17:17:34Z",
-   "discuss": "https://news.ycombinator.com/item?id=50841026",
-   "summary": "Google introduced Gemini Transcribe 1, a specialized model dedicated to audio speech-to-text. It offers developers a new dedicated voice transcription option within the Gemini model family.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Accurate, robust transcription for real-world audio",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "date": "2026-12-10T17:06:40.000Z",
-   "summary": "DeepMind detailed new speech recognition research aimed at improving transcription accuracy in noisy environments. Users can expect these improvements to flow into Google transcription products.",
-   "tags": [
-    "models",
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
-  },
-  {
-   "source": "Google",
-   "title": "New updates to SynthID Detector",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "date": "2026-12-10T17:00:00.000Z",
-   "summary": "Google updated SynthID Detector to support C2PA Content Credentials and launched the Verify AI API. This gives developers tools to detect and verify AI-generated media.",
-   "tags": [
-    "safety",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png"
-  },
-  {
-   "source": "Google",
-   "title": "Playground is expanding to more countries and languages around the world.",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "date": "2026-12-10T17:00:00.000Z",
-   "summary": "Google expanded its no-code game creation tool Playground to more than 30 new countries and 40 languages. It lets users create and share browser games without programming experience.",
-   "tags": [
-    "product",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-1440x810.png"
-  },
-  {
-   "source": "Google",
-   "title": "Search Live adds new visual responses for your voice conversations.",
-   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "date": "2026-12-10T17:00:00.000Z",
-   "summary": "Google Search Live added visual response capabilities during voice conversations. Users can now see relevant imagery and visual context while speaking to Search.",
-   "tags": [
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png"
   }
  ]
 }
