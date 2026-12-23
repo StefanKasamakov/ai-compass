@@ -33309,5 +33309,106 @@
   "repo": "e2sy/arcode-opensource",
   "at": "2026-12-23",
   "source": "trending"
+ },
+ "mr-karan/paraph": {
+  "cat": "builders",
+  "kind": "Collaborative document workspace",
+  "what": "A self-hosted collaborative Markdown document workspace with real-time co-editing, track changes, and built-in AI agent integration.",
+  "why": "It brings Google Docs-style suggestions, approvals, and margin comments to Markdown files. Reach for it when your team needs a private workspace where humans and AI tools can co-author documentation safely without AI having full editing privileges.",
+  "level": "setup",
+  "start": "`docker compose --env-file deploy/.env -f deploy/docker-compose.sqlite.yml up -d`",
+  "caution": "",
+  "alts": [
+   "LibreChat-AI/LibreChat",
+   "open-webui/open-webui",
+   "Mintplex-Labs/anything-llm"
+  ],
+  "packages": [],
+  "plain": "A private website where your team and AI tools can write, review, and comment on documents together.",
+  "tags": [
+   "docs",
+   "connect",
+   "knowledge"
+  ],
+  "useFor": [
+   "Co-edit Markdown documents in real time with tracked suggestions",
+   "Grant AI assistants suggestion-only access to propose edits safely",
+   "Track document revisions and outdated approvals across team updates"
+  ],
+  "steps": [
+   "Clone the repository and set your website address and admin password in deploy/.env",
+   "Run `docker compose --env-file deploy/.env -f deploy/docker-compose.sqlite.yml up -d` to launch",
+   "Access the web app at localhost:8080 or connect your AI client using your server address"
+  ],
+  "repo": "mr-karan/paraph",
+  "at": "2026-12-23",
+  "source": "trending"
+ },
+ "flufy3d/MemKernel": {
+  "cat": "memory",
+  "kind": "C++ agent memory kernel",
+  "what": "A fast C++ memory kernel for AI agents that keeps long-term context in a fixed-size byte store to reduce token costs.",
+  "why": "Long chat histories consume massive token budgets and blur exact facts during summarization. Reach for MemKernel to give AI agents persistent memory while dramatically lowering input token costs.",
+  "level": "dev",
+  "start": "",
+  "caution": "Requires running separate embedding and reranker models alongside the memory engine, using around 1.71 GB of graphics card memory.",
+  "alts": [
+   "mem0ai/mem0",
+   "letta-ai/letta",
+   "getzep/graphiti"
+  ],
+  "packages": [],
+  "plain": "Gives AI assistants a fixed memory store so they remember past chats without reading long histories every time.",
+  "tags": [
+   "save",
+   "knowledge",
+   "supercharge"
+  ],
+  "useFor": [
+   "Store long-term AI agent memories in a compact layout",
+   "Cut input text costs during long chat and coding sessions",
+   "Prevent tool outputs from overwriting important user rules"
+  ],
+  "steps": [
+   "Embed the native C++ library memkernel into your agent framework",
+   "Connect your preferred model provider such as DeepSeek or llama.cpp",
+   "Configure a fixed memory store budget from 32 KB to 4 MB"
+  ],
+  "repo": "flufy3d/MemKernel",
+  "at": "2026-12-23",
+  "source": "trending"
+ },
+ "quanliew28/baremetal.llm": {
+  "cat": "local",
+  "kind": "Bare-metal AI kernel",
+  "what": "A Rust kernel that boots hardware directly into an AI language model without an operating system.",
+  "why": "It removes operating system overhead to test minimalist AI execution directly on mobile chips. Reach for it when exploring lightweight on-device model execution on ARM64 hardware or in QEMU.",
+  "level": "setup",
+  "start": "git clone https://github.com/quanliew28/baremetal.llm && cd baremetal.llm",
+  "caution": "This is an early alpha project that supports bare-metal booting on only one specific phone model (Xiaomi POCO F3).",
+  "alts": [
+   "ggml-org/llama.cpp",
+   "ollama/ollama"
+  ],
+  "packages": [],
+  "plain": "A system that lets a device run text AI directly on its hardware without an operating system.",
+  "tags": [
+   "private",
+   "research",
+   "code"
+  ],
+  "useFor": [
+   "Run AI directly on phone hardware",
+   "Emulate bare-metal AI in QEMU",
+   "Benchmark AI without operating system overhead"
+  ],
+  "steps": [
+   "Clone the project using `git clone https://github.com/quanliew28/baremetal.llm && cd baremetal.llm`.",
+   "Fetch and prepare models by running `tools/models/fetch.sh`.",
+   "Boot the kernel inside an emulator with `tools/qemu-infer.sh`."
+  ],
+  "repo": "quanliew28/baremetal.llm",
+  "at": "2026-12-23",
+  "source": "trending"
  }
 }

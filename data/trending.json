@@ -1,66 +1,54 @@
 {
- "updated": "2026-12-23T06:11:15.870Z",
+ "updated": "2026-12-23T13:58:09.266Z",
  "items": [
   {
-   "repo": "hridaya423/kelvin",
-   "stars": 915,
-   "desc": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
-   "created": "2026-12-03T19:02:01Z",
+   "repo": "mr-karan/paraph",
+   "stars": 130,
+   "desc": "Google Docs-style collaboration for Markdown, self-hosted. Real-time co-editing, comments, suggest mode and approvals, with MCP for AI agents. One Rust binary.",
+   "created": "2026-12-01T14:37:32Z",
    "topics": [
     "ai-agents",
-    "autorouter",
-    "claude-code",
-    "eda"
+    "axum",
+    "collaborative-editing",
+    "crdt"
    ],
    "lang": "Rust",
    "sources": [
-    "new on GitHub"
-   ]
+    "Show HN"
+   ],
+   "hn": {
+    "points": 64,
+    "url": "https://news.ycombinator.com/item?id=51010129"
+   }
   },
   {
-   "repo": "Eas00000n/persona-loop",
-   "stars": 194,
-   "desc": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
-   "created": "2026-12-06T09:39:11Z",
+   "repo": "flufy3d/MemKernel",
+   "stars": 190,
+   "desc": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions. Fixed-size memory for AI agents in C++: no database, no PyTorch. 给 AI 的 128 KB 记忆库：输入 Token 少 98.6%，分数一样。",
+   "created": "2026-12-17T21:25:30Z",
    "topics": [
-    "agent-skills",
-    "ai-character",
-    "chatbot",
-    "claude-code"
+    "agent-memory",
+    "ai-agents",
+    "continual-learning",
+    "cpp"
    ],
-   "lang": "Python",
+   "lang": "C++",
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "kiteretsu903/codex-please-stop-overdefending",
-   "stars": 158,
-   "desc": "997-word AGENTS.md / CLAUDE.md prompt stopping harmful over-defensive code across GPT-6.3 Astra, GPT-6.1 Sol, and Claude Opus 5.5 (proved on benchmark)",
-   "created": "2026-12-13T21:07:47Z",
+   "repo": "quanliew28/baremetal.llm",
+   "stars": 123,
+   "desc": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
+   "created": "2026-12-22T03:59:04Z",
    "topics": [
-    "agents-md",
-    "ai-coding",
-    "claude-code",
-    "codex"
+    "android",
+    "arm64",
+    "bare-metal",
+    "gguf"
    ],
-   "lang": "Python",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "e2sy/arcode-opensource",
-   "stars": 158,
-   "desc": "Arcode desktop workspace - gate-free open-source release. No license key, no activation, no trial.",
-   "created": "2026-12-21T05:03:00Z",
-   "topics": [
-    "ai-coding",
-    "arcode",
-    "desktop-app",
-    "developer-tools"
-   ],
-   "lang": "JavaScript",
+   "lang": "Rust",
    "sources": [
     "new on GitHub"
    ]
