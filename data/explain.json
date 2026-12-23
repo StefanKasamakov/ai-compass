@@ -33178,5 +33178,136 @@
   "repo": "zach0028/oxil",
   "at": "2026-12-22",
   "source": "trending"
+ },
+ "hridaya423/kelvin": {
+  "cat": "coding",
+  "kind": "PCB Design Editor",
+  "what": "An open-source circuit board design tool that opens KiCad files and includes an assistant server for AI agents.",
+  "why": "It lets you design electronics while letting an AI assistant review changes, run checks, and help route traces.",
+  "level": "easy",
+  "start": "/Applications/Kelvin.app/Contents/MacOS/kelvin ax setup --install claude-code",
+  "caution": "The editor is in beta. Open a copy of your project rather than your original files to avoid fabrication errors.",
+  "alts": [
+   "anthropic/claude-code",
+   "openai/codex",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "A free circuit board designer you can download, which lets artificial intelligence help you edit schematics.",
+  "tags": [
+   "code",
+   "connect",
+   "private"
+  ],
+  "useFor": [
+   "Design circuit boards and schematics",
+   "Let AI assistants review and modify PCB layouts",
+   "Run design rule checks on electronics projects"
+  ],
+  "steps": [
+   "Download and install the Kelvin application for your operating system.",
+   "Open an existing KiCad project file inside the editor.",
+   "Run the setup command in your terminal to connect an AI coding assistant like Claude Code."
+  ],
+  "repo": "hridaya423/kelvin",
+  "at": "2026-12-23",
+  "source": "trending"
+ },
+ "Eas00000n/persona-loop": {
+  "cat": "harness",
+  "kind": "AI persona tuner",
+  "what": "An agent skill that iteratively tunes an AI character's personality and rules until it sounds human rather than robotic.",
+  "why": "AI character prompts often fail in production by sounding overly helpful, repetitive, or mechanical. Use this tool when you need to rigorously evaluate and refine a chatbot persona using automated reviewers and human checks.",
+  "level": "setup",
+  "start": "安装这个 skill：https://github.com/Eas00000n/persona-loop ，照仓库里的 INSTALL.md 做",
+  "caution": "Requires configuring an external AI model API via environment variables, and automated results depend heavily on the capability of the reviewer model used.",
+  "alts": [
+   "anthropic/claude-code",
+   "openai/codex",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "An add-on for coding assistants that tests and tweaks your chatbot's personality until it talks like a real person.",
+  "tags": [
+   "supercharge",
+   "automate"
+  ],
+  "useFor": [
+   "Tune AI character personas using automated agent blind reviews",
+   "Generate diverse conversational scenarios to test chat prompts",
+   "Compare old and new persona responses via blind tests"
+  ],
+  "steps": [
+   "Send the installation command to your AI coding assistant.",
+   "Start a new session and describe the character persona you want to build or tune.",
+   "Review the generated reports and test results to refine the persona instructions."
+  ],
+  "repo": "Eas00000n/persona-loop",
+  "at": "2026-12-23",
+  "source": "trending"
+ },
+ "kiteretsu903/codex-please-stop-overdefending": {
+  "cat": "harness",
+  "kind": "system prompt pack",
+  "what": "A drop-in prompt file that stops AI coding assistants from writing over-defensive code, hiding bugs, or adding unnecessary shims.",
+  "why": "Coding agents often pad code with excessive defensive checks, swallowing errors and creating complex workarounds that hide real bugs. Use this when you want cleaner, more direct code output from your coding agent without sacrificing security.",
+  "level": "easy",
+  "start": "mkdir -p ~/.claude\ncat AGENTS.md >> ~/.claude/CLAUDE.md",
+  "caution": "None",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex"
+  ],
+  "packages": [],
+  "plain": "A custom instructions file that teaches your coding assistant to write simpler, cleaner code without hiding errors.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Stop AI from writing over-defensive code",
+   "Reduce unnecessary code changes during edits",
+   "Keep coding assistant outputs concise"
+  ],
+  "steps": [
+   "Download or copy the instructions file from the project.",
+   "Append the instructions to your coding assistant configuration file, such as your global CLAUDE.md file."
+  ],
+  "repo": "kiteretsu903/codex-please-stop-overdefending",
+  "at": "2026-12-23",
+  "source": "trending"
+ },
+ "e2sy/arcode-opensource": {
+  "cat": "coding",
+  "kind": "Open-Source AI Workspace",
+  "what": "An open-source desktop workspace for code and AI chat sessions.",
+  "why": "It lets you run an AI coding assistant and terminal in a desktop app without activation keys or license checks.",
+  "level": "easy",
+  "start": "",
+  "caution": "The repository is pushed over 4 months ago and the project relies on external AI models and subscription logins.",
+  "alts": [
+   "anomalyco/opencode",
+   "RooCodeInc/Roo-Code",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "An open-source desktop app for chatting with artificial intelligence and writing code.",
+  "tags": [
+   "code",
+   "docs"
+  ],
+  "useFor": [
+   "Chat with an AI about your code",
+   "View and edit documents inside the app",
+   "Manage terminal tabs and Git diffs"
+  ],
+  "steps": [
+   "Download the release for your operating system from the repository releases page.",
+   "Launch the application to open the workspace.",
+   "Connect your AI model and start your session."
+  ],
+  "repo": "e2sy/arcode-opensource",
+  "at": "2026-12-23",
+  "source": "trending"
  }
 }

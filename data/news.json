@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-22T23:14:43.136Z",
+ "updated": "2026-12-23T06:11:15.870Z",
  "items": [
+  {
+   "source": "GitHub release",
+   "title": "Claude Code v2.1.357",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+   "date": "2026-12-23T03:05:04Z",
+   "summary": "Claude Code released version v2.1.357 with bug fixes and performance updates.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/7c47be3efc312b6c2f97035ca757cc59d1a2d8b8e3d370cf101a21e4855611b2/anthropics/claude-code/releases/tag/v2.1.357"
+  },
+  {
+   "source": "GitHub release",
+   "title": "Codex CLI rust-v0.180.0",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "date": "2026-12-23T01:47:07Z",
+   "summary": "Codex CLI released version rust-v0.180.0 with command-line improvements.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://opengraph.githubassets.com/70b8845b96d2e1d90bc734c92a9e60cd68a6b85e51633ea23f7acd5d108934ff/openai/codex/releases/tag/rust-v0.180.0"
+  },
+  {
+   "source": "Simon Willison",
+   "title": "datasette-export-database 0.3a3",
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "date": "2026-12-22T23:57:20.000Z",
+   "summary": "Datasette released a plugin fix after a code execution vulnerability was spotted by Claude Opus 5.6.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Simon Willison",
+   "title": "llm-anthropic 0.32",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "date": "2026-12-22T23:53:09.000Z",
+   "summary": "The llm-anthropic package added support for claude-opus-5.6 and claude-sonnet-5.6 models.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "",
+   "viaBrowser": true
+  },
   {
    "source": "Hacker News",
    "title": "Google got Gemini back to the frontier",
@@ -610,6 +668,21 @@
    "ai": true,
    "audience": "dev",
    "image": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Vending-Bench 3",
+   "url": "https://andonlabs.com/evals/vending-bench-3",
+   "date": "2026-12-19T02:07:57Z",
+   "discuss": "https://news.ycombinator.com/item?id=50960488",
+   "summary": "Vending-Bench 3 benchmark released for evaluating AI agent commerce and tool use capabilities.",
+   "tags": [
+    "agents",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://andonlabs.com/og_vend_3.webp"
   },
   {
    "source": "GitHub release",
@@ -2180,75 +2253,6 @@
    "big": false,
    "ai": true,
    "image": "https://claude.com/resources/articles/introducing-reseller-program/opengraph-image/og"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/auto-model-router",
-   "date": "2026-12-14",
-   "title": "Introducing a model router for Claude Enterprise",
-   "summary": "Claude Enterprise now includes an automatic model router that directs user requests to the most appropriate Claude model.",
-   "tags": [
-    "product",
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/auto-model-router/opengraph-image/og"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
-   "date": "2026-12-14",
-   "title": "Don't let infrastructure slow down your agent build",
-   "summary": "Anthropic outlined core infrastructure needed for enterprise agents, highlighting MCP gateways and unified agent runtimes.",
-   "tags": [
-    "agents",
-    "mcp"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build/opengraph-image/og"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/make-widgets",
-   "date": "2026-12-14",
-   "title": "Make your own phone widgets with Claude",
-   "summary": "Claude subscribers can now ask the assistant to generate custom interactive widgets for iOS and Android home screens.",
-   "tags": [
-    "skills",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/make-widgets/opengraph-image/og"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-   "date": "2026-12-13T23:45:15.000Z",
-   "summary": "The shot-scraper tool now includes video recording, allowing web-browsing agents to record screen captures of their actions automatically.",
-   "tags": [
-    "agents",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "date": "2026-12-13T22:16:51.000Z",
-   "summary": "Independent testing highlights strong 2D animation and 3D modeling generation capabilities in OpenAI's new GPT-6.3 Astra model.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
   }
  ]
 }
