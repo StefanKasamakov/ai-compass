@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-23T13:58:09.266Z",
+ "updated": "2026-12-23T23:09:52.739Z",
  "items": [
+  {
+   "source": "Latent Space",
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "url": "https://latent.space/p/openai-agentic-modes/",
+   "date": "2026-12-23T15:00:00.000Z",
+   "summary": "OpenAI highlighted three new interaction modes for agentic coding workflows: Persistent Mode, Skydive, and Dots.",
+   "tags": [
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/openai-agentic-modes/89214c5c21f542f867b49b14921229de3e995861ba63cefb50f56e522741a4c4.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "date": "2026-12-23T13:19:20Z",
+   "discuss": "https://news.ycombinator.com/item?id=51022703",
+   "summary": "Developers reported that Claude 5.6 removed structured JSON output options while continuing to charge for failed queries.",
+   "tags": [
+    "models",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png"
+  },
   {
    "source": "Simon Willison",
    "title": "Quoting Boris Cherny",
@@ -43,6 +72,19 @@
    "ai": true,
    "audience": "dev",
    "image": "https://opengraph.githubassets.com/70b8845b96d2e1d90bc734c92a9e60cd68a6b85e51633ea23f7acd5d108934ff/openai/codex/releases/tag/rust-v0.180.0"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "date": "2026-12-23T00:00:00.000Z",
+   "summary": "OpenAI previewed tools for creators to generate and edit 3D animations directly using AI.",
+   "tags": [
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill"
   },
   {
    "source": "Simon Willison",
@@ -2001,6 +2043,20 @@
   },
   {
    "source": "Hacker News",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "date": "2026-12-15T00:41:50Z",
+   "discuss": "https://news.ycombinator.com/item?id=50899404",
+   "summary": "Developers on Hacker News evaluated GPT-6.3 Astra's performance in 3D object rendering and video generation.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
+  },
+  {
+   "source": "Hacker News",
    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
    "date": "2026-12-15T00:05:28Z",
@@ -2201,59 +2257,6 @@
    "big": false,
    "ai": true,
    "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "date": "2026-12-14T12:00:00.000Z",
-   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "How teams across MIXI build software with Codex",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "date": "2026-12-14T00:00:00.000Z",
-   "summary": "MIXI deployed Codex across non-engineering teams to automate mobile game testing and hardware prototyping.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "date": "2026-12-14T00:00:00.000Z",
-   "summary": "CodeRabbit showcased how non-technical designers use Codex to build and deploy production code independently.",
-   "tags": [
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "date": "2026-12-14T00:00:00.000Z",
-   "summary": "Ollive AI combined the Decisions API and Codex to build liability safeguards and automated fixes for autonomous agents.",
-   "tags": [
-    "agents",
-    "coding",
-    "safety"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill"
   }
  ]
 }

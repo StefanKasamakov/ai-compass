@@ -33410,5 +33410,71 @@
   "repo": "quanliew28/baremetal.llm",
   "at": "2026-12-23",
   "source": "trending"
+ },
+ "erfanzar/inferrax": {
+  "cat": "local",
+  "kind": "Apple Silicon inference engine",
+  "what": "Inferrax is a native Rust and Metal LLM engine for Apple Silicon designed to run large Mixture-of-Experts AI models in unified memory.",
+  "why": "It avoids loading entire model checkpoints into memory by loading routed experts on demand during generation. Reach for it when running heavy open-weight models on a Mac without overflowing RAM.",
+  "level": "setup",
+  "start": "`cargo build --release --locked`",
+  "caution": "Requires macOS on Apple Silicon Macs with Metal 3 or newer.",
+  "alts": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm"
+  ],
+  "packages": [],
+  "plain": "Runs large AI models locally on Mac computers while using significantly less system memory.",
+  "tags": [
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Run large MoE AI models locally on Apple Silicon Macs",
+   "Connect coding tools to a local server endpoint",
+   "Inspect model checkpoints and memory usage from the terminal"
+  ],
+  "steps": [
+   "Build the tool using `cargo build --release --locked`.",
+   "Start hosting a model using `./target/release/inferrax serve /path/to/model`.",
+   "Point your AI tools to the local web address `http://127.0.0.1:8085`."
+  ],
+  "repo": "erfanzar/inferrax",
+  "at": "2026-12-23",
+  "source": "trending"
+ },
+ "OnlyTerp/TerpPilot": {
+  "cat": "coding",
+  "kind": "Voice desktop assistant",
+  "what": "An open-source voice assistant for Windows that interacts with open apps, draws on screen, and automates computer tasks.",
+  "why": "It lets you control your PC and run background desktop actions using plain speech. Reach for it when you want hands-free control of your Windows programs without locking up your mouse.",
+  "level": "setup",
+  "start": "irm https://raw.githubusercontent.com/OnlyTerp/TerpPilot/main/get.ps1 | iex",
+  "caution": "Reusing consumer subscription logins (such as Claude or ChatGPT paid plans) inside third-party tools may violate the provider's terms of service and risk account suspension.",
+  "alts": [
+   "openinterpreter/openinterpreter"
+  ],
+  "packages": [],
+  "plain": "A Windows voice assistant that clicks buttons and performs actions inside your open programs.",
+  "tags": [
+   "automate",
+   "private",
+   "supercharge"
+  ],
+  "useFor": [
+   "Control open Windows apps using voice commands",
+   "Draw diagrams and visual guides on your screen",
+   "Automate repetitive desktop tasks in the background"
+  ],
+  "steps": [
+   "Open PowerShell on a Windows 11 computer.",
+   "Run `irm https://raw.githubusercontent.com/OnlyTerp/TerpPilot/main/get.ps1 | iex` to install.",
+   "Select whether to use an online service or a local speech model.",
+   "Run `start.cmd` and press Ctrl+Alt+L to begin speaking."
+  ],
+  "repo": "OnlyTerp/TerpPilot",
+  "at": "2026-12-23",
+  "source": "trending"
  }
 }

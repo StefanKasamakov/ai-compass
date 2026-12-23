@@ -1,54 +1,38 @@
 {
- "updated": "2026-12-23T13:58:09.266Z",
+ "updated": "2026-12-23T23:09:52.739Z",
  "items": [
   {
-   "repo": "mr-karan/paraph",
-   "stars": 130,
-   "desc": "Google Docs-style collaboration for Markdown, self-hosted. Real-time co-editing, comments, suggest mode and approvals, with MCP for AI agents. One Rust binary.",
-   "created": "2026-12-01T14:37:32Z",
+   "repo": "erfanzar/inferrax",
+   "stars": 320,
+   "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+   "created": "2026-12-22T23:17:36Z",
    "topics": [
-    "ai-agents",
-    "axum",
-    "collaborative-editing",
-    "crdt"
+    "anthropic-api",
+    "apple-silicon",
+    "inference",
+    "llm"
    ],
    "lang": "Rust",
    "sources": [
     "Show HN"
    ],
    "hn": {
-    "points": 64,
-    "url": "https://news.ycombinator.com/item?id=51010129"
+    "points": 291,
+    "url": "https://news.ycombinator.com/item?id=51022963"
    }
   },
   {
-   "repo": "flufy3d/MemKernel",
-   "stars": 190,
-   "desc": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions. Fixed-size memory for AI agents in C++: no database, no PyTorch. 给 AI 的 128 KB 记忆库：输入 Token 少 98.6%，分数一样。",
-   "created": "2026-12-17T21:25:30Z",
+   "repo": "OnlyTerp/TerpPilot",
+   "stars": 177,
+   "desc": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+   "created": "2026-12-22T22:08:04Z",
    "topics": [
-    "agent-memory",
-    "ai-agents",
-    "continual-learning",
-    "cpp"
+    "ai-agent",
+    "chatgpt",
+    "claude",
+    "computer-use"
    ],
-   "lang": "C++",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "quanliew28/baremetal.llm",
-   "stars": 123,
-   "desc": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
-   "created": "2026-12-22T03:59:04Z",
-   "topics": [
-    "android",
-    "arm64",
-    "bare-metal",
-    "gguf"
-   ],
-   "lang": "Rust",
+   "lang": "Python",
    "sources": [
     "new on GitHub"
    ]
