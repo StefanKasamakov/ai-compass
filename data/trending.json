@@ -1,38 +1,86 @@
 {
- "updated": "2026-12-23T23:09:52.739Z",
+ "updated": "2026-12-24T06:18:13.121Z",
  "items": [
   {
-   "repo": "erfanzar/inferrax",
-   "stars": 320,
-   "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-   "created": "2026-12-22T23:17:36Z",
+   "repo": "mlflow/mlflow",
+   "stars": 29737,
+   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "created": "2018-06-05T16:05:58Z",
    "topics": [
-    "anthropic-api",
-    "apple-silicon",
-    "inference",
-    "llm"
+    "agentops",
+    "agents",
+    "ai",
+    "ai-governance"
+   ],
+   "lang": "Python",
+   "sources": [
+    "GitHub Trending (daily)"
+   ]
+  },
+  {
+   "repo": "manurueda/dardo",
+   "stars": 123,
+   "desc": "Tell your Mac what to do. An open-source voice and screen agent in Rust that thinks with your Claude or ChatGPT plan, an API key or a model of your own.",
+   "created": "2026-12-22T10:15:14Z",
+   "topics": [
+    "ai-agent",
+    "claude",
+    "claude-code",
+    "computer-use"
    ],
    "lang": "Rust",
    "sources": [
     "Show HN"
    ],
    "hn": {
-    "points": 291,
-    "url": "https://news.ycombinator.com/item?id=51022963"
+    "points": 82,
+    "url": "https://news.ycombinator.com/item?id=51011192"
    }
   },
   {
-   "repo": "OnlyTerp/TerpPilot",
-   "stars": 177,
-   "desc": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
-   "created": "2026-12-22T22:08:04Z",
+   "repo": "ZackO2o/WenFeng",
+   "stars": 132,
+   "desc": "WenFeng v1.0.0 — Unquantized, Zero-Crate Pure Rust + Blackwell sm_121a Inference Engine for 4x NVIDIA DGX Spark (GB10): 20,082 tok/s Lossless 256K Prefill · 156.9/192.2 tok/s C=1 · 1,381 tok/s C=32 · 99.7% 0-Copy 1M LoRA SWA-Fork",
+   "created": "2026-12-22T04:00:16Z",
    "topics": [
-    "ai-agent",
-    "chatgpt",
-    "claude",
-    "computer-use"
+    "blackwell",
+    "cuda",
+    "deepseek",
+    "dgx-spark"
    ],
-   "lang": "Python",
+   "lang": "Cuda",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "ZeeMaicee/project-blueprint",
+   "stars": 131,
+   "desc": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.",
+   "created": "2026-12-17T03:20:11Z",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "claude-code"
+   ],
+   "lang": "Perl",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "NanmiCoder/VibeBar",
+   "stars": 117,
+   "desc": "Zero-OAuth desktop tray monitor for Antigravity, Codex, Claude Code, Grok, Kimi & MiniMax — live quotas, incremental offline token & cache-hit analytics, Share Studio heatmaps, and signed auto-updates (Rust + Tauri v2)",
+   "created": "2026-12-01T10:59:06Z",
+   "topics": [
+    "ai-coding",
+    "antigravity",
+    "claude-code",
+    "codex"
+   ],
+   "lang": "Rust",
    "sources": [
     "new on GitHub"
    ]

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T23:24:49.597Z",
+ "updated": "2026-12-24T06:40:11.518Z",
  "sources": [
   {
    "repo": "anthropics/skills",
-   "stars": 211292,
+   "stars": 211408,
    "license": null,
    "pushed": "2026-12-22T19:50:01Z",
    "by": "anthropics",
@@ -11,15 +11,15 @@
   },
   {
    "repo": "obra/superpowers",
-   "stars": 342897,
+   "stars": 343015,
    "license": "MIT",
-   "pushed": "2026-12-18T17:52:18Z",
+   "pushed": "2026-12-24T02:10:43Z",
    "by": "obra",
    "count": 15
   },
   {
    "repo": "addyosmani/agent-skills",
-   "stars": 126490,
+   "stars": 126535,
    "license": "MIT",
    "pushed": "2026-12-23T22:32:00Z",
    "by": "addyosmani",
@@ -27,7 +27,7 @@
   },
   {
    "repo": "mattpocock/skills",
-   "stars": 356193,
+   "stars": 356426,
    "license": "MIT",
    "pushed": "2026-12-23T14:30:54Z",
    "by": "mattpocock",
@@ -35,7 +35,7 @@
   },
   {
    "repo": "openai/skills",
-   "stars": 30734,
+   "stars": 30744,
    "license": null,
    "pushed": "2026-10-28T17:31:41Z",
    "by": "openai",
@@ -43,7 +43,7 @@
   },
   {
    "repo": "vercel-labs/agent-skills",
-   "stars": 36290,
+   "stars": 36302,
    "license": null,
    "pushed": "2026-12-11T12:34:38Z",
    "by": "vercel-labs",
@@ -51,7 +51,7 @@
   },
   {
    "repo": "anthropics/claude-plugins-official",
-   "stars": 50509,
+   "stars": 50518,
    "license": "Apache-2.0",
    "pushed": "2026-12-21T21:20:22Z",
    "by": "anthropics",
@@ -59,15 +59,15 @@
   },
   {
    "repo": "openai/plugins",
-   "stars": 12929,
+   "stars": 12985,
    "license": null,
    "pushed": "2026-12-23T20:18:15Z",
    "by": "openai",
-   "count": 80
+   "count": 75
   },
   {
    "repo": "alirezarezvani/claude-skills",
-   "stars": 31589,
+   "stars": 31593,
    "license": "MIT",
    "pushed": "2026-12-05T05:05:04Z",
    "by": "alirezarezvani",
@@ -77,23 +77,23 @@
    "repo": "EveryInc/compound-engineering-plugin",
    "stars": 26547,
    "license": "MIT",
-   "pushed": "2026-12-23T19:40:28Z",
+   "pushed": "2026-12-24T06:17:23Z",
    "by": "EveryInc",
    "count": 40
   },
   {
    "repo": "pbakaus/impeccable",
-   "stars": 130167,
+   "stars": 130284,
    "license": "Apache-2.0",
-   "pushed": "2026-12-23T14:00:59Z",
+   "pushed": "2026-12-24T01:56:29Z",
    "by": "pbakaus",
    "count": 22
   },
   {
    "repo": "wshobson/agents",
-   "stars": 44072,
+   "stars": 44077,
    "license": "MIT",
-   "pushed": "2026-12-23T22:12:18Z",
+   "pushed": "2026-12-24T02:51:31Z",
    "by": "wshobson",
    "count": 80
   }
@@ -116,7 +116,7 @@
     "Explore training materials"
    ],
    "example": "How do I get started with Claude?",
-   "installs": 27200
+   "installs": 27300
   },
   {
    "key": "anthropics/skills/algorithmic-art",
@@ -136,7 +136,7 @@
     "Create algorithmic visuals"
    ],
    "example": "Make a piece of generative art using code.",
-   "installs": 109767
+   "installs": 109831
   },
   {
    "key": "brand-guidelines",
@@ -158,7 +158,7 @@
    ],
    "checked": true,
    "level": "setup",
-   "installs": 133385
+   "installs": 133448
   },
   {
    "key": "canvas-design",
@@ -180,7 +180,7 @@
    ],
    "checked": true,
    "level": "easy",
-   "installs": 159557
+   "installs": 159708
   },
   {
    "key": "anthropics/skills/claude-api",
@@ -200,7 +200,7 @@
     "Review model parameters"
    ],
    "example": "What are the current pricing and limits for the Claude API?",
-   "installs": 92386
+   "installs": 92451
   },
   {
    "key": "anthropics/skills/discernment-nudge",
@@ -242,7 +242,7 @@
    ],
    "checked": true,
    "level": "easy",
-   "installs": 116940
+   "installs": 117013
   },
   {
    "key": "docx",
@@ -263,7 +263,7 @@
    ],
    "checked": true,
    "level": "easy",
-   "installs": 244519
+   "installs": 244642
   },
   {
    "key": "frontend-design",
@@ -284,7 +284,7 @@
    ],
    "checked": true,
    "level": "easy",
-   "installs": 1291601
+   "installs": 1292519
   },
   {
    "key": "anthropics/skills/internal-comms",
@@ -303,7 +303,7 @@
     "Write team newsletters"
    ],
    "example": "Write a status report for my engineering team update.",
-   "installs": 97914
+   "installs": 97969
   },
   {
    "key": "mcp-builder",
@@ -325,7 +325,7 @@
    ],
    "checked": true,
    "level": "dev",
-   "installs": 162119
+   "installs": 162226
   },
   {
    "key": "pdf",
@@ -347,7 +347,7 @@
    ],
    "checked": true,
    "level": "easy",
-   "installs": 257028
+   "installs": 257156
   },
   {
    "key": "pptx",
@@ -368,7 +368,7 @@
    ],
    "checked": true,
    "level": "easy",
-   "installs": 284537
+   "installs": 284671
   },
   {
    "key": "skill-creator",
@@ -389,7 +389,7 @@
    ],
    "checked": true,
    "level": "easy",
-   "installs": 472297
+   "installs": 472545
   },
   {
    "key": "anthropics/skills/slack-gif-creator",
@@ -409,7 +409,7 @@
     "Create Slack animations"
    ],
    "example": "Make me a GIF of a cat typing for Slack.",
-   "installs": 92079
+   "installs": 92133
   },
   {
    "key": "theme-factory",
@@ -430,7 +430,7 @@
    ],
    "checked": true,
    "level": "easy",
-   "installs": 118298
+   "installs": 118375
   },
   {
    "key": "web-artifacts-builder",
@@ -451,7 +451,7 @@
    ],
    "checked": true,
    "level": "easy",
-   "installs": 134756
+   "installs": 134826
   },
   {
    "key": "webapp-testing",
@@ -473,7 +473,7 @@
    ],
    "checked": true,
    "level": "setup",
-   "installs": 241520
+   "installs": 241715
   },
   {
    "key": "xlsx",
@@ -494,7 +494,7 @@
    ],
    "checked": true,
    "level": "easy",
-   "installs": 223836
+   "installs": 223949
   },
   {
    "key": "obra/superpowers/brainstorming",
@@ -512,7 +512,7 @@
     "Planning new features before building them"
    ],
    "example": "Help me brainstorm ideas and make a plan for my upcoming talk.",
-   "installs": 476267
+   "installs": 476474
   },
   {
    "key": "obra/superpowers/diagnosing-superpowers",
@@ -532,7 +532,7 @@
     "Create bug reports"
    ],
    "example": "Why did that last task take so long and fail?",
-   "installs": 67631
+   "installs": 67763
   },
   {
    "key": "obra/superpowers/dispatching-parallel-agents",
@@ -549,7 +549,7 @@
     "Process separate requests"
    ],
    "example": "Work on these two unrelated files at the same time.",
-   "installs": 272362
+   "installs": 272515
   },
   {
    "key": "obra/superpowers/executing-plans",
@@ -566,7 +566,7 @@
     "Execute code changes"
    ],
    "example": "Execute this implementation plan step by step.",
-   "installs": 300976
+   "installs": 301162
   },
   {
    "key": "obra/superpowers/finishing-a-development-branch",
@@ -583,7 +583,7 @@
     "Finalize development"
    ],
    "example": "All tests pass, how should we integrate this branch?",
-   "installs": 268657
+   "installs": 268829
   },
   {
    "key": "obra/superpowers/receiving-code-review",
@@ -602,7 +602,7 @@
     "Verify review comments"
    ],
    "example": "Review this feedback before we apply the changes.",
-   "installs": 277484
+   "installs": 277647
   },
   {
    "key": "obra/superpowers/requesting-code-review",
@@ -621,7 +621,7 @@
     "Verify requirements"
    ],
    "example": "Check if my changes meet all project requirements.",
-   "installs": 320881
+   "installs": 321049
   },
   {
    "key": "obra/superpowers/subagent-driven-development",
@@ -638,7 +638,7 @@
     "Process plan steps"
    ],
    "example": "Execute this plan using subtasks.",
-   "installs": 293965
+   "installs": 294127
   },
   {
    "key": "obra/superpowers/systematic-debugging",
@@ -657,7 +657,7 @@
     "Investigate system errors"
    ],
    "example": "Why is this test failing every time we run it?",
-   "installs": 387929
+   "installs": 388190
   },
   {
    "key": "obra/superpowers/test-driven-development",
@@ -677,7 +677,7 @@
     "Setup test-driven fixes"
    ],
    "example": "Write a test for this bug before we fix the code.",
-   "installs": 322809
+   "installs": 323004
   },
   {
    "key": "obra/superpowers/using-git-worktrees",
@@ -696,7 +696,7 @@
     "Setup git worktrees"
    ],
    "example": "Create an isolated workspace for this new feature branch.",
-   "installs": 271452
+   "installs": 271614
   },
   {
    "key": "obra/superpowers/using-superpowers",
@@ -713,7 +713,7 @@
     "Start new conversations"
    ],
    "example": "Start the session and check available skills.",
-   "installs": 324806
+   "installs": 324966
   },
   {
    "key": "obra/superpowers/verification-before-completion",
@@ -730,7 +730,7 @@
     "Confirm work completion"
    ],
    "example": "Run all verification commands before we open a pull request.",
-   "installs": 326519
+   "installs": 326752
   },
   {
    "key": "obra/superpowers/writing-plans",
@@ -750,7 +750,7 @@
     "Plan multi-step tasks"
    ],
    "example": "Write a step-by-step plan for this specification.",
-   "installs": 346471
+   "installs": 346653
   },
   {
    "key": "obra/superpowers/writing-skills",
@@ -769,7 +769,7 @@
     "Verify instruction files work"
    ],
    "example": "Please verify this new skill file works properly.",
-   "installs": 271853
+   "installs": 272027
   },
   {
    "key": "addyosmani/agent-skills/accessibility-engineering",
@@ -787,7 +787,7 @@
     "Check color contrast problems"
    ],
    "example": "Check this webpage for accessibility issues before we publish it today.",
-   "installs": 16600
+   "installs": 16700
   },
   {
    "key": "addyosmani/agent-skills/api-and-interface-design",
@@ -808,7 +808,7 @@
     "Define type contracts between modules"
    ],
    "example": "Help me design a new REST API endpoint.",
-   "installs": 97174
+   "installs": 97282
   },
   {
    "key": "addyosmani/agent-skills/browser-testing-with-devtools",
@@ -829,7 +829,7 @@
     "Capture browser console errors"
    ],
    "example": "Check the browser console for errors on our login page.",
-   "installs": 90021
+   "installs": 90117
   },
   {
    "key": "addyosmani/agent-skills/ci-cd-and-automation",
@@ -849,7 +849,7 @@
     "Configure automated test runners"
    ],
    "example": "Set up a new automated deployment pipeline.",
-   "installs": 89559
+   "installs": 89654
   },
   {
    "key": "addyosmani/agent-skills/code-review-and-quality",
@@ -868,7 +868,7 @@
     "Assessing code quality"
    ],
    "example": "Please review this pull request for any potential issues before we merge it.",
-   "installs": 111905
+   "installs": 112039
   },
   {
    "key": "addyosmani/agent-skills/code-simplification",
@@ -888,7 +888,7 @@
     "Clean up code to make maintenance easier."
    ],
    "example": "Please simplify this working function so it is easier to read.",
-   "installs": 96907
+   "installs": 97015
   },
   {
    "key": "addyosmani/agent-skills/constraint-driven-development",
@@ -907,7 +907,7 @@
     "Set up rules in documents"
    ],
    "example": "Define our project quality standards and rules.",
-   "installs": 64214
+   "installs": 64309
   },
   {
    "key": "addyosmani/agent-skills/context-engineering",
@@ -924,7 +924,7 @@
     "Start a new session"
    ],
    "example": "Configure the rules files for this new project.",
-   "installs": 94047
+   "installs": 94146
   },
   {
    "key": "addyosmani/agent-skills/debugging-and-error-recovery",
@@ -943,7 +943,7 @@
     "Troubleshooting failing tests"
    ],
    "example": "Why did this test start failing suddenly and how do we fix it?",
-   "installs": 95783
+   "installs": 95890
   },
   {
    "key": "addyosmani/agent-skills/deprecation-and-migration",
@@ -962,7 +962,7 @@
     "Migrate a database schema"
    ],
    "example": "Plan the database column migration without causing downtime.",
-   "installs": 88045
+   "installs": 88140
   },
   {
    "key": "addyosmani/agent-skills/documentation-and-adrs",
@@ -982,7 +982,7 @@
     "Updating stale manuals"
    ],
    "example": "Write down the architectural decision we just made for this new feature.",
-   "installs": 97131
+   "installs": 97235
   },
   {
    "key": "addyosmani/agent-skills/doubt-driven-development",
@@ -1002,7 +1002,7 @@
     "Review assumptions carefully"
    ],
    "example": "Stress-test this security plan for hidden failure modes.",
-   "installs": 88226
+   "installs": 88325
   },
   {
    "key": "addyosmani/agent-skills/frontend-ui-engineering",
@@ -1022,7 +1022,7 @@
     "Meet accessibility requirements"
    ],
    "example": "Build an accessible navigation bar component.",
-   "installs": 103368
+   "installs": 103482
   },
   {
    "key": "addyosmani/agent-skills/git-workflow-and-versioning",
@@ -1044,7 +1044,7 @@
     "Preparing pull requests and releases"
    ],
    "example": "Help me split my current uncommitted changes into clean commits and write messages.",
-   "installs": 91497
+   "installs": 91595
   },
   {
    "key": "addyosmani/agent-skills/idea-refine",
@@ -1063,7 +1063,7 @@
     "Stress-test project plans"
    ],
    "example": "Stress-test my plan for launching the new feature.",
-   "installs": 90211
+   "installs": 90312
   },
   {
    "key": "addyosmani/agent-skills/incremental-implementation",
@@ -1083,7 +1083,7 @@
     "Break down large updates"
    ],
    "example": "Implement this feature in small verifiable steps.",
-   "installs": 93830
+   "installs": 93929
   },
   {
    "key": "addyosmani/agent-skills/interview-me",
@@ -1102,7 +1102,7 @@
     "Discover underlying intentions"
    ],
    "example": "Interview me to figure out what we should build first.",
-   "installs": 89605
+   "installs": 89711
   },
   {
    "key": "addyosmani/agent-skills/observability-and-instrumentation",
@@ -1121,7 +1121,7 @@
     "Set up production metrics"
    ],
    "example": "Add logging so we can track this feature in production.",
-   "installs": 86489
+   "installs": 86586
   },
   {
    "key": "addyosmani/agent-skills/performance-optimization",
@@ -1143,7 +1143,7 @@
     "Identify why specific code is running slowly"
    ],
    "example": "Why is this code snippet running so slowly and how can I fix it?",
-   "installs": 99756
+   "installs": 99866
   },
   {
    "key": "addyosmani/agent-skills/planning-and-task-breakdown",
@@ -1160,7 +1160,7 @@
     "Estimate project scope"
    ],
    "example": "Break this project specification into ordered tasks.",
-   "installs": 97044
+   "installs": 97148
   },
   {
    "key": "addyosmani/agent-skills/security-and-hardening",
@@ -1181,7 +1181,7 @@
     "Assessing dependency and privacy compliance"
    ],
    "example": "Check if our user login and session handling flow is secure against common vulnerabilities.",
-   "installs": 108731
+   "installs": 108843
   },
   {
    "key": "addyosmani/agent-skills/shipping-and-launch",
@@ -1201,7 +1201,7 @@
     "Set up rollbacks"
    ],
    "example": "What steps do we need to take before shipping this update?",
-   "installs": 89433
+   "installs": 89530
   },
   {
    "key": "addyosmani/agent-skills/source-driven-development",
@@ -1222,7 +1222,7 @@
     "Avoid outdated coding patterns"
    ],
    "example": "Check the official documentation for the correct way to use this library.",
-   "installs": 89648
+   "installs": 89747
   },
   {
    "key": "addyosmani/agent-skills/spec-driven-development",
@@ -1242,7 +1242,7 @@
     "Planning new features"
    ],
    "example": "Can you help me write a specification for our upcoming login feature?",
-   "installs": 98637
+   "installs": 98740
   },
   {
    "key": "addyosmani/agent-skills/test-driven-development",
@@ -1262,7 +1262,7 @@
     "Fixing bugs safely"
    ],
    "example": "Add tests for this function and fix any bugs you find inside it.",
-   "installs": 94208
+   "installs": 94312
   },
   {
    "key": "addyosmani/agent-skills/using-agent-skills",
@@ -1282,7 +1282,7 @@
     "Find relevant instructions"
    ],
    "example": "What instructions should I load for working on this bug?",
-   "installs": 89742
+   "installs": 89835
   },
   {
    "key": "mattpocock/skills/ask-matt",
@@ -1300,7 +1300,7 @@
     "Find correct instructions"
    ],
    "example": "Which skill should I use for checking my code standards?",
-   "installs": 973919
+   "installs": 974515
   },
   {
    "key": "mattpocock/skills/code-review",
@@ -1320,7 +1320,7 @@
     "Compare code to specs"
    ],
    "example": "Review the code changes made since our last release tag.",
-   "installs": 1042775
+   "installs": 1043460
   },
   {
    "key": "mattpocock/skills/codebase-design",
@@ -1340,7 +1340,7 @@
     "Improve software seams"
    ],
    "example": "Help me design a cleaner interface for this database module.",
-   "installs": 1104903
+   "installs": 1105602
   },
   {
    "key": "mattpocock/skills/diagnosing-bugs",
@@ -1360,7 +1360,7 @@
     "Diagnose error reports"
    ],
    "example": "Diagnose why this page load is failing with a server error.",
-   "installs": 1074985
+   "installs": 1075626
   },
   {
    "key": "mattpocock/skills/domain-modeling",
@@ -1381,7 +1381,7 @@
     "Discuss domain terminology"
    ],
    "example": "Update our glossary file with the new payment terminology.",
-   "installs": 1147676
+   "installs": 1148553
   },
   {
    "key": "mattpocock/skills/grill-with-docs",
@@ -1399,7 +1399,7 @@
     "Interview about designs"
    ],
    "example": "Interview me about this architecture plan to sharpen it.",
-   "installs": 1490384
+   "installs": 1491214
   },
   {
    "key": "mattpocock/skills/implement-spec",
@@ -1419,7 +1419,7 @@
     "Execute implementation plans"
    ],
    "example": "Implement the code for our approved specification tickets.",
-   "installs": 484849
+   "installs": 485431
   },
   {
    "key": "mattpocock/skills/implement",
@@ -1437,7 +1437,7 @@
     "Complete assigned tasks"
    ],
    "example": "Implement the features listed in this specification document.",
-   "installs": 1002028
+   "installs": 1002659
   },
   {
    "key": "mattpocock/skills/improve-codebase-architecture",
@@ -1459,7 +1459,7 @@
     "Explore deepening opportunities"
    ],
    "example": "Scan our codebase and show me potential architecture improvements.",
-   "installs": 1412547
+   "installs": 1413255
   },
   {
    "key": "mattpocock/skills/pr",
@@ -1479,7 +1479,7 @@
     "Describe code updates"
    ],
    "example": "Write a pull request summary for my latest branch changes.",
-   "installs": 372209
+   "installs": 372780
   },
   {
    "key": "mattpocock/skills/prototype",
@@ -1499,7 +1499,7 @@
     "Verify design ideas"
    ],
    "example": "Build a quick prototype to test if this user interface feels right.",
-   "installs": 1221625
+   "installs": 1222344
   },
   {
    "key": "mattpocock/skills/research",
@@ -1520,7 +1520,7 @@
     "Delegate reading tasks"
    ],
    "example": "Research the latest authentication standards and save the findings.",
-   "installs": 940737
+   "installs": 941397
   },
   {
    "key": "mattpocock/skills/retro",
@@ -1540,7 +1540,7 @@
     "Evaluate past work"
    ],
    "example": "Run a retrospective on how we handled this coding session.",
-   "installs": 488070
+   "installs": 488677
   },
   {
    "key": "mattpocock/skills/setup-matt-pocock-skills",
@@ -1558,7 +1558,7 @@
     "Set up document layouts"
    ],
    "example": "Set up this repository for the engineering skills and documentation layout.",
-   "installs": 1285891
+   "installs": 1286577
   },
   {
    "key": "mattpocock/skills/tdd",
@@ -1578,7 +1578,7 @@
     "Create integration tests"
    ],
    "example": "Let us build this new login feature using test-driven development.",
-   "installs": 1391103
+   "installs": 1391843
   },
   {
    "key": "mattpocock/skills/to-spec",
@@ -1596,7 +1596,7 @@
     "Update project tracker"
    ],
    "example": "Turn our recent chat into a formal spec and publish it.",
-   "installs": 952845
+   "installs": 953525
   },
   {
    "key": "mattpocock/skills/to-tickets",
@@ -1614,7 +1614,7 @@
     "Generate tracking tasks"
    ],
    "example": "Break this conversation into tracker tickets with blocking edges.",
-   "installs": 946750
+   "installs": 947418
   },
   {
    "key": "mattpocock/skills/triage",
@@ -1634,7 +1634,7 @@
     "Create agent-ready briefs"
    ],
    "example": "Triage the latest batch of GitHub issues and pull requests.",
-   "installs": 1202863
+   "installs": 1203491
   },
   {
    "key": "mattpocock/skills/wayfinder",
@@ -1652,7 +1652,7 @@
     "Manage multi-session work"
    ],
    "example": "Create a wayfinder map for this huge multi-week project.",
-   "installs": 942427
+   "installs": 943077
   },
   {
    "key": "mattpocock/skills/wizard",
@@ -1672,7 +1672,7 @@
     "Run system migrations"
    ],
    "example": "Generate a wizard script to help me set up my deployment secrets.",
-   "installs": 752183
+   "installs": 752750
   },
   {
    "key": "mattpocock/skills/claude-handoff",
@@ -1690,7 +1690,7 @@
     "Hand off current sessions"
    ],
    "example": "Hand this conversation off to a fresh background agent.",
-   "installs": 567407
+   "installs": 567820
   },
   {
    "key": "mattpocock/skills/ea",
@@ -1708,7 +1708,7 @@
     "Keep track of important details automatically"
    ],
    "example": "Remember that my manager prefers getting status updates every Friday at nine AM.",
-   "installs": 15400
+   "installs": 15700
   },
   {
    "key": "mattpocock/skills/loop-me",
@@ -1726,7 +1726,7 @@
     "Clarify workspace workflows"
    ],
    "example": "Loop me with questions about the workflows I want to build.",
-   "installs": 586377
+   "installs": 586791
   },
   {
    "key": "mattpocock/skills/perfect-docs",
@@ -1748,7 +1748,7 @@
     "Auditing moved URLs"
    ],
    "example": "Where should I put this guide and how do I structure the page?",
-   "installs": 46800
+   "installs": 47200
   },
   {
    "key": "mattpocock/skills/setup-ts-deep-modules",
@@ -1768,7 +1768,7 @@
     "Organize TypeScript packages"
    ],
    "example": "Wire dependency-cruiser to enforce deep modules in this repo.",
-   "installs": 511813
+   "installs": 512219
   },
   {
    "key": "mattpocock/skills/software-factory",
@@ -1785,7 +1785,7 @@
     "Mapping services connected to a software factory"
    ],
    "example": "Help me define the tasks and connected services for our software factory design.",
-   "installs": 71364
+   "installs": 71776
   },
   {
    "key": "mattpocock/skills/writing-beats",
@@ -1805,7 +1805,7 @@
     "Structure narrative journeys"
    ],
    "example": "Turn these raw notes into an ordered sequence of writing beats.",
-   "installs": 627500
+   "installs": 627911
   },
   {
    "key": "mattpocock/skills/writing-fragments",
@@ -1825,7 +1825,7 @@
     "Brainstorm raw ideas"
    ],
    "example": "Mine these raw writing fragments without structuring them yet.",
-   "installs": 626091
+   "installs": 626503
   },
   {
    "key": "mattpocock/skills/writing-shape",
@@ -1845,7 +1845,7 @@
     "Refine written content"
    ],
    "example": "Shape this raw material into an article paragraph by paragraph.",
-   "installs": 627277
+   "installs": 627690
   },
   {
    "key": "mattpocock/skills/git-guardrails-claude-code",
@@ -1865,7 +1865,7 @@
     "Prevent accidental pushes"
    ],
    "example": "Set up safety hooks to block dangerous git commands like push or reset.",
-   "installs": 646470
+   "installs": 646888
   },
   {
    "key": "mattpocock/skills/migrate-to-shoehorn",
@@ -1885,7 +1885,7 @@
     "Use shoehorn for partial data"
    ],
    "example": "Migrate our test files to use shoehorn instead of type assertions.",
-   "installs": 620089
+   "installs": 620501
   },
   {
    "key": "mattpocock/skills/scaffold-exercises",
@@ -1903,7 +1903,7 @@
     "Set up new course sections"
    ],
    "example": "Scaffold the exercise structure for this new course section.",
-   "installs": 624514
+   "installs": 624926
   },
   {
    "key": "mattpocock/skills/grill-me",
@@ -1921,7 +1921,7 @@
     "Test strategy weaknesses"
    ],
    "example": "Grill me hard on this new project plan.",
-   "installs": 1760317
+   "installs": 1761416
   },
   {
    "key": "mattpocock/skills/grilling",
@@ -1941,7 +1941,7 @@
     "Examine decision flaws"
    ],
    "example": "Grill me relentlessly about this design decision.",
-   "installs": 1326536
+   "installs": 1327650
   },
   {
    "key": "mattpocock/skills/handoff",
@@ -1961,7 +1961,7 @@
     "Prepare context for peers"
    ],
    "example": "Compact this conversation into a handoff document for another agent.",
-   "installs": 1281723
+   "installs": 1282481
   },
   {
    "key": "mattpocock/skills/teach",
@@ -1979,7 +1979,7 @@
     "Learn workspace topics"
    ],
    "example": "Teach me how this new workspace feature works.",
-   "installs": 1081529
+   "installs": 1082154
   },
   {
    "key": "mattpocock/skills/to-questionnaire",
@@ -1996,7 +1996,7 @@
     "Gather input from others"
    ],
    "example": "Turn this tricky choice into a questionnaire for my team.",
-   "installs": 701087
+   "installs": 701640
   },
   {
    "key": "mattpocock/skills/wait-what",
@@ -2013,7 +2013,7 @@
     "Retry an explanation"
    ],
    "example": "Stop. That message missed the mark, so re-pitch it.",
-   "installs": 650003
+   "installs": 650573
   },
   {
    "key": "mattpocock/skills/writing-for-agents",
@@ -2032,7 +2032,7 @@
     "Edit agent documentation"
    ],
    "example": "Update the AGENTS file to include our new workflow rules.",
-   "installs": 696946
+   "installs": 697633
   },
   {
    "key": "openai/skills/aspnet-core",
@@ -2644,7 +2644,7 @@
     "Find security vulnerabilities"
    ],
    "example": "Run a security review on my Python code.",
-   "installs": 15500
+   "installs": 15600
   },
   {
    "key": "openai/skills/security-ownership-map",
@@ -2742,7 +2742,7 @@
     "Extract text from recordings"
    ],
    "example": "Transcribe this meeting recording into text.",
-   "installs": 4600
+   "installs": 4700
   },
   {
    "key": "vercel-deploy",
@@ -2899,7 +2899,7 @@
     "Build flexible component libraries"
    ],
    "example": "Refactor these components using compound component patterns.",
-   "installs": 523148
+   "installs": 523493
   },
   {
    "key": "vercel-labs/agent-skills/deploy-to-vercel",
@@ -2918,7 +2918,7 @@
     "Create a preview deployment"
    ],
    "example": "Deploy my app and give me the link.",
-   "installs": 238086
+   "installs": 238343
   },
   {
    "key": "vercel-labs/agent-skills/vercel-react-best-practices",
@@ -2939,7 +2939,7 @@
     "Improve data fetching speed"
    ],
    "example": "Review this Next.js page for performance issues.",
-   "installs": 1015692
+   "installs": 1016276
   },
   {
    "key": "vercel-labs/agent-skills/vercel-react-native-skills",
@@ -2958,7 +2958,7 @@
     "Implement mobile animations"
    ],
    "example": "Optimize this list performance for my React Native app.",
-   "installs": 321435
+   "installs": 321701
   },
   {
    "key": "vercel-labs/agent-skills/vercel-react-view-transitions",
@@ -2979,7 +2979,7 @@
     "Animate route changes"
    ],
    "example": "Add view transitions between these pages.",
-   "installs": 236004
+   "installs": 236272
   },
   {
    "key": "vercel-labs/agent-skills/vercel-cli-with-tokens",
@@ -2998,7 +2998,7 @@
     "Add environment variables"
    ],
    "example": "Deploy to Vercel using my access token.",
-   "installs": 192758
+   "installs": 192991
   },
   {
    "key": "vercel-labs/agent-skills/vercel-optimize",
@@ -3018,7 +3018,7 @@
     "Investigate slow routes"
    ],
    "example": "How can I reduce my Vercel hosting bill?",
-   "installs": 170318
+   "installs": 170562
   },
   {
    "key": "vercel-labs/agent-skills/web-design-guidelines",
@@ -3039,7 +3039,7 @@
     "Audit design and UX"
    ],
    "example": "Review my UI code for accessibility issues.",
-   "installs": 1016526
+   "installs": 1017380
   },
   {
    "key": "vercel-labs/agent-skills/writing-guidelines",
@@ -3060,7 +3060,7 @@
     "Audit documentation voice"
    ],
    "example": "Review my docs against the writing handbook.",
-   "installs": 168047
+   "installs": 168287
   },
   {
    "key": "anthropics/claude-plugins-official/access",
@@ -3615,7 +3615,7 @@
     "Fix project memory"
    ],
    "example": "Check and improve the CLAUDE.md file in this repo.",
-   "installs": 18400
+   "installs": 18500
   },
   {
    "key": "anthropics/claude-plugins-official/attack-surface-analysis",
@@ -3743,7 +3743,7 @@
     "Checking report findings against system deployment setups"
    ],
    "example": "Create a threat model for this repository based on how it is deployed.",
-   "installs": 767
+   "installs": 768
   },
   {
    "key": "anthropics/claude-plugins-official/cardputer-buddy",
@@ -4221,27 +4221,7 @@
     "Updating lists of available plugins"
    ],
    "example": "Set up a standard plugin folder structure and setup file for me.",
-   "installs": 408
-  },
-  {
-   "key": "openai/plugins/adobe-batch-edit-photos",
-   "name": "adobe-batch-edit-photos",
-   "repo": "openai/plugins",
-   "path": "plugins/adobe/skills/adobe-batch-edit-photos",
-   "desc": "Apply consistent photo adjustments across a set of images so they look like they were edited together. Use this skill whenever the user says \"make my photos look cohesive\", \"give all these the same style\", \"apply a warm and golden feel to all of these\", \"make this cinematic\", \"match the look across my photos\", \"edit all my travel photos the same way\", \"batch edit these\", \"make these consistent\", \"fix my phone photos\", or uploads a folder of photos and wants a unified, polished result. Also triggers for requests like \"apply a preset to all of these\", \"make these look professional\", or \"they wer",
-   "scripts": false,
-   "files": 3,
-   "tags": [
-    "media"
-   ],
-   "plain": "Apply consistent color and lighting adjustments across multiple photos so they share a matching style and look.",
-   "useFor": [
-    "Editing travel photos with a single visual style",
-    "Making a batch of phone pictures look cohesive",
-    "Applying a golden preset across photo sets"
-   ],
-   "example": "Make all the travel photos in this folder look cohesive with a warm style.",
-   "installs": 1
+   "installs": 410
   },
   {
    "key": "openai/plugins/adobe-create-mockups",
@@ -4261,7 +4241,7 @@
     "Preview design ideas on posters and business cards"
    ],
    "example": "Show how my new logo would look printed on a coffee mug and t-shirt.",
-   "installs": 3
+   "installs": 4
   },
   {
    "key": "openai/plugins/adobe-create-social-variations",
@@ -4281,7 +4261,7 @@
     "Crop videos for stories"
    ],
    "example": "Prepare this image for my Instagram feed",
-   "installs": 1
+   "installs": 2
   },
   {
    "key": "openai/plugins/adobe-design-from-template",
@@ -4302,7 +4282,7 @@
     "Making professional business cards and resumes"
    ],
    "example": "Design a poster for an upcoming event using a template.",
-   "installs": 4
+   "installs": 5
   },
   {
    "key": "openai/plugins/adobe-edit-quick-cut",
@@ -4321,7 +4301,7 @@
     "Shorten a video clip"
    ],
    "example": "Cut this video down into a highlight reel",
-   "installs": 3
+   "installs": 4
   },
   {
    "key": "openai/plugins/adobe-retouch-portraits",
@@ -4342,7 +4322,7 @@
     "Auto-correcting lighting on group portraits"
    ],
    "example": "Batch process and retouch all the headshots in this folder.",
-   "installs": 5
+   "installs": 6
   },
   {
    "key": "openai/plugins/airtable-cli",
@@ -4480,22 +4460,6 @@
    "example": "Predict the solubility for these SMILES strings"
   },
   {
-   "key": "openai/plugins/boltz-small-molecule-design",
-   "name": "boltz-small-molecule-design",
-   "repo": "openai/plugins",
-   "path": "plugins/boltz-api-cli/skills/boltz-small-molecule-design",
-   "desc": "Design new small-molecule binders with Boltz. Use when generating novel ligands or hits for a target without a fixed compound library. Not for screening existing molecules or one-off docking.",
-   "scripts": false,
-   "files": 3,
-   "tags": [],
-   "plain": "Design novel small-molecule binders and drug hits for a target.",
-   "useFor": [
-    "Generate new ligands",
-    "Design drug hits"
-   ],
-   "example": "Design new small-molecule binders for the target"
-  },
-  {
    "key": "openai/plugins/boltz-small-molecule-screen",
    "name": "boltz-small-molecule-screen",
    "repo": "openai/plugins",
@@ -4543,7 +4507,7 @@
     "Design system intents"
    ],
    "example": "Design a system shortcut for my app actions",
-   "installs": 118
+   "installs": 119
   },
   {
    "key": "openai/plugins/ios-debugger-agent",
@@ -4563,7 +4527,7 @@
     "Diagnose runtime errors"
    ],
    "example": "Build and run my mobile app on the simulator",
-   "installs": 126
+   "installs": 127
   },
   {
    "key": "openai/plugins/ios-ettrace-performance",
@@ -4581,7 +4545,7 @@
     "Compare performance traces to identify latency causes"
    ],
    "example": "Analyze this iOS Simulator trace profile to find what is delaying app launch.",
-   "installs": 105
+   "installs": 106
   },
   {
    "key": "openai/plugins/ios-memgraph-leaks",
@@ -4618,7 +4582,7 @@
     "View live SwiftUI previews"
    ],
    "example": "Show me my app running in the browser right now.",
-   "installs": 70
+   "installs": 71
   },
   {
    "key": "openai/plugins/swiftui-liquid-glass",
@@ -4632,14 +4596,14 @@
     "media",
     "code"
    ],
-   "installs": 146,
    "plain": "Build and evaluate Liquid Glass user interfaces in SwiftUI, ensuring correct implementation, design quality, and smooth performance.",
    "useFor": [
     "Adding Liquid Glass styling to an app interface",
     "Checking interface correctness and performance",
     "Reviewing design fit for user interface components"
    ],
-   "example": "Review my app's Liquid Glass interface for correct design and performance."
+   "example": "Review my app's Liquid Glass interface for correct design and performance.",
+   "installs": 147
   },
   {
    "key": "openai/plugins/swiftui-performance-audit",
@@ -4660,7 +4624,7 @@
     "Fixing expensive updates causing laggy user interfaces"
    ],
    "example": "Audit my SwiftUI code to find out why scrolling feels choppy.",
-   "installs": 139
+   "installs": 140
   },
   {
    "key": "openai/plugins/swiftui-ui-patterns",
@@ -4681,7 +4645,7 @@
     "Managing user interface states and layouts"
    ],
    "example": "Help me structure the navigation and layout for this screen.",
-   "installs": 140
+   "installs": 141
   },
   {
    "key": "openai/plugins/swiftui-view-refactor",
@@ -4700,7 +4664,7 @@
     "Clean up data flow"
    ],
    "example": "Can you help me clean up this massive view file?",
-   "installs": 133
+   "installs": 134
   },
   {
    "key": "openai/plugins/appkit-interop",
@@ -4718,7 +4682,7 @@
     "Bridging interface components across system frameworks"
    ],
    "example": "Show me how to access the native window from my app interface.",
-   "installs": 176
+   "installs": 178
   },
   {
    "key": "openai/plugins/build-run-debug",
@@ -4738,7 +4702,7 @@
     "Diagnosing software build and execution failures"
    ],
    "example": "Diagnose why my Mac application fails during startup.",
-   "installs": 90
+   "installs": 91
   },
   {
    "key": "openai/plugins/liquid-glass",
@@ -4759,7 +4723,7 @@
     "Building translucent surfaces for Mac application menus"
    ],
    "example": "Help me design glass-style translucent surfaces for my Mac application interface.",
-   "installs": 140
+   "installs": 142
   },
   {
    "key": "openai/plugins/packaging-notarization",
@@ -4776,7 +4740,7 @@
     "Validate app packages"
    ],
    "example": "Help me get my Mac app ready for notarization.",
-   "installs": 147
+   "installs": 149
   },
   {
    "key": "openai/plugins/signing-entitlements",
@@ -4795,7 +4759,7 @@
     "Fix sandbox errors"
    ],
    "example": "Why is Gatekeeper blocking my Mac app?",
-   "installs": 153
+   "installs": 155
   },
   {
    "key": "openai/plugins/swiftpm-macos",
@@ -4815,7 +4779,7 @@
     "Executing Mac programs without Xcode"
    ],
    "example": "Build and run tests for my Mac package project.",
-   "installs": 79
+   "installs": 80
   },
   {
    "key": "openai/plugins/swiftui-patterns",
@@ -4826,14 +4790,14 @@
    "scripts": false,
    "files": 7,
    "tags": [],
-   "installs": 93,
    "plain": "Design and build desktop app screens, windows, toolbars, settings, and side panels tailored for Mac computers.",
    "useFor": [
     "Configuring Mac app windows and toolbars",
     "Creating settings screens and split view layouts",
     "Designing desktop inspectors and menu commands"
    ],
-   "example": "Help me design a Mac desktop layout with a toolbar and split view."
+   "example": "Help me design a Mac desktop layout with a toolbar and split view.",
+   "installs": 94
   },
   {
    "key": "openai/plugins/telemetry",
@@ -4851,7 +4815,7 @@
     "Setting up simple event logging inside an app"
    ],
    "example": "Set up basic event logging to monitor how my Mac app menus are used.",
-   "installs": 140
+   "installs": 142
   },
   {
    "key": "openai/plugins/test-triage",
@@ -4870,7 +4834,7 @@
     "Explain assertion errors"
    ],
    "example": "Why are my unit tests failing on macOS?",
-   "installs": 142
+   "installs": 144
   },
   {
    "key": "openai/plugins/view-refactor",
@@ -4889,7 +4853,7 @@
     "Tighten scene state"
    ],
    "example": "How do I reorganize this messy macOS view?",
-   "installs": 73
+   "installs": 74
   },
   {
    "key": "openai/plugins/window-management",
@@ -4906,7 +4870,7 @@
     "Set launch behavior"
    ],
    "example": "How do I make my macOS window borderless?",
-   "installs": 86
+   "installs": 87
   },
   {
    "key": "openai/plugins/frontend-app-builder",
@@ -4927,7 +4891,7 @@
     "Build creative websites"
    ],
    "example": "Can you build a modern landing page for my new product?",
-   "installs": 617
+   "installs": 618
   },
   {
    "key": "openai/plugins/frontend-testing-debugging",
@@ -4948,7 +4912,7 @@
     "Debug web console errors"
    ],
    "example": "Why is this button overlapping the text on mobile screens?",
-   "installs": 314
+   "installs": 315
   },
   {
    "key": "openai/plugins/react-best-practices",
@@ -4970,7 +4934,7 @@
     "Refactoring web components for better performance"
    ],
    "example": "Review my React component code to make it load faster.",
-   "installs": 119
+   "installs": 120
   },
   {
    "key": "openai/plugins/shadcn",
@@ -4990,7 +4954,7 @@
     "Setting up projects with ready-made component presets"
    ],
    "example": "Add a button component to my project and fix its styling.",
-   "installs": 132
+   "installs": 133
   },
   {
    "key": "openai/plugins/stripe-best-practices",
@@ -5009,7 +4973,7 @@
     "Configure payment processing systems"
    ],
    "example": "How should I set up recurring monthly billing with Stripe?",
-   "installs": 59
+   "installs": 60
   },
   {
    "key": "openai/plugins/supabase-postgres-best-practices",
@@ -5029,7 +4993,7 @@
     "Adjusting database configuration settings"
    ],
    "example": "Help me optimize this slow Postgres query and review the database schema.",
-   "installs": 73
+   "installs": 74
   },
   {
    "key": "openai/plugins/accessibility-and-inclusive-visualization",
@@ -5051,7 +5015,7 @@
     "Check keyboard support"
    ],
    "example": "How can I make this chart accessible for screen readers?",
-   "installs": 40
+   "installs": 41
   },
   {
    "key": "openai/plugins/canvas2d-data-visualization",
@@ -5093,7 +5057,7 @@
     "Designing scroll-driven animated charts"
    ],
    "example": "Build a custom interactive chart with detailed annotations for my web page.",
-   "installs": 64
+   "installs": 66
   },
   {
    "key": "openai/plugins/dashboards-and-real-time-visualization",
@@ -5111,7 +5075,7 @@
     "Designing interactive views for large datasets"
    ],
    "example": "Design a real-time dashboard to monitor live server metrics and streaming data.",
-   "installs": 96
+   "installs": 97
   },
   {
    "key": "openai/plugins/data-visualization",
@@ -5133,7 +5097,7 @@
     "Create visual layouts"
    ],
    "example": "What type of chart should I use for survey results?",
-   "installs": 126
+   "installs": 127
   },
   {
    "key": "openai/plugins/gantt-chart-visualization",
@@ -5154,7 +5118,7 @@
     "Build timeline charts"
    ],
    "example": "How do I set up a project timeline chart?",
-   "installs": 33
+   "installs": 36
   },
   {
    "key": "openai/plugins/geospatial-and-cartographic-visualization",
@@ -5172,7 +5136,7 @@
     "Display location data"
    ],
    "example": "How do I create a map showing store locations?",
-   "installs": 71
+   "installs": 72
   },
   {
    "key": "openai/plugins/grammar-of-graphics-and-declarative-visualization",
@@ -5190,7 +5154,7 @@
     "Design simple graphs"
    ],
    "example": "Can you make a simple line chart using Vega-Lite?",
-   "installs": 16
+   "installs": 17
   },
   {
    "key": "openai/plugins/node-link-and-diagram-layout",
@@ -5210,7 +5174,7 @@
     "Preventing overlapping boxes in connected decision trees"
    ],
    "example": "Automatically rearrange my messy flowchart so the lines do not cross over each other.",
-   "installs": 43
+   "installs": 44
   },
   {
    "key": "openai/plugins/react-and-nextjs-data-visualization",
@@ -5231,7 +5195,7 @@
     "Render dashboard components"
    ],
    "example": "How do I put this chart component into my Next.js page?",
-   "installs": 46
+   "installs": 47
   },
   {
    "key": "openai/plugins/reports-pdfs-and-slide-automation",
@@ -5287,7 +5251,7 @@
     "Visualize statistical data"
    ],
    "example": "How do I show confidence intervals on this bar chart?",
-   "installs": 39
+   "installs": 40
   },
   {
    "key": "openai/plugins/testing-data-visualizations",
@@ -5308,7 +5272,7 @@
     "Verifying interactive dashboard components"
    ],
    "example": "Set up visual regression tests to ensure our analytics dashboards render charts correctly.",
-   "installs": 54
+   "installs": 55
   },
   {
    "key": "openai/plugins/threejs-data-visualization",
@@ -5328,7 +5292,7 @@
     "Create spatial views"
    ],
    "example": "Can you create a 3D scatter plot using Three.js?",
-   "installs": 59
+   "installs": 60
   },
   {
    "key": "openai/plugins/typescript-data-visualization-engineering",
@@ -5371,26 +5335,7 @@
     "Map database schemas"
    ],
    "example": "Draw a sequence diagram for our user login flow.",
-   "installs": 89
-  },
-  {
-   "key": "openai/plugins/visualization-strategy-and-critique",
-   "name": "visualization-strategy-and-critique",
-   "repo": "openai/plugins",
-   "path": "plugins/build-web-data-visualization/skills/visualization-strategy-and-critique",
-   "desc": "Choose, lay out, critique, and explain data visualizations. Use when the user asks what visualization fits a dataset or goal, how a chart, dashboard, operational workspace, UML-like diagram, or software architecture diagram should be composed or interacted with, asks for visual page design, a layout mockup, generated large-screen and mobile concept images, or to be shown what a visualization could look like, when domain-native contextual surfaces or graphical backgrounds may help, when scrollytelling or parallax might be appropriate, wants a critique of an existing visualization, or needs guid",
-   "scripts": false,
-   "files": 5,
-   "tags": [
-    "media"
-   ],
-   "plain": "Design and critique data charts, dashboards, and visual layouts.",
-   "useFor": [
-    "Pick the right chart",
-    "Review dashboard layouts"
-   ],
-   "example": "What kind of chart should I use for this sales data?",
-   "installs": 64
+   "installs": 90
   },
   {
    "key": "openai/plugins/canva-brand-check",
@@ -5411,7 +5356,7 @@
     "Check font consistency"
    ],
    "example": "Is this slide deck on brand?",
-   "installs": 5
+   "installs": 6
   },
   {
    "key": "openai/plugins/canva-branded-presentation",
@@ -5452,7 +5397,7 @@
     "Autofill templates from spreadsheets"
    ],
    "example": "Bulk create designs from this CSV file.",
-   "installs": 2
+   "installs": 3
   },
   {
    "key": "openai/plugins/canva-design-feedback",
@@ -5492,7 +5437,7 @@
     "Replace design images"
    ],
    "example": "Change the title text on my Canva poster.",
-   "installs": 4
+   "installs": 5
   },
   {
    "key": "openai/plugins/canva-implement-feedback",
@@ -5512,7 +5457,7 @@
     "Fix design feedback"
    ],
    "example": "Implement the feedback left on my presentation.",
-   "installs": 4
+   "installs": 5
   },
   {
    "key": "openai/plugins/canva-resize-for-social-media",
@@ -5529,7 +5474,7 @@
     "Adapt for Facebook"
    ],
    "example": "Resize this design for all social media platforms.",
-   "installs": 2
+   "installs": 3
   },
   {
    "key": "openai/plugins/canva-translate-design",
@@ -5567,25 +5512,7 @@
     "Repair connection errors"
    ],
    "example": "Connect ChatCut Desktop so I can use it.",
-   "installs": 6
-  },
-  {
-   "key": "openai/plugins/circleci-builds",
-   "name": "circleci-builds",
-   "repo": "openai/plugins",
-   "path": "plugins/circleci/skills/builds",
-   "desc": "Diagnose and fix failing CircleCI builds quickly and safely. Use when users ask to investigate failed CircleCI jobs, triage flaky pipelines, identify root causes from logs, and implement minimal fixes in configuration, test setup, or build-related code paths.",
-   "scripts": false,
-   "files": 2,
-   "tags": [
-    "code"
-   ],
-   "plain": "Diagnose and fix broken software build pipelines quickly and safely.",
-   "useFor": [
-    "Investigate failed jobs",
-    "Fix pipeline errors"
-   ],
-   "example": "Why did my CircleCI build fail today?"
+   "installs": 7
   },
   {
    "key": "openai/plugins/chunk",
@@ -5626,27 +5553,7 @@
     "Validate setup settings locally before running"
    ],
    "example": "Check why my latest build workflow failed and rerun the job.",
-   "installs": 4
-  },
-  {
-   "key": "openai/plugins/circleci-config",
-   "name": "circleci-config",
-   "repo": "openai/plugins",
-   "path": "plugins/circleci/skills/config",
-   "desc": "Optimize CircleCI configuration for speed, reliability, and maintainability. Use when users ask to improve `.circleci/config.yml`, reduce CI runtime, tune caching/workspaces/parallelism, remove pipeline waste, or fix flaky pipeline behavior caused by configuration choices.",
-   "scripts": false,
-   "files": 5,
-   "tags": [
-    "code",
-    "automate"
-   ],
-   "plain": "Improve automated build pipelines to make software testing faster, more reliable, and less wasteful.",
-   "useFor": [
-    "Reducing pipeline execution time and resource waste",
-    "Fixing unreliable or failing automated test pipelines",
-    "Optimizing build configuration files and caching"
-   ],
-   "example": "Help me speed up my build pipeline and fix flaky test steps."
+   "installs": 5
   },
   {
    "key": "openai/plugins/agents-sdk",
@@ -5667,7 +5574,7 @@
     "Building real-time interactive web apps"
    ],
    "example": "Build an AI chat application on Cloudflare Workers with real-time updates.",
-   "installs": 49
+   "installs": 50
   },
   {
    "key": "openai/plugins/building-ai-agent-on-cloudflare",
@@ -5686,7 +5593,7 @@
     "Deploy worker tasks"
    ],
    "example": "Build an AI agent that runs on Cloudflare Workers.",
-   "installs": 4
+   "installs": 5
   },
   {
    "key": "openai/plugins/building-mcp-server-on-cloudflare",
@@ -5707,7 +5614,7 @@
     "Deploying servers to Cloudflare Workers"
    ],
    "example": "Create a remote tool server on Cloudflare Workers with OAuth authentication.",
-   "installs": 5
+   "installs": 6
   },
   {
    "key": "openai/plugins/cloudflare",
@@ -5728,7 +5635,7 @@
     "Deploying web apps and serverless code"
    ],
    "example": "Help me set up database storage and security rules on Cloudflare.",
-   "installs": 12
+   "installs": 13
   },
   {
    "key": "openai/plugins/durable-objects",
@@ -5747,7 +5654,7 @@
     "Create multiplayer games"
    ],
    "example": "Create a durable object for a live chat room.",
-   "installs": 2
+   "installs": 3
   },
   {
    "key": "alirezarezvani/claude-skills/agent-launcher-orchestrator",
@@ -5996,7 +5903,7 @@
     "Review an assistant instruction file"
    ],
    "example": "Can you review this new instruction file for accuracy?",
-   "installs": 752
+   "installs": 754
   },
   {
    "key": "EveryInc/compound-engineering-plugin/afg",
@@ -6017,7 +5924,7 @@
     "Configure contributor guidelines for automated project tasks"
    ],
    "example": "Set up autonomous mode for this repository with a basic token budget.",
-   "installs": 83
+   "installs": 85
   },
   {
    "key": "EveryInc/compound-engineering-plugin/ce-babysit-pr",
@@ -6055,7 +5962,7 @@
     "Compare different design options"
    ],
    "example": "Create two competing solutions for this feature brief.",
-   "installs": 616
+   "installs": 618
   },
   {
    "key": "EveryInc/compound-engineering-plugin/ce-brainstorm",
@@ -6283,7 +6190,7 @@
     "Understand why a skill misbehaved or failed"
    ],
    "example": "What command should I use next and why did that skill misbehave?",
-   "installs": 273
+   "installs": 275
   },
   {
    "key": "EveryInc/compound-engineering-plugin/ce-ideate",
@@ -6320,7 +6227,7 @@
     "Make draft prose sound plain"
    ],
    "example": "Rewrite this text so it sounds more natural.",
-   "installs": 714
+   "installs": 715
   },
   {
    "key": "EveryInc/compound-engineering-plugin/ce-optimize",
@@ -6472,7 +6379,7 @@
     "Answering critical workflow questions"
    ],
    "example": "Build a quick throwaway prototype to test how this checkout flow feels.",
-   "installs": 868
+   "installs": 870
   },
   {
    "key": "EveryInc/compound-engineering-plugin/ce-resolve-pr-feedback",
@@ -6513,7 +6420,7 @@
     "Run a postmortem on recent assistant mistakes"
    ],
    "example": "Review our recent assistant sessions and fix any rules that caused unnecessary mistakes.",
-   "installs": 227
+   "installs": 229
   },
   {
    "key": "EveryInc/compound-engineering-plugin/ce-retune",
@@ -6533,7 +6440,7 @@
     "Measuring skill performance changes"
    ],
    "example": "Retune our skill corpus for the new model using the benchmark harness.",
-   "installs": 932
+   "installs": 934
   },
   {
    "key": "EveryInc/compound-engineering-plugin/ce-riffrec-feedback-analysis",
@@ -6757,7 +6664,7 @@
     "Simplifying difficult shared links"
    ],
    "example": "Explain that last message in plain English so I can understand it.",
-   "installs": 533
+   "installs": 535
   },
   {
    "key": "pbakaus/impeccable/impeccable",
@@ -6779,7 +6686,7 @@
     "Audit dashboard accessibility and contrast"
    ],
    "example": "Can you review this landing page design and suggest ways to improve the layout?",
-   "installs": 508488
+   "installs": 508980
   },
   {
    "key": "wshobson/agents/screen-reader-testing",
@@ -7335,7 +7242,7 @@
     "Create reusable templates"
    ],
    "example": "Can you create a workflow that automatically runs my tests whenever I push code?",
-   "installs": 19500
+   "installs": 19600
   },
   {
    "key": "wshobson/agents/gitlab-ci-patterns",
@@ -7879,7 +7786,7 @@
     "Improve database performance"
    ],
    "example": "Help me optimize this slow SQL query.",
-   "installs": 22000
+   "installs": 22100
   },
   {
    "key": "wshobson/agents/turborepo-caching",
@@ -8235,7 +8142,7 @@
     "Standardize UI patterns"
    ],
    "example": "Build a responsive button component using Tailwind CSS.",
-   "installs": 80839
+   "installs": 80884
   },
   {
    "key": "wshobson/agents/godot-gdscript-patterns",

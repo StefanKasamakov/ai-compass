@@ -33476,5 +33476,173 @@
   "repo": "OnlyTerp/TerpPilot",
   "at": "2026-12-23",
   "source": "trending"
+ },
+ "mlflow/mlflow": {
+  "cat": "evals",
+  "kind": "AI engineering platform",
+  "what": "An open-source platform to trace, evaluate, monitor, and manage prompts and models for AI applications.",
+  "why": "It solves the difficulty of debugging complex AI workflows and tracking model quality over time. Reach for it when you need detailed execution traces, systematic prompt evaluations, and central model management.",
+  "level": "dev",
+  "start": "uvx mlflow server",
+  "caution": "",
+  "alts": [
+   "langfuse/langfuse",
+   "Arize-ai/phoenix",
+   "comet-ml/opik"
+  ],
+  "packages": [
+   "mlflow"
+  ],
+  "plain": "A dashboard that records how your AI tools respond, checks their quality, and tracks overall usage.",
+  "tags": [
+   "monitor",
+   "save",
+   "supercharge"
+  ],
+  "useFor": [
+   "Trace and debug AI model calls and agent workflows in real time",
+   "Evaluate prompt variations and track quality metrics before deploying",
+   "Manage model deployments and route provider requests centrally"
+  ],
+  "steps": [
+   "Start the MLflow server locally using `uvx mlflow server`.",
+   "Set the tracking URI in Python and enable autologging for your AI framework.",
+   "Run your code and inspect execution traces at `http://localhost:5000`."
+  ],
+  "repo": "mlflow/mlflow",
+  "at": "2026-12-24",
+  "source": "trending"
+ },
+ "manurueda/dardo": {
+  "cat": "coding",
+  "kind": "Voice computer agent",
+  "what": "An open-source voice and screen agent for macOS that controls your computer using your Claude or ChatGPT plan.",
+  "why": "Useful for hands-free computer control and executing complex multi-step workflows using natural voice commands on a Mac.",
+  "level": "setup",
+  "start": "open /Applications/Dardo.app",
+  "caution": "This tool reuses consumer subscription logins (Claude, ChatGPT) as an API or pools free tiers, which may break the provider's terms and risk the account.",
+  "alts": [
+   "anthropics/claude-code",
+   "openinterpreter/openinterpreter",
+   "OpenHands/OpenHands"
+  ],
+  "packages": [],
+  "plain": "A voice-controlled assistant for your Mac that looks at your screen and clicks or types for you.",
+  "tags": [
+   "code",
+   "automate",
+   "research"
+  ],
+  "useFor": [
+   "Control your Mac entirely with your voice",
+   "Automate repetitive tasks across different desktop applications",
+   "Search the screen and click elements by speaking"
+  ],
+  "steps": [
+   "Download the Dardo for Mac zip file from the releases page and drag the app to your Applications folder.",
+   "Open Dardo and grant the requested macOS permissions for microphone, accessibility, and screen recording.",
+   "Ensure Claude Code is installed and signed in on your system.",
+   "Start speaking to your Mac to issue commands, such as saying open Notes."
+  ],
+  "repo": "manurueda/dardo",
+  "at": "2026-12-24",
+  "source": "trending"
+ },
+ "ZackO2o/WenFeng": {
+  "cat": "local",
+  "kind": "Rust Inference Engine",
+  "what": "An unquantized, zero-crate Rust and Blackwell CUDA inference engine for running DeepSeek-V4.1-Flash weights directly on NVIDIA DGX Spark hardware.",
+  "why": "It allows local server execution of large mixture-of-experts models from standard safetensors without dropping to lossy quantized formats.",
+  "level": "dev",
+  "start": "",
+  "caution": "Requires specialized 4x NVIDIA DGX Spark (GB10) hardware with Blackwell sm_121a architecture and advanced RoCEv2 networking setup.",
+  "alts": [
+   "vllm-project/vllm",
+   "ollama/ollama",
+   "vllm-project/sglang"
+  ],
+  "packages": [],
+  "plain": "Runs large AI models directly on specialized graphics cards [GPU] using custom low-level code without extra software packages.",
+  "tags": [
+   "code",
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Run unquantized DeepSeek models on local hardware",
+   "Execute high-speed lossless token prefill workloads",
+   "Serve OpenAI-compatible benchmark endpoints locally"
+  ],
+  "steps": [
+   "Clone the repository and prepare your 4x NVIDIA DGX Spark cluster environment.",
+   "Configure your switchless 16x 200GbE or switched dual-rail ConnectX-7 RoCEv2 networking.",
+   "Point the engine to your official Hugging Face safetensors and tokenizer.json files to start serving."
+  ],
+  "repo": "ZackO2o/WenFeng",
+  "at": "2026-12-24",
+  "source": "trending"
+ },
+ "ZeeMaicee/project-blueprint": {
+  "cat": "harness",
+  "kind": "Project planning skill",
+  "what": "A portable agent skill that turns project ideas or existing codebases into structured specifications, checklists, and execution plans before any code is written.",
+  "why": "Use this tool to prevent AI coding assistants from guessing requirements by automatically generating comprehensive documentation and security gates.",
+  "level": "setup",
+  "start": "./scripts/scaffold.sh",
+  "caution": "Requires manual review of generated documents and adherence to strict pre-execution readiness checklists.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex"
+  ],
+  "packages": [],
+  "plain": "A tool that makes artificial intelligence write detailed project plans and checklists before building your software.",
+  "tags": [
+   "docs",
+   "code",
+   "automate"
+  ],
+  "useFor": [
+   "Generate comprehensive project documentation suites",
+   "Establish security gates before writing code",
+   "Manage greenfield and brownfield software projects"
+  ],
+  "steps": [
+   "Run the scaffold script to set up your project directory structure.",
+   "Answer discovery prompts to select your project mode and tech stack.",
+   "Validate generated documents and review the phased execution plan."
+  ],
+  "repo": "ZeeMaicee/project-blueprint",
+  "at": "2026-12-24",
+  "source": "trending"
+ },
+ "NanmiCoder/VibeBar": {
+  "cat": "coding",
+  "kind": "desktop monitor app",
+  "what": "A desktop app that tracks usage quotas, request speeds, and token counts for twelve AI coding command-line tools.",
+  "why": "To monitor your remaining AI quotas and usage analytics across multiple different developer tools in one dashboard.",
+  "level": "easy",
+  "start": "Download the latest release from GitHub Releases and open the app.",
+  "caution": "Some tracked tools may use consumer login sessions, which can risk your account if automated or queried heavily.",
+  "alts": [],
+  "packages": [],
+  "plain": "A menu bar app that displays your remaining AI subscription limits and tracks how many words you use.",
+  "tags": [
+   "code",
+   "save",
+   "private"
+  ],
+  "useFor": [
+   "Monitor remaining AI subscription quotas",
+   "Track daily token usage analytics",
+   "View offline request speed benchmarks"
+  ],
+  "steps": [
+   "Download the installer for your operating system from the releases page.",
+   "Open the app to view the desktop telemetry bar and tray monitor.",
+   "Select your preferred visible sources and quota alert thresholds in settings."
+  ],
+  "repo": "NanmiCoder/VibeBar",
+  "at": "2026-12-24",
+  "source": "trending"
  }
 }
