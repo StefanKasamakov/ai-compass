@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-24T06:18:13.121Z",
+ "updated": "2026-12-24T18:52:29.494Z",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "OpenAI has banned composing music in Codex",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "date": "2026-12-24T12:47:51Z",
+   "discuss": "https://news.ycombinator.com/item?id=51036911",
+   "summary": "OpenAI introduced restrictions in Codex that prevent the coding tool from generating code that composes musical works.",
+   "tags": [
+    "coding",
+    "product"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://s.microlink.io/?c=1&o1=ro&url=https%3A%2F%2Fshare.redd.it%2Fpreview%2Fpost%2F1ysbqke%3Fshare%3DXaka189pakxrnualJJL87",
+   "viaBrowser": true
+  },
   {
    "source": "GitHub release",
    "title": "Claude Code v2.1.358",
@@ -164,6 +180,21 @@
    "audience": "dev",
    "image": "",
    "viaBrowser": true
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "date": "2026-12-22T20:11:22Z",
+   "discuss": "https://news.ycombinator.com/item?id=51012583",
+   "summary": "An open-source protocol called PCP allows in-browser language models to safely access and edit local files using a web link.",
+   "tags": [
+    "mcp",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://repository-images.githubusercontent.com/1504335604/73ba33aa-ee2a-469d-9307-54f9ce8651e9"
   },
   {
    "source": "Hacker News",
@@ -2216,33 +2247,6 @@
    "big": false,
    "ai": true,
    "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
-   "date": "2026-12-15",
-   "title": "Making Claude Science easier to use and share",
-   "summary": "Anthropic updated Claude Science to integrate seamlessly with existing Claude projects and tools. This makes it easier for researchers to collaborate and run specialized workflows inside their regular workspace.",
-   "tags": [
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share/opengraph-image/og"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/salesforce-in-claude",
-   "date": "2026-12-15",
-   "title": "Salesforce in Claude",
-   "summary": "Anthropic released a native Salesforce integration for Claude, enabling users to manage CRM records, research accounts, and prep calls within the chat interface. This brings agentic business actions directly into daily Claude chats.",
-   "tags": [
-    "skills",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/salesforce-in-claude/opengraph-image/og"
   }
  ]
 }
