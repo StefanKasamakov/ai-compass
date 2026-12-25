@@ -33987,5 +33987,109 @@
   "repo": "0x0funky/agent-sprite-forge",
   "at": "2026-12-25",
   "source": "trending"
+ },
+ "ccch1mneyyy/dsh-TUI": {
+  "cat": "harness",
+  "kind": "Terminal UI plugin",
+  "what": "A terminal user interface plugin for DeepSeek Harness, Claude, and Codex featuring side-by-side diffs, mouse controls, and animated status companions.",
+  "why": "Command-line coding agents can feel clumsy when reviewing large diffs or sub-agent progress. This tool organizes agent output into a split terminal workspace with clickable panels.",
+  "level": "setup",
+  "start": "npm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui",
+  "caution": "The default Windows profile runs with full access and no command approval prompts, which can execute unsafe commands in untrusted directories.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "anomalyco/opencode"
+  ],
+  "packages": [
+   "@deepseek-ai/dsh",
+   "@deepseek-harness-tui/dsh-tui"
+  ],
+  "plain": "A terminal screen interface that adds mouse clicks, side panels, and visual diffs to your AI coding tools.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Inspect side-by-side code diffs and streaming thoughts in terminal",
+   "Switch between DeepSeek Harness, Claude, and Codex coding engines",
+   "Manage multi-agent teams and track tasks in a collapsible sidebar"
+  ],
+  "steps": [
+   "Install the core package with `npm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui`.",
+   "Launch the interface by running `dsh-tui` in your terminal.",
+   "Sign in using `/auth` or set your provider key to begin coding."
+  ],
+  "repo": "ccch1mneyyy/dsh-TUI",
+  "at": "2026-12-25",
+  "source": "trending"
+ },
+ "malhotradarya/chatdev": {
+  "cat": "frameworks",
+  "kind": "Multi-agent coding framework",
+  "what": "A Python framework that sets up teams of virtual role-based agents to collaboratively plan, write, and review software apps.",
+  "why": "Building software from scratch often requires manually breaking down tasks and drafting boilerplate code. Reach for this when you want to simulate a full software development team to transform high-level requirements into runnable code.",
+  "level": "dev",
+  "start": "",
+  "caution": "The project license status is listed as unspecified in repository metadata; check its terms before using in commercial projects.",
+  "alts": [
+   "crewAIInc/crewAI",
+   "microsoft/autogen",
+   "OpenHands/OpenHands"
+  ],
+  "packages": [],
+  "plain": "Organizes a team of software helpers that talk to each other to turn your ideas into computer code.",
+  "tags": [
+   "code",
+   "apps",
+   "automate"
+  ],
+  "useFor": [
+   "Generate code using virtual role-based developer teams",
+   "Decompose project briefs into structured task steps",
+   "Review draft code through automated virtual reviewer steps"
+  ],
+  "steps": [
+   "Open the reference documentation page from the repository setup links.",
+   "Write a concise project brief clearly naming your preferred technology stack and storage layer.",
+   "Execute the chat-chain process to let role agents plan and write your project draft."
+  ],
+  "repo": "malhotradarya/chatdev",
+  "at": "2026-12-25",
+  "source": "trending"
+ },
+ "masonzhou848/agno-agents": {
+  "cat": "frameworks",
+  "kind": "Multi-agent framework CLI",
+  "what": "A framework and command-line tool for coordinating multi-agent AI teams with explicit tool permissions and execution logging.",
+  "why": "It handles multi-step automation by delegating sub-tasks across specialized AI agents. Reach for it when you need structured handoffs, session replays, and granular tool controls across a team of agents.",
+  "level": "dev",
+  "start": "agno init",
+  "caution": "The repository metadata lacks an explicit license file and links to an external third-party download page.",
+  "alts": [
+   "agno-agi/agno",
+   "crewAIInc/crewAI",
+   "microsoft/autogen"
+  ],
+  "packages": [],
+  "plain": "A tool that helps multiple AI assistants work together on your computer to finish multi-step tasks.",
+  "tags": [
+   "automate",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Orchestrate multi-agent AI teams for complex workflows",
+   "Debug agent handoffs and tool permissions using logs",
+   "Replay and export execution history for reviews"
+  ],
+  "steps": [
+   "Scaffold a new project folder using `agno init`",
+   "Specify agent roles and explicit tool permissions in your configuration",
+   "Run your agent team with verbose logging using `agno run`"
+  ],
+  "repo": "masonzhou848/agno-agents",
+  "at": "2026-12-25",
+  "source": "trending"
  }
 }

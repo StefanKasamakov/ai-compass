@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:46:18.996Z",
+ "updated": "2026-12-25T18:46:50.283Z",
  "window": "last 30 days",
  "repos": {
   "ruvnet/ruflo": {
@@ -805,6 +805,22 @@
     "pypi:loci-rag"
    ]
   },
+  "earendil-works/pi": {
+   "npm": 39759641,
+   "pypi": 0,
+   "total": 39759641,
+   "packages": [
+    "npm:@earendil-works/pi-coding-agent"
+   ]
+  },
+  "INSANE0777/Awwwards-mcp": {
+   "npm": 24937,
+   "pypi": 0,
+   "total": 24937,
+   "packages": [
+    "npm:awwwards-mcp"
+   ]
+  },
   "ArtificialAnalysis/aa-agentperf-local": {
    "npm": 0,
    "pypi": 747,
@@ -830,20 +846,20 @@
     "npm:jevcore"
    ]
   },
+  "Ying-Kai-Liao/jev-browser": {
+   "npm": 2076,
+   "pypi": 0,
+   "total": 2076,
+   "packages": [
+    "npm:jev-browser"
+   ]
+  },
   "earthtojake/text-to-cad": {
    "npm": 0,
    "pypi": 32629,
    "total": 32629,
    "packages": [
     "pypi:cadgen"
-   ]
-  },
-  "qybaihe/mu": {
-   "npm": 2676,
-   "pypi": 0,
-   "total": 2676,
-   "packages": [
-    "npm:mu-agent"
    ]
   },
   "alanhuangyoo/OpenJev": {
@@ -920,15 +936,6 @@
     "npm:@moritzwilksch/diffle"
    ]
   },
-  "Sev7eEn7/dsh-sieve": {
-   "npm": 685,
-   "pypi": 0,
-   "total": 685,
-   "packages": [
-    "npm:dsh-sieve",
-    "npm:dsh-sieve-web"
-   ]
-  },
   "crow-hq/llm-wiki-v2": {
    "npm": 0,
    "pypi": 1554,
@@ -943,6 +950,14 @@
    "total": 867,
    "packages": [
     "pypi:new-term-radar"
+   ]
+  },
+  "techysy/CreditDaddy": {
+   "npm": 1154,
+   "pypi": 0,
+   "total": 1154,
+   "packages": [
+    "npm:creditdaddy"
    ]
   },
   "ifixai-ai/iFixAi": {
@@ -1099,14 +1114,6 @@
    "total": 98,
    "packages": [
     "npm:@outcrawl/scout"
-   ]
-  },
-  "ZiChuanLan/agent-purge": {
-   "npm": 4715,
-   "pypi": 0,
-   "total": 4715,
-   "packages": [
-    "npm:agent-purge"
    ]
   },
   "ComputerUseAgent/AutoCua": {
@@ -1470,22 +1477,6 @@
     "npm:ffmpeg-skill"
    ]
   },
-  "AI4XE/Parallax": {
-   "npm": 842,
-   "pypi": 0,
-   "total": 842,
-   "packages": [
-    "npm:parallax-dsh"
-   ]
-  },
-  "erkamyaman/rust-anything": {
-   "npm": 20716,
-   "pypi": 0,
-   "total": 20716,
-   "packages": [
-    "npm:rust-anything"
-   ]
-  },
   "Leonccaa/ReVolta": {
    "npm": 0,
    "pypi": 2241,
@@ -1521,14 +1512,6 @@
     "pypi:tamserve"
    ]
   },
-  "oriliz/agent-crop": {
-   "npm": 1482,
-   "pypi": 0,
-   "total": 1482,
-   "packages": [
-    "npm:agent-crop-dsh"
-   ]
-  },
   "Tracer-Cloud/opensre": {
    "npm": 0,
    "pypi": 127,
@@ -1561,16 +1544,6 @@
     "npm:agy-fast"
    ]
   },
-  "XinaTian/MROffice": {
-   "npm": 897,
-   "pypi": 0,
-   "total": 897,
-   "packages": [
-    "npm:mroffice-mcp",
-    "npm:mroffice-docs",
-    "npm:mroffice-core"
-   ]
-  },
   "sous-labs/songe": {
    "npm": 0,
    "pypi": 1074,
@@ -1585,30 +1558,6 @@
    "total": 4832,
    "packages": [
     "npm:antigravity-plugin-context-mode"
-   ]
-  },
-  "EL4CTEO/fast-anything": {
-   "npm": 14424,
-   "pypi": 0,
-   "total": 14424,
-   "packages": [
-    "npm:@el4cteo/fast-anything"
-   ]
-  },
-  "ngocanhnckh/renderlint": {
-   "npm": 1897,
-   "pypi": 0,
-   "total": 1897,
-   "packages": [
-    "npm:@yitec/renderlint"
-   ]
-  },
-  "erkamyaman/unslop-anything": {
-   "npm": 17957,
-   "pypi": 0,
-   "total": 17957,
-   "packages": [
-    "npm:unslop-anything"
    ]
   },
   "TIGER-AI-Lab/WebsiteBench": {
@@ -1708,22 +1657,6 @@
     "npm:@yc-software/qm"
    ]
   },
-  "JimLiu/open-artifact": {
-   "npm": 7246,
-   "pypi": 0,
-   "total": 7246,
-   "packages": [
-    "npm:@open-artifact/harness-kit"
-   ]
-  },
-  "allswebtech/hoprig": {
-   "npm": 10428,
-   "pypi": 0,
-   "total": 10428,
-   "packages": [
-    "npm:hoprig"
-   ]
-  },
   "BitterSecurity/Decepticon": {
    "npm": 0,
    "pypi": 1707,
@@ -1748,18 +1681,10 @@
     "pypi:unsloth"
    ]
   },
-  "VoltAgent/awesome-design-md": {
-   "npm": 527,
-   "pypi": 0,
-   "total": 527,
-   "packages": [
-    "npm:awesome-design-md"
-   ]
-  },
   "andrewyng/openworker": {
-   "npm": 5374,
+   "npm": 0,
    "pypi": 43,
-   "total": 5417,
+   "total": 43,
    "packages": [
     "npm:@openworkerai/harness-sdk",
     "pypi:openworker"
@@ -1781,44 +1706,12 @@
     "npm:sculta-3d"
    ]
   },
-  "EL4CTEO/rust-blender-mcp": {
-   "npm": 9995,
-   "pypi": 0,
-   "total": 9995,
-   "packages": [
-    "npm:@el4cteo/rust-blender-mcp"
-   ]
-  },
-  "magicapple123/workbuddy-shift": {
-   "npm": 7611,
-   "pypi": 0,
-   "total": 7611,
-   "packages": [
-    "npm:workbuddy-shift"
-   ]
-  },
-  "hindsightai/hindsight": {
-   "npm": 296812,
-   "pypi": 0,
-   "total": 296812,
-   "packages": [
-    "npm:@vectorize-io/hindsight-client"
-   ]
-  },
   "langbot-app/LangBot": {
    "npm": 0,
    "pypi": 5175,
    "total": 5175,
    "packages": [
     "pypi:langbot"
-   ]
-  },
-  "meka-im/google-trends-for-agent": {
-   "npm": 9035,
-   "pypi": 0,
-   "total": 9035,
-   "packages": [
-    "npm:google-trends-for-agent"
    ]
   },
   "novaspivack/eos": {
@@ -1846,9 +1739,9 @@
    ]
   },
   "koala73/worldmonitor": {
-   "npm": 1854,
+   "npm": 0,
    "pypi": 997,
-   "total": 2851,
+   "total": 997,
    "packages": [
     "npm:worldmonitor",
     "pypi:worldmonitor-sdk"
@@ -2028,14 +1921,6 @@
     "pypi:intelligent-model-router"
    ]
   },
-  "nanafy/memhole": {
-   "npm": 5872,
-   "pypi": 0,
-   "total": 5872,
-   "packages": [
-    "npm:memhole"
-   ]
-  },
   "openhackai/OpenHack": {
    "npm": 0,
    "pypi": 236,
@@ -2086,12 +1971,12 @@
     "pypi:pydantic-monty"
    ]
   },
-  "anthropics/sandbox-runtime": {
-   "npm": 3670561,
+  "ccch1mneyyy/dsh-TUI": {
+   "npm": 69675,
    "pypi": 0,
-   "total": 3670561,
+   "total": 69675,
    "packages": [
-    "npm:@anthropic-ai/sandbox-runtime"
+    "npm:@deepseek-harness-tui/dsh-tui"
    ]
   }
  }
