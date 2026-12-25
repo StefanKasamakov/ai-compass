@@ -33919,5 +33919,73 @@
   "repo": "hi-harness/hi-harness",
   "at": "2026-12-25",
   "source": "trending"
+ },
+ "google-gemini/demolab": {
+  "cat": "harness",
+  "kind": "agent skill pack",
+  "what": "A collection of curated agent skills from the Gemini team for frontend web design, deep research, and visual interactive demos.",
+  "why": "Coding assistants often produce generic websites or shallow research. Reach for this to give your agent specialized workflows for cited investigation and polished design.",
+  "level": "setup",
+  "start": "npx skills add google-gemini/demolab --skill deep-research",
+  "caution": "This is an experimental project and not an officially supported Google product.",
+  "alts": [
+   "google-gemini/gemini-skills",
+   "anthropics/knowledge-work-plugins",
+   "vercel-labs/skills"
+  ],
+  "packages": [],
+  "plain": "Ready-to-use recipes that teach your coding assistant how to build websites, craft diagrams, and conduct deep research.",
+  "tags": [
+   "research",
+   "apps",
+   "supercharge"
+  ],
+  "useFor": [
+   "Run deep cited multi-source web research with subagents",
+   "Design and build responsive web applications with polished typography",
+   "Create scroll-driven parallax storytelling websites and data visuals"
+  ],
+  "steps": [
+   "Install the skill into your assistant using `npx skills add google-gemini/demolab --skill deep-research`",
+   "Alternatively install in Claude Code via `/plugin install demolab@demolab`",
+   "Prompt your coding assistant with your research topic or frontend design task"
+  ],
+  "repo": "google-gemini/demolab",
+  "at": "2026-12-25",
+  "source": "trending"
+ },
+ "0x0funky/agent-sprite-forge": {
+  "cat": "harness",
+  "kind": "Game art agent skills",
+  "what": "Agent Sprite Forge adds skills to AI coding tools to convert simple text requests into 2D character sprites, action animations, maps, and playable browser games.",
+  "why": "Designing consistent 2D game artwork and animation loops manually requires significant time and art experience. Reach for this tool when you want your AI assistant to generate keyed, timed, and engine-ready game assets or interactive web prototypes.",
+  "level": "setup",
+  "start": "",
+  "caution": "",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "addyosmani/agent-skills"
+  ],
+  "packages": [],
+  "plain": "Adds skills to AI assistants to turn simple descriptions into 2D game characters and playable web games.",
+  "tags": [
+   "media",
+   "supercharge",
+   "apps"
+  ],
+  "useFor": [
+   "Generate animated 2D character sprite sets for games",
+   "Create interactive side-scroller and boss battle game scenes",
+   "Build living top-down maps with animated weather and foliage"
+  ],
+  "steps": [
+   "Install the plugin into your AI assistant like Claude Code or Codex",
+   "Prompt your assistant with a character or scene description",
+   "Let the processing script clean, key, and package the generated artwork"
+  ],
+  "repo": "0x0funky/agent-sprite-forge",
+  "at": "2026-12-25",
+  "source": "trending"
  }
 }
