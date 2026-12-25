@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-24T18:52:29.494Z",
+ "updated": "2026-12-25T06:19:23.427Z",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "date": "2026-12-24T20:02:13Z",
+   "discuss": "https://news.ycombinator.com/item?id=51042083",
+   "summary": "474 points, 208 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://opengraph.githubassets.com/c4e3ecf9805c19dd7e02c871669e805ce30db485ce5eed7ebf915a92dd9467f6/openai/codex/issues/70477"
+  },
+  {
+   "source": "GitHub",
+   "title": "Automations cron trigger and more in Copilot for JetBrains",
+   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "date": "2026-12-24T19:35:18.000Z",
+   "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Blog .",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/header.png"
+  },
   {
    "source": "Hacker News",
    "title": "OpenAI has banned composing music in Codex",
@@ -15,6 +38,31 @@
    "big": false,
    "ai": true,
    "image": "https://s.microlink.io/?c=1&o1=ro&url=https%3A%2F%2Fshare.redd.it%2Fpreview%2Fpost%2F1ysbqke%3Fshare%3DXaka189pakxrnualJJL87",
+   "viaBrowser": true
+  },
+  {
+   "source": "Latent Space",
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "url": "https://latent.space/p/ainews-agent-oversight/",
+   "date": "2026-12-24T08:09:05.000Z",
+   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "audience": "dev",
+   "image": "https://latent.space/og/card/post/ainews-agent-oversight/0c479dc98b6c87f802635068d6310d2443ae4bd9dabb5a04c20a7a03dbd3ad68.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+   "date": "2026-12-24T05:23:39Z",
+   "discuss": "https://news.ycombinator.com/item?id=51033607",
+   "summary": "198 points, 74 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://s.microlink.io/?c=1&o1=ro&url=https%3A%2F%2Fshare.redd.it%2Fpreview%2Fpost%2F1ysbqke",
    "viaBrowser": true
   },
   {
@@ -2196,57 +2244,6 @@
    "ai": true,
    "image": "",
    "viaBrowser": true
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "date": "2026-12-15T00:00:00.000Z",
-   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-   "summary": "Anthropic proposed seven policy principles for embedding independent evaluators directly inside frontier AI laboratories.",
-   "tags": [
-    "safety"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "date": "2026-12-15T00:00:00.000Z",
-   "title": "Disrupting a deceptive recruitment operation",
-   "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-   "url": "https://huggingface.co/blog/diffusersjs",
-   "date": "2026-12-15T00:00:00.000Z",
-   "summary": "Hugging Face launched Diffusers.js, enabling developers to run image, video, and audio generation models directly in web browsers. This allows web applications to deliver on-device media generation without backend GPU costs.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "url": "https://huggingface.co/blog/phonon-small",
-   "date": "2026-12-15T00:00:00.000Z",
-   "summary": "Hugging Face released Phonon, a suite of compact open-source text-to-speech models ranging from 12 MB to 22 MB. Users can run lightweight, natural-sounding voice generation locally on low-resource hardware.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png"
   }
  ]
 }

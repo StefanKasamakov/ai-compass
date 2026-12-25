@@ -1,97 +1,34 @@
 {
- "updated": "2026-12-24T18:52:29.494Z",
+ "updated": "2026-12-25T06:19:23.427Z",
  "items": [
   {
-   "repo": "pydantic/monty",
-   "stars": 9812,
-   "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
-   "created": "2023-05-28T11:13:38Z",
+   "repo": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+   "stars": 1229,
+   "desc": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
+   "created": "2026-12-22T09:24:35Z",
    "topics": [
-    "python",
-    "rust",
-    "sandbox",
-    "sandboxing"
+    "agent-harness",
+    "agent-orchestration",
+    "ai-agents",
+    "ai-desktop"
    ],
-   "lang": "Rust",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "anthropics/sandbox-runtime",
-   "stars": 8287,
-   "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-   "created": "2025-10-20T02:52:10Z",
-   "topics": [],
    "lang": "TypeScript",
    "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "thom-heinrich/piratecontextprotocol",
-   "stars": 745,
-   "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-   "created": "2026-12-20T12:23:43Z",
-   "topics": [
-    "agent-to-agent",
-    "ai-agents",
-    "capability-urls",
-    "hypermedia"
-   ],
-   "lang": "Python",
-   "sources": [
-    "Show HN"
-   ],
-   "hn": {
-    "points": 197,
-    "url": "https://news.ycombinator.com/item?id=51012583"
-   }
-  },
-  {
-   "repo": "sfumato-ai/seppia",
-   "stars": 1115,
-   "desc": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B, Qwen3.6-35B-A3B, NemoChonk-Nano-95B-A7B, Muse-Glimmer-1.5-30B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
-   "created": "2026-12-02T09:00:23Z",
-   "topics": [
-    "blackwell",
-    "cplusplus",
-    "cuda",
-    "gguf"
-   ],
-   "lang": "C++",
-   "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "adaptyteam/paywall-expert",
-   "stars": 979,
-   "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "created": "2026-12-24T01:17:11Z",
+   "repo": "hi-harness/hi-harness",
+   "stars": 688,
+   "desc": "Turn your harness into a personal agent that remembers your goals and proactively follows up.",
+   "created": "2026-11-30T13:47:11Z",
    "topics": [
-    "claude-code",
-    "claude-skills",
-    "paywall",
-    "pricing"
-   ],
-   "lang": "Python",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "mcncarl/yichen-research-skill",
-   "stars": 241,
-   "desc": "调研 Skill：去小红书、抖音等 16 个平台找真实评论，做竞品分析、选题和舆情。Open-source research Skill for Claude Code and Codex. Give it a topic, brand, company or account. It finds real posts and comments on 16 social platforms, looks up market data such as prices and financial reports, and writes a report that links to the original posts. Free sources first, paid data optional.",
-   "created": "2026-12-11T04:12:16Z",
-   "topics": [
+    "agent-harness",
+    "agent-memory",
     "agent-skills",
-    "bilibili",
-    "claude-code",
-    "claude-code-skills"
+    "ai-agents"
    ],
-   "lang": "Python",
+   "lang": "TypeScript",
    "sources": [
     "new on GitHub"
    ]

@@ -33850,5 +33850,74 @@
   "repo": "mcncarl/yichen-research-skill",
   "at": "2026-12-24",
   "source": "trending"
+ },
+ "xingrui7878-crypto/LokoSpace-AI-Desktop": {
+  "cat": "harness",
+  "kind": "Multi-agent desktop harness",
+  "what": "LokoSpace AI Desktop is a desktop workspace that connects local coding agents into team group chats, automated SOP workflows, and an AI plugin marketplace.",
+  "why": "It addresses the friction of coordinating multiple AI tools across separate windows. Reach for it when you want to connect local coding agents into joint group chats, build business SOP workflows with human approvals, or package custom AI plugins.",
+  "level": "setup",
+  "start": "npm ci",
+  "caution": "Full group chat functionality depends on having supported coding agent command line tools pre-installed and authenticated on your system.",
+  "alts": [
+   "stablyai/orca",
+   "smtg-ai/claude-squad",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "A desktop app that lets you run multiple AI assistants together to automate tasks and build custom tools.",
+  "tags": [
+   "automate",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Combine local coding agents into multi-agent desktop group chats",
+   "Create automated SOP workflows with mandatory human approval steps",
+   "Build and package custom AI plugins for desktop deployment"
+  ],
+  "steps": [
+   "Clone the LokoSpace repository to your local computer.",
+   "Install project dependencies by running `npm ci`.",
+   "Run the included quote adapter demonstration using `npm run demo:adapter`.",
+   "Launch the desktop app and connect your local coding agents."
+  ],
+  "repo": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+  "at": "2026-12-25",
+  "source": "trending"
+ },
+ "hi-harness/hi-harness": {
+  "cat": "harness",
+  "kind": "Proactive agent desktop wrapper",
+  "what": "hi harness converts coding agents into proactive personal desktop assistants that track goals and notify you when action is needed.",
+  "why": "Standard coding agents wait for your input and lose context across sessions. Use this tool when you want an agent to retain memory, track long-term tasks automatically, and send notifications only when decisions are required.",
+  "level": "easy",
+  "start": "",
+  "caution": "The Windows installer currently uses a self-signed test certificate that requires manual trust configuration.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "anomalyco/opencode"
+  ],
+  "packages": [],
+  "plain": "A desktop assistant that connects to your existing AI coding tool to remember goals and follow up automatically.",
+  "tags": [
+   "supercharge",
+   "automate",
+   "knowledge"
+  ],
+  "useFor": [
+   "Turn existing coding agents into proactive desktop assistants",
+   "Maintain long-term memory and goals across multiple chat sessions",
+   "Filter and defer notifications so you only handle key decisions"
+  ],
+  "steps": [
+   "Download the desktop app for macOS or Windows from the releases page",
+   "Connect your existing agent like Claude Code, Codex, or OpenCode",
+   "Create a goal to let the assistant track progress and trigger follow-ups"
+  ],
+  "repo": "hi-harness/hi-harness",
+  "at": "2026-12-25",
+  "source": "trending"
  }
 }
