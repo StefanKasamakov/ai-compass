@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "providers": {
   "anthropic": {
    "name": "Anthropic",
@@ -290,26 +290,26 @@
   {
    "id": "kimi",
    "p": "open",
-   "name": "Kimi K3.1 Pro",
+   "name": "Kimi K3.2 Flash",
    "tier": "Open",
    "best": "Strong all-rounder, good for agents.",
    "in": 0.3,
-   "out": 8,
+   "out": 1.2,
+   "price": "free*",
    "ctx": "1M",
-   "released": "2026-10-23",
-   "price": "free*"
+   "released": "2026-12-25"
   },
   {
    "id": "mistral",
    "p": "open",
-   "name": "Mistral Large 4",
+   "name": "Mistral 5 Flash",
    "tier": "Open",
    "best": "European, Apache-2.0, 1M context. Powerful flagship open model.",
-   "in": 0.7,
-   "out": 2.1,
+   "in": 0.08,
+   "out": 0.24,
+   "price": "free*",
    "ctx": "1M",
-   "released": "2026-10-06",
-   "price": "free*"
+   "released": "2026-12-17"
   }
  ]
 }
