@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:06:39.423Z",
+ "updated": "2026-12-26T13:21:04.883Z",
  "items": [
   {
    "source": "Simon Willison",
@@ -14,6 +14,36 @@
    "ai": true,
    "image": "",
    "viaBrowser": true
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "date": "2026-12-25T15:34:21Z",
+   "discuss": "https://news.ycombinator.com/item?id=51050528",
+   "summary": "A community discussion examining whether Anthropic utilizes opted-out user prompt data to train reinforcement learning models.",
+   "tags": [
+    "safety",
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://news.ycombinator.com/y18t.svg",
+   "viaBrowser": true
+  },
+  {
+   "source": "Simon Willison",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "date": "2026-12-25T11:31:54.000Z",
+   "summary": "Simon Willison outlined how he uses Claude Code and GitHub Actions to create and publish Datasette plugins.",
+   "tags": [
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg"
   },
   {
    "source": "Hacker News",
@@ -2217,31 +2247,6 @@
    "ai": true,
    "audience": "dev",
    "image": "https://latent.space/og/card/post/ainews-template-substack-style-6ccd999f58f86e89/11881c3d9ce1a3fe8d1413daa3d11c39b3861f589a37af9472d3c80180f95590.png"
-  },
-  {
-   "source": "OpenAI",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "date": "2026-12-15T06:00:00.000Z",
-   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "Hacker News",
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "date": "2026-12-15T00:41:50Z",
-   "discuss": "https://news.ycombinator.com/item?id=50899404",
-   "summary": "Developers on Hacker News evaluated GPT-6.3 Astra's performance in 3D object rendering and video generation.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
   }
  ]
 }

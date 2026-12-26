@@ -1,96 +1,64 @@
 {
- "updated": "2026-12-26T06:06:39.423Z",
+ "updated": "2026-12-26T13:21:04.883Z",
  "items": [
   {
-   "repo": "vunokfertoas/codex-jailbreak",
-   "stars": 1583,
-   "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
-   "created": "2026-12-21T22:18:06Z",
+   "repo": "opendatalab/MinerU",
+   "stars": 85865,
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "created": "2024-02-29T08:52:34Z",
    "topics": [
-    "ai-jailbreak",
-    "codex",
-    "codex-cli",
-    "codex-jailbreak"
+    "ai4science",
+    "document-analysis",
+    "docx",
+    "extract-data"
    ],
    "lang": "Python",
    "sources": [
-    "new on GitHub"
+    "GitHub Trending (daily)"
    ]
   },
   {
-   "repo": "xuliang2024/lowb",
-   "stars": 1222,
-   "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-   "created": "2026-12-16T14:46:24Z",
+   "repo": "sergebulaev/linkedin-skills",
+   "stars": 6947,
+   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "created": "2026-04-14T16:35:45Z",
    "topics": [
-    "ai",
-    "ai-agent",
-    "ai-pricing",
-    "ai-subscription"
-   ],
-   "lang": "TypeScript",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "flowith-ai/awesome-gpt-6.3-astra",
-   "stars": 1055,
-   "desc": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
-   "created": "2026-12-12T02:31:50Z",
-   "topics": [
+    "agent-skill",
     "agent-skills",
-    "ai-video",
-    "awesome",
-    "awesome-list"
-   ],
-   "lang": "JavaScript",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "HyunSeob/droidpod",
-   "stars": 993,
-   "desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-   "created": "2026-12-10T03:10:12Z",
-   "topics": [
-    "accessibility",
-    "ai-agent",
     "ai-agents",
-    "android"
-   ],
-   "lang": "Java",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "Jonnyhlkw/muse-xkit",
-   "stars": 701,
-   "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-   "created": "2026-12-10T06:37:54Z",
-   "topics": [
-    "agent-skills",
-    "ai-agent",
-    "claude",
-    "cli"
+    "ai-content"
    ],
    "lang": "Python",
    "sources": [
-    "new on GitHub"
+    "GitHub Trending (daily)"
    ]
   },
   {
-   "repo": "Gunesmonica86/milvus",
-   "stars": 308,
-   "desc": "For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
-   "created": "2026-12-22T23:45:36Z",
+   "repo": "future-agi/future-agi",
+   "stars": 6174,
+   "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "created": "2026-04-23T14:11:31Z",
    "topics": [
-    "agent",
-    "anns",
-    "chatbot",
-    "faiss"
+    "agent-evaluation",
+    "ai-agents",
+    "ai-evals",
+    "ai-gateway"
+   ],
+   "lang": "Python",
+   "sources": [
+    "GitHub Trending (daily)"
+   ]
+  },
+  {
+   "repo": "krishnaghosh502/refact-ai",
+   "stars": 350,
+   "desc": "Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring, and inline code suggestions in editors on Windows.",
+   "created": "2026-12-22T23:21:02Z",
+   "topics": [
+    "agents",
+    "animation",
+    "developer-tools",
+    "maven"
    ],
    "lang": "Rust",
    "sources": [
@@ -98,47 +66,47 @@
    ]
   },
   {
-   "repo": "WinkLore/cartoon-shorts-kit",
-   "stars": 218,
-   "desc": "Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world, built with three.js + Remotion. Example scene, character kit and PASS/FAIL checkers.",
-   "created": "2026-12-12T18:06:27Z",
+   "repo": "AlbertoJiang/semantic-kernel",
+   "stars": 348,
+   "desc": "Microsoft's Semantic Kernel is an open-source SDK for building AI agents and integrating large language models into applications, with plugin orchestration and memory support for Windows and cross-platform developers.",
+   "created": "2026-12-22T23:35:05Z",
    "topics": [
-    "animation",
-    "cartoon",
-    "claude",
-    "claude-code"
+    "agents",
+    "beginner-semantic-kernel",
+    "dotnet",
+    "kernel"
    ],
-   "lang": "TypeScript",
+   "lang": "Rust",
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "michaelrubloff/splat-walkthrough",
-   "stars": 197,
-   "desc": "Direct your gaussian splat into a completely controllable video. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas.",
-   "created": "2026-12-03T17:30:47Z",
+   "repo": "opencacheslow1987/anythingllm",
+   "stars": 347,
+   "desc": "For teams deploying private AI assistants, AnythingLLM is the local app that turns documents into chat-ready workspaces and exposes them through a single API.",
+   "created": "2026-12-22T22:44:39Z",
    "topics": [
-    "3d-reconstruction",
-    "3dgs",
+    "agentic-workflow",
+    "anythingllm",
+    "anythingllm-alternative",
+    "anythingllm-comparison"
+   ],
+   "lang": "Rust",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "muyang520/MuProbe-Agent",
+   "stars": 202,
+   "desc": "MuProbe Agent — AI-Native Mobile Reverse Engineering Workbench for macOS, Windows & Linux (60FPS iOS/Android Mirroring, Go MITM Proxy, 18 AI Clients Hub, Codec & Runnable cURL Sandbox, 10 Mobile RE Skills) | AI 真机同屏移动逆向工作台",
+   "created": "2026-11-30T07:35:49Z",
+   "topics": [
     "agent-skills",
-    "ai-agents"
-   ],
-   "lang": "TypeScript",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "NHTanvir/awesome-ai-dev-tools",
-   "stars": 95,
-   "desc": "awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data",
-   "created": "2026-12-14T13:19:28Z",
-   "topics": [
-    "ai-coding",
-    "ai-engineering",
-    "ai-tools",
-    "awesome"
+    "ai-agent",
+    "android-reverse-engineering",
+    "claude-code"
    ],
    "lang": "Python",
    "sources": [
@@ -146,15 +114,15 @@
    ]
   },
   {
-   "repo": "gethrbr/harbor",
-   "stars": 92,
-   "desc": "Memory and guardrails for AI coding agents",
-   "created": "2026-12-01T14:14:30Z",
+   "repo": "same-sama/ukihashi",
+   "stars": 94,
+   "desc": "Lightweight desktop bridge connecting multiple AI coding GUIs (Cursor, Antigravity, Codex, Claude) & CLIs to collaborate in one shared room.",
+   "created": "2026-12-04T02:44:56Z",
    "topics": [
-    "agent-memory",
     "ai-agents",
     "ai-coding",
-    "claude-code"
+    "claude-code",
+    "codex"
    ],
    "lang": "TypeScript",
    "sources": [

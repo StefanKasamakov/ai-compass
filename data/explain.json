@@ -34417,5 +34417,285 @@
   "repo": "gethrbr/harbor",
   "at": "2026-12-26",
   "source": "trending"
+ },
+ "opendatalab/MinerU": {
+  "cat": "memory",
+  "kind": "Document Parser",
+  "what": "Transforms complex documents like PDFs and Office docs into structured markdown and JSON for your workflows.",
+  "why": "Parsing complex PDFs with tables and formulas often results in messy text. Use this when you need clean, AI-ready extracts from dense documents.",
+  "level": "setup",
+  "start": "pip install mineru",
+  "caution": "Requires significant system dependencies and compute resources for high-accuracy layout analysis and optical character recognition.",
+  "alts": [
+   "docling-project/docling",
+   "infiniflow/ragflow",
+   "microsoft/markitdown"
+  ],
+  "packages": [
+   "mineru"
+  ],
+  "plain": "Turns complex documents like PDF files into clean, readable text files that are easy for AI programs to read.",
+  "tags": [
+   "docs",
+   "knowledge",
+   "research"
+  ],
+  "useFor": [
+   "Convert dense PDF research papers into clean markdown",
+   "Extract tables and formulas from reports",
+   "Prepare documents for AI knowledge bases"
+  ],
+  "steps": [
+   "Install the tool using `pip install mineru`.",
+   "Run the parser command on your target PDF file.",
+   "Find the cleaned markdown and extracted images in your output folder."
+  ],
+  "repo": "opendatalab/MinerU",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "sergebulaev/linkedin-skills": {
+  "cat": "harness",
+  "kind": "LinkedIn marketing skill pack",
+  "what": "A collection of 12 skills for Claude Code and Codex that help draft, audit, humanize, and manage LinkedIn posts and comments.",
+  "why": "Writing engaging LinkedIn content manually takes time, while raw AI output often sounds artificial and triggers reader fatigue. Reach for this pack when you want an AI assistant to write, polish, and respond on LinkedIn without publishing anything without your approval.",
+  "level": "setup",
+  "start": "`npx skills add sergebulaev/linkedin-skills`",
+  "caution": "Requires a paid Claude account or compatible AI agent runtime, plus external API credentials if using scraping or publishing actions.",
+  "alts": [
+   "addyosmani/agent-skills",
+   "google/skills"
+  ],
+  "packages": [
+   "skills"
+  ],
+  "plain": "A collection of helper rules that teach your AI assistant how to write and refine LinkedIn posts.",
+  "tags": [
+   "automate",
+   "docs",
+   "supercharge"
+  ],
+  "useFor": [
+   "Draft LinkedIn posts using proven hooks and voice memo transcripts",
+   "Audit drafts to remove robotic phrase patterns and formatting red flags",
+   "Generate replies and comments on LinkedIn threads using post web links"
+  ],
+  "steps": [
+   "Run `npx skills add sergebulaev/linkedin-skills` in your terminal to install the skills across supported AI tools.",
+   "Open Claude Code, Codex, or your preferred AI assistant.",
+   "Ask your assistant to draft a post, audit a text draft, or comment on a LinkedIn link."
+  ],
+  "repo": "sergebulaev/linkedin-skills",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "future-agi/future-agi": {
+  "cat": "evals",
+  "kind": "Agent evaluation platform",
+  "what": "An open-source platform to trace, evaluate, simulate, and protect AI agent applications throughout their development lifecycle.",
+  "why": "It helps developers pinpoint why AI agents give wrong answers, test proposed fixes against simulated users, and apply guardrails in production. Reach for it when you need complete observability and automated testing for your AI applications.",
+  "level": "setup",
+  "start": "git clone https://github.com/future-agi/future-agi.git",
+  "caution": "Self-hosting requires Docker Compose with at least 2 vCPUs and 4 GB RAM, and the initial database migration can take up to 20 minutes on minimum hardware.",
+  "alts": [
+   "langfuse/langfuse",
+   "Arize-ai/phoenix",
+   "comet-ml/opik"
+  ],
+  "packages": [
+   "fi-instrumentation-otel",
+   "traceai-openai",
+   "@traceai/fi-core"
+  ],
+  "plain": "A dashboard that tracks your automated assistant's answers, tests improvements, and stops bad responses before users see them.",
+  "tags": [
+   "monitor",
+   "apps",
+   "automate"
+  ],
+  "useFor": [
+   "Track step-by-step performance and errors of your AI apps",
+   "Simulate test users to evaluate proposed fixes before releasing",
+   "Guard production traffic with model routing and quality checks"
+  ],
+  "steps": [
+   "Clone the repository and run the setup script: `./bin/install`",
+   "Open http://localhost:3000 in your browser and create your project keys",
+   "Install Python libraries with `pip install -U \"fi-instrumentation-otel>=1.5.0\" traceai-openai openai`",
+   "Run your app with automatic tracing using `fi-instrument python app.py`"
+  ],
+  "repo": "future-agi/future-agi",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "krishnaghosh502/refact-ai": {
+  "cat": "coding",
+  "kind": "Windows coding assistant",
+  "what": "Refact AI reviews and refactors code across your repositories with automated pull request checks and inline suggestions.",
+  "why": "It helps catch code errors and handle multi-file code updates before handing changes over to clients.",
+  "level": "setup",
+  "start": "",
+  "caution": "This is an independent reference guide page for an external commercial product.",
+  "alts": [
+   "continudev/continue",
+   "RooCodeInc/Roo-Code",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "A program that checks your code for mistakes and helps update multiple files at once on Windows.",
+  "tags": [
+   "code"
+  ],
+  "useFor": [
+   "Review pull requests for errors",
+   "Refactor code across multiple files",
+   "Get inline code suggestions while editing"
+  ],
+  "steps": [
+   "Open your repository folder in the editor.",
+   "Let the assistant finish indexing your codebase completely.",
+   "Run the review panel on your active branch or pull request."
+  ],
+  "repo": "krishnaghosh502/refact-ai",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "AlbertoJiang/semantic-kernel": {
+  "cat": "frameworks",
+  "kind": "agent building framework",
+  "what": "A developer toolkit for integrating artificial intelligence models and custom plugins into business applications.",
+  "why": "Connecting AI models to existing software tools requires structured routing and function execution. Reach for this when building C# applications that need to orchestrate custom plugin functions and memory.",
+  "level": "dev",
+  "start": "",
+  "caution": "This is an unofficial third-party repository, not the official Microsoft Semantic Kernel repository.",
+  "alts": [
+   "microsoft/autogen",
+   "langchain-ai/langgraph",
+   "pydantic/pydantic-ai"
+  ],
+  "packages": [],
+  "plain": "A tool for software developers to connect smart AI helpers into their business apps.",
+  "tags": [
+   "apps",
+   "automate",
+   "supercharge"
+  ],
+  "useFor": [
+   "Connect AI models to internal business application tools",
+   "Orchestrate custom plugin functions within C# software",
+   "Build customized chat assistants for internal workflows"
+  ],
+  "steps": [
+   "Create a new console or web application project",
+   "Add the Semantic Kernel library package to your project",
+   "Register your AI model connection and custom plugin functions",
+   "Test the function call loop to confirm model routing works"
+  ],
+  "repo": "AlbertoJiang/semantic-kernel",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "opencacheslow1987/anythingllm": {
+  "cat": "builders",
+  "kind": "Document chat app",
+  "what": "AnythingLLM is a private desktop application that turns documents into searchable chat workspaces for teams and exposes them through an API.",
+  "why": "It helps teams quickly answer questions from internal policy files and onboarding documents without searching through folders manually. Reach for it when you need dedicated, topic-specific document assistants with source citations for different departments.",
+  "level": "easy",
+  "start": "",
+  "caution": "This repository is an independent write-up and Windows installer reference page, not the official Mintplex Labs project.",
+  "alts": [
+   "Mintplex-Labs/anything-llm",
+   "open-webui/open-webui",
+   "LibreChat-AI/LibreChat"
+  ],
+  "packages": [],
+  "plain": "A desktop application that lets teams upload documents and chat with them in private workspaces.",
+  "tags": [
+   "knowledge",
+   "docs",
+   "private"
+  ],
+  "useFor": [
+   "Organize policy documents into separate chat workspaces for each department",
+   "Ask questions about uploaded company files using cited source passages",
+   "Connect internal ticket systems to workspace knowledge bases using an API key"
+  ],
+  "steps": [
+   "Download and run the installer for Windows 10 or 11.",
+   "Create a workspace named after a specific topic or department.",
+   "Upload policy PDFs or notes using the document upload panel.",
+   "Test response quality by asking targeted questions before sharing with your team."
+  ],
+  "repo": "opencacheslow1987/anythingllm",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "muyang520/MuProbe-Agent": {
+  "cat": "coding",
+  "kind": "Mobile Reverse Engineering",
+  "what": "An AI-native mobile reverse engineering workbench with device mirroring, traffic interception, and AI client management.",
+  "why": "It brings together mobile screen mirroring, network proxying, decoding tools, and AI coding assistants into a single desktop application for security research.",
+  "level": "setup",
+  "start": "curl -fsSL https://muprobe.com/install.sh | bash",
+  "caution": "Integrates third-party AI coding clients and API keys, requiring careful handling of credentials and permissions.",
+  "alts": [
+   "OpenHands/OpenHands",
+   "Aider-AI/aider",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "An app that mirrors phones on your computer, inspects internet traffic, and connects with AI assistants to help analyze mobile apps.",
+  "tags": [
+   "code",
+   "connect",
+   "private"
+  ],
+  "useFor": [
+   "Mirror Android and iOS screens at 60 FPS",
+   "Capture and modify network traffic on mobile devices",
+   "Connect 18 different AI coding and terminal tools"
+  ],
+  "steps": [
+   "Download and install the desktop client for your operating system.",
+   "Connect your Android or iOS device via USB or Wi-Fi.",
+   "Use the built-in proxy and AI tools to inspect app traffic and analyze code."
+  ],
+  "repo": "muyang520/MuProbe-Agent",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "same-sama/ukihashi": {
+  "cat": "coding",
+  "kind": "multi-ai bridge",
+  "what": "Connects multiple desktop AI coding apps and terminal tools into a single shared workspace.",
+  "why": "Useful when you want different AI models to inspect, challenge, and build alongside each other instead of relying on a single assistant.",
+  "level": "easy",
+  "start": "Download the macOS .dmg or Windows installer from GitHub Releases, or clone the repository and run npm install.",
+  "caution": "Community packages use an ad hoc signature, and Windows builds are unsigned.",
+  "alts": [
+   "anthropics/claude-code",
+   "cline/cline",
+   "OpenHands/OpenHands"
+  ],
+  "packages": [],
+  "plain": "Links different AI coding tools together so they can talk to each other and work on your project at the same time.",
+  "tags": [
+   "code",
+   "supercharge",
+   "private"
+  ],
+  "useFor": [
+   "Collaborate using multiple AI coding apps in one room",
+   "Isolate changes across different AI assistants using Git worktrees",
+   "Review diffs and track token costs per task"
+  ],
+  "steps": [
+   "Download and open the Ukihashi desktop app for your operating system.",
+   "Choose a local terminal command or copy a connection prompt into your existing AI coding app.",
+   "Add multiple AI assistants to the shared room to start collaborating."
+  ],
+  "repo": "same-sama/ukihashi",
+  "at": "2026-12-26",
+  "source": "trending"
  }
 }
