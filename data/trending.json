@@ -1,130 +1,77 @@
 {
- "updated": "2026-12-26T13:21:04.883Z",
+ "updated": "2026-12-26T21:58:32.653Z",
  "items": [
   {
-   "repo": "opendatalab/MinerU",
-   "stars": 85865,
-   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-   "created": "2024-02-29T08:52:34Z",
-   "topics": [
-    "ai4science",
-    "document-analysis",
-    "docx",
-    "extract-data"
-   ],
-   "lang": "Python",
+   "repo": "agegr/pi-web",
+   "stars": 9288,
+   "desc": "Web UI for the pi coding agent",
+   "created": "2026-03-22T13:46:04Z",
+   "topics": [],
+   "lang": "TypeScript",
    "sources": [
     "GitHub Trending (daily)"
    ]
   },
   {
-   "repo": "sergebulaev/linkedin-skills",
-   "stars": 6947,
-   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-   "created": "2026-04-14T16:35:45Z",
+   "repo": "context-dot-dev/blood-browser",
+   "stars": 1957,
+   "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "created": "2026-12-25T22:36:33Z",
    "topics": [
-    "agent-skill",
-    "agent-skills",
-    "ai-agents",
-    "ai-content"
+    "automation",
+    "blood",
+    "browser",
+    "cdp"
    ],
-   "lang": "Python",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "future-agi/future-agi",
-   "stars": 6174,
-   "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-   "created": "2026-04-23T14:11:31Z",
-   "topics": [
-    "agent-evaluation",
-    "ai-agents",
-    "ai-evals",
-    "ai-gateway"
-   ],
-   "lang": "Python",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "krishnaghosh502/refact-ai",
-   "stars": 350,
-   "desc": "Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring, and inline code suggestions in editors on Windows.",
-   "created": "2026-12-22T23:21:02Z",
-   "topics": [
-    "agents",
-    "animation",
-    "developer-tools",
-    "maven"
-   ],
-   "lang": "Rust",
+   "lang": "JavaScript",
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "AlbertoJiang/semantic-kernel",
-   "stars": 348,
-   "desc": "Microsoft's Semantic Kernel is an open-source SDK for building AI agents and integrating large language models into applications, with plugin orchestration and memory support for Windows and cross-platform developers.",
-   "created": "2026-12-22T23:35:05Z",
-   "topics": [
-    "agents",
-    "beginner-semantic-kernel",
-    "dotnet",
-    "kernel"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "opencacheslow1987/anythingllm",
-   "stars": 347,
-   "desc": "For teams deploying private AI assistants, AnythingLLM is the local app that turns documents into chat-ready workspaces and exposes them through a single API.",
-   "created": "2026-12-22T22:44:39Z",
-   "topics": [
-    "agentic-workflow",
-    "anythingllm",
-    "anythingllm-alternative",
-    "anythingllm-comparison"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "muyang520/MuProbe-Agent",
-   "stars": 202,
-   "desc": "MuProbe Agent — AI-Native Mobile Reverse Engineering Workbench for macOS, Windows & Linux (60FPS iOS/Android Mirroring, Go MITM Proxy, 18 AI Clients Hub, Codec & Runnable cURL Sandbox, 10 Mobile RE Skills) | AI 真机同屏移动逆向工作台",
-   "created": "2026-11-30T07:35:49Z",
-   "topics": [
-    "agent-skills",
-    "ai-agent",
-    "android-reverse-engineering",
-    "claude-code"
-   ],
-   "lang": "Python",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "same-sama/ukihashi",
-   "stars": 94,
-   "desc": "Lightweight desktop bridge connecting multiple AI coding GUIs (Cursor, Antigravity, Codex, Claude) & CLIs to collaborate in one shared room.",
-   "created": "2026-12-04T02:44:56Z",
+   "repo": "pingdotgg/t3os",
+   "stars": 1303,
+   "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+   "created": "2026-12-21T09:14:37Z",
    "topics": [
     "ai-agents",
-    "ai-coding",
+    "autoinstall",
     "claude-code",
     "codex"
    ],
-   "lang": "TypeScript",
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "KrisWuli006/k-graph-saas",
+   "stars": 946,
+   "desc": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+   "created": "2026-12-10T00:58:14Z",
+   "topics": [
+    "document-qa",
+    "entity-extraction",
+    "graph-visualization",
+    "graphrag"
+   ],
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "GreenCoreFast/gpt-researcher",
+   "stars": 405,
+   "desc": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
+   "created": "2026-12-22T22:58:16Z",
+   "topics": [
+    "agent",
+    "beginner-gpt-researcher",
+    "chat-gpt-tutorial",
+    "gpt"
+   ],
+   "lang": "Rust",
    "sources": [
     "new on GitHub"
    ]

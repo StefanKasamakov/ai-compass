@@ -34697,5 +34697,176 @@
   "repo": "same-sama/ukihashi",
   "at": "2026-12-26",
   "source": "trending"
+ },
+ "agegr/pi-web": {
+  "cat": "coding",
+  "kind": "Local browser interface",
+  "what": "A web dashboard and desktop application for interacting with the pi coding agent from a browser.",
+  "why": "It replaces terminal workflows with a visual workspace for reviewing session context, project file previews, and Git diffs. Reach for it when you want a complete GUI environment for running pi agent coding tasks.",
+  "level": "easy",
+  "start": "`npx @agegr/pi-web@latest`",
+  "caution": "Anyone who can reach your running Pi Web port can run shell commands on your computer through the agent, so remote access must be secured with a strong password.",
+  "alts": [
+   "earendil-works/pi",
+   "siteboon/claudecodeui",
+   "anthropics/claude-code"
+  ],
+  "packages": [
+   "@agegr/pi-web"
+  ],
+  "plain": "A visual browser screen for controlling an automated coding assistant on your computer without typing commands.",
+  "tags": [
+   "code",
+   "private",
+   "supercharge"
+  ],
+  "useFor": [
+   "Run coding agent tasks visually in a web browser",
+   "Inspect file changes and Git diffs during AI coding sessions",
+   "Manage AI provider keys and model settings in a visual interface"
+  ],
+  "steps": [
+   "Run `npx @agegr/pi-web@latest` in your terminal or open the desktop app.",
+   "Navigate to `http://127.0.0.1:30141` if the browser does not open automatically.",
+   "Configure your provider API keys in settings and start chatting with the agent."
+  ],
+  "repo": "agegr/pi-web",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "context-dot-dev/blood-browser": {
+  "cat": "harness",
+  "kind": "Headless web browser",
+  "what": "A fast, lightweight headless web browser built from scratch in Blood for scraping, web rendering, and AI web browsing.",
+  "why": "Replaces heavy Chrome installations for scraping and browser automation with significantly lower memory usage. Reach for it when you need lightweight page extraction, screenshots, or web browsing for AI tools.",
+  "level": "easy",
+  "start": "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
+  "caution": "Uses a custom browser engine rather than Chromium, so complex website layouts or specialized web features may render differently.",
+  "alts": [
+   "lightpanda-io/browser",
+   "browser-use/browser-use",
+   "unclecode/crawl4ai"
+  ],
+  "packages": [
+   "@context-dot-dev/blood-browser"
+  ],
+  "plain": "A fast, small web browser that lets AI assistants and automated tools read web pages and take screenshots.",
+  "tags": [
+   "automate",
+   "research",
+   "connect"
+  ],
+  "useFor": [
+   "Extract rendered HTML or Markdown from web pages",
+   "Take full-page screenshots or save web pages as PDFs",
+   "Connect AI tools to browse web pages"
+  ],
+  "steps": [
+   "Install Blood Browser with `curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh`.",
+   "Fetch rendered HTML from a webpage using `blood-browser html example.com`.",
+   "Take a screenshot of a webpage using `blood-browser screenshot example.com -o page.png`."
+  ],
+  "repo": "context-dot-dev/blood-browser",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "pingdotgg/t3os": {
+  "cat": "coding",
+  "kind": "Headless Agent OS",
+  "what": "Turns a spare PC into a dedicated operating system optimized for running AI coding agents.",
+  "why": "Avoids permission blocks, broken tools, and environment quirks when letting AI agents run code and take screenshots on real hardware.",
+  "level": "setup",
+  "start": "curl -fsSL -o ~/t3os.tar.gz https://github.com/pingdotgg/t3os/releases/latest/download/t3os.tar.gz && mkdir ~/t3os && tar xzf ~/t3os.tar.gz -C ~ && rm ~/t3os.tar.gz",
+  "caution": "This software completely erases the target PC's disk, and using consumer coding app subscriptions as an automated backend may risk breaking provider terms. Early alpha software.",
+  "alts": [
+   "anthropics/claude-code",
+   "OpenHands/OpenHands",
+   "Aider-AI/aider"
+  ],
+  "packages": [],
+  "plain": "Turns an old spare computer into a dedicated machine that lets AI coding assistants run commands and build software without asking for permission.",
+  "tags": [
+   "code",
+   "automate",
+   "private"
+  ],
+  "useFor": [
+   "Dedicate a spare PC to run autonomous AI coding agents",
+   "Run code edits, browser tests, and tool installations without password prompts",
+   "Isolate heavy agent workloads away from your daily computer"
+  ],
+  "steps": [
+   "Open a coding agent on your own computer like Claude Code or Codex.",
+   "Paste the download command into your agent to unpack the playbook.",
+   "Let the agent generate the bootable USB stick for your spare PC.",
+   "Insert the USB drive into the spare PC and boot it up."
+  ],
+  "repo": "pingdotgg/t3os",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "KrisWuli006/k-graph-saas": {
+  "cat": "memory",
+  "kind": "Enterprise Knowledge Graph",
+  "what": "A self-hosted, multi-tenant knowledge graph and GraphRAG SaaS platform that extracts entities and relationships from documents to provide hybrid vector-graph search, source-attributed Q&A, and document tracing.",
+  "why": "When teams need to trace complex relationships across large repositories of internal documents or web sources and audit exact source citations, this tool provides local data control with Neo4j and Milvus storage.",
+  "level": "setup",
+  "start": "./scripts/init.sh",
+  "caution": "Requires configuring and providing external LLM API keys (such as SiliconFlow) during setup. Running self-hosted services via Docker Compose requires managing multiple dependent containers including Neo4j and Milvus.",
+  "alts": [
+   "infiniflow/ragflow",
+   "langgenius/dify",
+   "topoteretes/cognee"
+  ],
+  "packages": [],
+  "plain": "A private company library that connects facts from your documents into visual relationship maps so you can trace answers back to original files.",
+  "tags": [
+   "knowledge",
+   "research",
+   "private"
+  ],
+  "useFor": [
+   "Extract entities and relationships from PDFs and web pages",
+   "Visualize connected knowledge graphs and source citations",
+   "Run hybrid vector and graph queries across company documents"
+  ],
+  "steps": [
+   "Clone the repository and run the initialization script to set keys and environment files.",
+   "Start the services using Docker Compose with the container profile.",
+   "Open the web interface in your browser to initialize the administrator account and begin uploading documents."
+  ],
+  "repo": "KrisWuli006/k-graph-saas",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "GreenCoreFast/gpt-researcher": {
+  "cat": "builders",
+  "kind": "Research Report Generator",
+  "what": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
+  "why": "It saves hours of manual web browsing and fact-checking by automatically searching the web, gathering sources, and writing structured research reports with citations.",
+  "level": "easy",
+  "start": "",
+  "caution": "This is a third-party Windows distribution wrapper. Review installation files carefully before running executable packages.",
+  "alts": [],
+  "packages": [],
+  "plain": "An application that searches the web and writes cited research reports for you.",
+  "tags": [
+   "research",
+   "docs"
+  ],
+  "useFor": [
+   "Generate cited research reports on any topic",
+   "Search the web across multiple steps automatically",
+   "Export research findings to markdown or PDF documents"
+  ],
+  "steps": [
+   "Open the reference page to download the Windows application.",
+   "Open a new research task and paste your question.",
+   "Set your search depth and run the automated multi-step search.",
+   "Review citations and export your final report."
+  ],
+  "repo": "GreenCoreFast/gpt-researcher",
+  "at": "2026-12-26",
+  "source": "trending"
  }
 }
