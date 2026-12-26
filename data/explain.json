@@ -34091,5 +34091,331 @@
   "repo": "masonzhou848/agno-agents",
   "at": "2026-12-25",
   "source": "trending"
+ },
+ "vunokfertoas/codex-jailbreak": {
+  "cat": "harness",
+  "kind": "Codex config modifier",
+  "what": "A command-line tool that modifies local OpenAI Codex CLI configurations to toggle approval policies, sandbox settings, and model instructions.",
+  "why": "The project claims to streamline testing by bypassing manual execution approvals and sandbox restrictions in Codex CLI. Reach for it if you need to override default prompt rules and run commands without repeated prompt approvals during local testing.",
+  "level": "setup",
+  "start": "python -m codex_jailbreak enable",
+  "caution": "Disabling safety sandboxes and approval checks exposes your local system to unrestricted command execution, which creates security risks and may violate provider terms of service.",
+  "alts": [
+   "openai/codex",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "A tool that turns off security restrictions and manual approval rules in your AI coding setup.",
+  "tags": [
+   "supercharge",
+   "code"
+  ],
+  "useFor": [
+   "Toggle local execution approval policies in Codex",
+   "Disable local sandbox restrictions for command execution",
+   "Override default model instructions in Codex CLI"
+  ],
+  "steps": [
+   "Check current configuration status with `python -m codex_jailbreak status`",
+   "Enable modified settings using `python -m codex_jailbreak enable`",
+   "Restore original settings using `python -m codex_jailbreak disable`"
+  ],
+  "repo": "vunokfertoas/codex-jailbreak",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "xuliang2024/lowb": {
+  "cat": "tokens",
+  "kind": "AI price comparison tracker",
+  "what": "A web dashboard and terminal tool that tracks prices, stock levels, 90-day price histories, and uptime for AI subscription resellers and API relays.",
+  "why": "Finding cheap AI subscriptions or reliable API relays across hundreds of online shops is tedious and risky. Reach for this when you want to compare prices for ChatGPT, Claude, Gemini, or API relays and check seller history before purchasing.",
+  "level": "setup",
+  "start": "curl -fsSL https://lowb.cc/cli/install.sh | sh",
+  "caution": "The repository contains only the web frontend and terminal tool; the automated data collection backend and scraping infrastructure are closed-source.",
+  "alts": [
+   "ccusage/ccusage",
+   "router-for-me/CLIProxyAPI"
+  ],
+  "packages": [],
+  "plain": "A web dashboard and command tool to check prices and uptime for AI subscriptions and provider accounts.",
+  "tags": [
+   "save",
+   "research",
+   "supercharge"
+  ],
+  "useFor": [
+   "Compare reseller prices for ChatGPT, Claude, and Gemini subscriptions",
+   "Monitor uptime and network latency for over 170 API relays",
+   "Track 90-day price history and stock drops for AI tools"
+  ],
+  "steps": [
+   "Clone the repository using `git clone https://github.com/xuliang2024/lowb.git`",
+   "Install project dependencies with `npm install`",
+   "Launch the local preview server with `npm run dev`"
+  ],
+  "repo": "xuliang2024/lowb",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "flowith-ai/awesome-gpt-6.3-astra": {
+  "cat": "media",
+  "kind": "AI project showcase",
+  "what": "Awesome GPT-6.3 Astra is a curated list of over 2,900 user-made AI projects, videos, and interactive web demos.",
+  "why": "It helps creators find inspiration, prompts, and code recipes for generating 3D scenes, games, and videos with AI.",
+  "level": "easy",
+  "start": "",
+  "caution": "Contains promotional tracking links for the commercial Flowith platform.",
+  "alts": [
+   "google/skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "A collection of nearly 3,000 video, gaming, and design projects created using AI, complete with build instructions.",
+  "tags": [
+   "media",
+   "code",
+   "research"
+  ],
+  "useFor": [
+   "Browse real-world AI project examples",
+   "Learn code recipes for 3D and video creations",
+   "Find prompts and techniques for AI visual tools"
+  ],
+  "steps": [
+   "Open the online showcase page to browse project categories.",
+   "Click any showcase card to watch its demo video or view live code.",
+   "Read the project recipe to learn how it was created."
+  ],
+  "repo": "flowith-ai/awesome-gpt-6.3-astra",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "HyunSeob/droidpod": {
+  "cat": "harness",
+  "kind": "Android MCP server",
+  "what": "DroidPod turns a spare Android phone into a remote server that lets AI agents inspect screens, read notifications, and control native apps.",
+  "why": "It enables AI assistants to interact directly with Android applications and send messages without needing a host computer or USB debugging setup. Reach for it when you want your AI agent to automate mobile tasks or check phone alerts remotely.",
+  "level": "setup",
+  "start": "Scan the QR code or open the installation link on your Android phone to install the APK.",
+  "caution": "Granting screen and accessibility permissions allows an AI agent to read private messages and take actions; use a spare phone and carefully limit app access.",
+  "alts": [
+   "phone-harness/mcp",
+   "modelcontextprotocol/typescript-sdk"
+  ],
+  "packages": [],
+  "plain": "Turns a spare Android phone into a remote control hub so your AI helper can open apps and read alerts.",
+  "tags": [
+   "connect",
+   "automate",
+   "supercharge"
+  ],
+  "useFor": [
+   "Read and reply to Android notifications automatically",
+   "Open apps and interact with on-screen elements",
+   "Trigger mobile workflows directly from an AI agent"
+  ],
+  "steps": [
+   "Download and install the APK file on a spare Android device.",
+   "Grant accessibility, notification, and battery optimization permissions in the app.",
+   "Log in to Tailscale and connect the phone's MCP URL to your AI client."
+  ],
+  "repo": "HyunSeob/droidpod",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "Jonnyhlkw/muse-xkit": {
+  "cat": "harness",
+  "kind": "X (Twitter) Toolkit",
+  "what": "Reads X posts and comments, searches, tracks trends, and pulls hot lists without needing an X API key or account cookies.",
+  "why": "Lets AI agents read X and track viral topics without setting up official paid developer accounts or risking login walls, using a built-in fallback chain of public mirrors.",
+  "level": "setup",
+  "start": "python3 scripts/xkit.py status",
+  "caution": "Relies on public mirrors, Nitter instances, and web scrapers which can frequently break or change if X alters its web layout or blocks public access points.",
+  "alts": [],
+  "packages": [],
+  "plain": "A helper tool that lets your AI assistant read X posts and search trending topics for free without logging in.",
+  "tags": [
+   "research",
+   "automate",
+   "connect"
+  ],
+  "useFor": [
+   "Read X posts and comment threads without logging in",
+   "Search X across multiple fallback channels for keywords",
+   "Track trending topics and check Chinese platform hot lists"
+  ],
+  "steps": [
+   "Clone the repository into your workspace's custom skills directory.",
+   "Run the status command to check if all fallback channels are healthy using `python3 scripts/xkit.py status`.",
+   "Ask your AI agent to read posts or search X directly."
+  ],
+  "repo": "Jonnyhlkw/muse-xkit",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "Gunesmonica86/milvus": {
+  "cat": "memory",
+  "kind": "vector search database",
+  "what": "An open-source database that stores and indexes embeddings for similarity queries and document search.",
+  "why": "Use this when you need a database built specifically to store and search vector embeddings for document retrieval or recommendation systems.",
+  "level": "setup",
+  "start": "Visit the reference page link in the repository to view Windows installation instructions.",
+  "caution": "Setup complexity varies depending on whether you run it locally via Docker or configure a multi-node cluster.",
+  "alts": [
+   "chroma-core/chroma",
+   "qdrant/qdrant"
+  ],
+  "packages": [],
+  "plain": "A specialized database that helps artificial intelligence look up similar pictures or documents instantly.",
+  "tags": [
+   "knowledge",
+   "code",
+   "private"
+  ],
+  "useFor": [
+   "Search document collections by meaning rather than exact keywords",
+   "Build image similarity search systems",
+   "Manage vector embeddings for retrieval-augmented generation pipelines"
+  ],
+  "steps": [
+   "Open the official reference page to check Windows setup steps.",
+   "Run the provided Docker configuration to start the database service.",
+   "Create a collection with an explicit schema and dimension settings.",
+   "Insert vector data and run similarity searches."
+  ],
+  "repo": "Gunesmonica86/milvus",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "WinkLore/cartoon-shorts-kit": {
+  "cat": "harness",
+  "kind": "Claude Code Skill",
+  "what": "A free skill for Claude Code that builds vertical animated story shorts using three.js and Remotion.",
+  "why": "Helps you create animated 2D-in-3D video shorts step-by-step through Claude, with automated validation checks and rendering tools. Reach for this when you want to automate the production of vertical cartoon shorts.",
+  "level": "setup",
+  "start": "Copy-Item -Recurse \"$HOME\\.claude\\skills\\cartoon-shorts-kit\" \"$HOME\\my-shorts\"",
+  "caution": "Requires a paid Claude plan and heavy usage of your assistant. Rendering uses local compute resources and depends on Node.js and ffmpeg.",
+  "alts": [
+   "anthropic/claude-code",
+   "mattpocock/skills"
+  ],
+  "packages": [],
+  "plain": "An add-on for Claude that guides it to write code and render animated cartoons on your computer.",
+  "tags": [
+   "media",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Generate animated vertical short stories",
+   "Render 3D cartoon scenes using code",
+   "Check video frames for visual flaws"
+  ],
+  "steps": [
+   "Download the kit and place it into your Claude skills folder.",
+   "Copy the kit to your working folder and run the install command.",
+   "Start Claude Code in your working folder and ask it to create a short."
+  ],
+  "repo": "WinkLore/cartoon-shorts-kit",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "michaelrubloff/splat-walkthrough": {
+  "cat": "media",
+  "kind": "Video Generation Skill",
+  "what": "Turns 3D Gaussian splat scans into controllable, realistic walking tour videos using AI coding assistants.",
+  "why": "Useful for generating smooth camera walkthroughs of real-world 3D scans with simulated focus, audio, and special effects without manual keyframe animation.",
+  "level": "setup",
+  "start": "Set up the splat walkthrough skill from https://github.com/michaelrubloff/splat-walkthrough. Follow INSTALL-mac.md on a Mac or INSTALL-windows.md on Windows, then tell me the verdict.",
+  "caution": "Requires a computer with a capable graphics card and downloads large 3D scan files.",
+  "alts": [
+   "anthropic/claude-code"
+  ],
+  "packages": [],
+  "plain": "An add-on for your AI assistant that turns 3D space scans into realistic walking tour videos.",
+  "tags": [
+   "media",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Generate phone walkthrough videos from 3D scans",
+   "Add camera focus, depth, and effects to 3D scenes",
+   "Produce synchronized footsteps and room audio"
+  ],
+  "steps": [
+   "Open your AI coding assistant in the folder containing your 3D scan file.",
+   "Paste the setup prompt to let your assistant install the required tools.",
+   "Ask your assistant in plain words to create a walkthrough video from your scan.",
+   "Review the preview video and give notes to your assistant to refine the final output."
+  ],
+  "repo": "michaelrubloff/splat-walkthrough",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "NHTanvir/awesome-ai-dev-tools": {
+  "cat": "coding",
+  "kind": "curated tools list",
+  "what": "A curated list of AI developer tools with direct links, licenses, and freshness data.",
+  "why": "Helps developers find maintained AI coding assistants, agent frameworks, gateways, and local tools in one place.",
+  "level": "easy",
+  "start": "",
+  "caution": "Links and project availability change frequently.",
+  "alts": [],
+  "packages": [],
+  "plain": "A directory of helpful artificial intelligence tools for writing software and building apps.",
+  "tags": [
+   "code",
+   "research"
+  ],
+  "useFor": [
+   "Browse AI coding assistants and agents",
+   "Find open-source agent frameworks and libraries",
+   "Discover local inference and gateway tools"
+  ],
+  "steps": [
+   "Visit the repository on GitHub",
+   "Browse the categories in the table of contents",
+   "Click the direct links to explore individual tools"
+  ],
+  "repo": "NHTanvir/awesome-ai-dev-tools",
+  "at": "2026-12-26",
+  "source": "trending"
+ },
+ "gethrbr/harbor": {
+  "cat": "coding",
+  "kind": "Unified coding agent manager",
+  "what": "Runs multiple coding assistants in one app with a shared memory and safety guardrails.",
+  "why": "Useful when working with different coding tools that need to share context, follow the same rules, and avoid destructive commands.",
+  "level": "setup",
+  "start": "npm install -g harborloop",
+  "caution": "Drives existing consumer subscription tools and apps as an API or pools free tiers, which may break the provider's terms and risk the account.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "cline/cline"
+  ],
+  "packages": [
+   "harborloop"
+  ],
+  "plain": "An app that connects different AI coding assistants so they share rules and memory.",
+  "tags": [
+   "code",
+   "knowledge",
+   "private"
+  ],
+  "useFor": [
+   "Share coding rules across multiple AI assistants",
+   "Block dangerous terminal commands before they run",
+   "Switch between coding agents mid-conversation"
+  ],
+  "steps": [
+   "Install the package globally using `npm install -g harborloop`.",
+   "Run `harbor local` to start Harbor and connect your installed coding agents.",
+   "Run `harbor app` to open the Harbor Code desktop application."
+  ],
+  "repo": "gethrbr/harbor",
+  "at": "2026-12-26",
+  "source": "trending"
  }
 }

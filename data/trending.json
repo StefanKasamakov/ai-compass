@@ -1,32 +1,96 @@
 {
- "updated": "2026-12-25T18:46:50.283Z",
+ "updated": "2026-12-26T06:06:39.423Z",
  "items": [
   {
-   "repo": "ccch1mneyyy/dsh-TUI",
-   "stars": 9603,
-   "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-   "created": "2026-08-13T12:49:31Z",
+   "repo": "vunokfertoas/codex-jailbreak",
+   "stars": 1583,
+   "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+   "created": "2026-12-21T22:18:06Z",
    "topics": [
-    "claude-code",
-    "coding-agent",
-    "deepseek",
-    "deepseek-harness"
+    "ai-jailbreak",
+    "codex",
+    "codex-cli",
+    "codex-jailbreak"
    ],
-   "lang": "TypeScript",
+   "lang": "Python",
    "sources": [
-    "GitHub Trending (daily)"
+    "new on GitHub"
    ]
   },
   {
-   "repo": "malhotradarya/chatdev",
-   "stars": 275,
-   "desc": "Chatdev; multi-agent software development framework in Python; role-based agent teams, chat-chain workflows and task decomposition for building apps. Developers and AI researchers.",
-   "created": "2026-12-22T22:50:35Z",
+   "repo": "xuliang2024/lowb",
+   "stars": 1222,
+   "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+   "created": "2026-12-16T14:46:24Z",
    "topics": [
-    "agile-methodologies",
-    "agilecoder",
-    "bot",
-    "chatdev"
+    "ai",
+    "ai-agent",
+    "ai-pricing",
+    "ai-subscription"
+   ],
+   "lang": "TypeScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "flowith-ai/awesome-gpt-6.3-astra",
+   "stars": 1055,
+   "desc": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+   "created": "2026-12-12T02:31:50Z",
+   "topics": [
+    "agent-skills",
+    "ai-video",
+    "awesome",
+    "awesome-list"
+   ],
+   "lang": "JavaScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "HyunSeob/droidpod",
+   "stars": 993,
+   "desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+   "created": "2026-12-10T03:10:12Z",
+   "topics": [
+    "accessibility",
+    "ai-agent",
+    "ai-agents",
+    "android"
+   ],
+   "lang": "Java",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "Jonnyhlkw/muse-xkit",
+   "stars": 701,
+   "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+   "created": "2026-12-10T06:37:54Z",
+   "topics": [
+    "agent-skills",
+    "ai-agent",
+    "claude",
+    "cli"
+   ],
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "Gunesmonica86/milvus",
+   "stars": 308,
+   "desc": "For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
+   "created": "2026-12-22T23:45:36Z",
+   "topics": [
+    "agent",
+    "anns",
+    "chatbot",
+    "faiss"
    ],
    "lang": "Rust",
    "sources": [
@@ -34,17 +98,65 @@
    ]
   },
   {
-   "repo": "masonzhou848/agno-agents",
-   "stars": 269,
-   "desc": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
-   "created": "2026-12-22T22:44:32Z",
+   "repo": "WinkLore/cartoon-shorts-kit",
+   "stars": 218,
+   "desc": "Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world, built with three.js + Remotion. Example scene, character kit and PASS/FAIL checkers.",
+   "created": "2026-12-12T18:06:27Z",
    "topics": [
-    "a2a",
-    "agents-sdk",
-    "agno",
-    "agno-agents"
+    "animation",
+    "cartoon",
+    "claude",
+    "claude-code"
    ],
-   "lang": "Rust",
+   "lang": "TypeScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "michaelrubloff/splat-walkthrough",
+   "stars": 197,
+   "desc": "Direct your gaussian splat into a completely controllable video. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas.",
+   "created": "2026-12-03T17:30:47Z",
+   "topics": [
+    "3d-reconstruction",
+    "3dgs",
+    "agent-skills",
+    "ai-agents"
+   ],
+   "lang": "TypeScript",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "NHTanvir/awesome-ai-dev-tools",
+   "stars": 95,
+   "desc": "awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data",
+   "created": "2026-12-14T13:19:28Z",
+   "topics": [
+    "ai-coding",
+    "ai-engineering",
+    "ai-tools",
+    "awesome"
+   ],
+   "lang": "Python",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "gethrbr/harbor",
+   "stars": 92,
+   "desc": "Memory and guardrails for AI coding agents",
+   "created": "2026-12-01T14:14:30Z",
+   "topics": [
+    "agent-memory",
+    "ai-agents",
+    "ai-coding",
+    "claude-code"
+   ],
+   "lang": "TypeScript",
    "sources": [
     "new on GitHub"
    ]
