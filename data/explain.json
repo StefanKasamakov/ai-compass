@@ -34868,5 +34868,260 @@
   "repo": "GreenCoreFast/gpt-researcher",
   "at": "2026-12-26",
   "source": "trending"
+ },
+ "clipy-recorder/codex-screen-recorder": {
+  "cat": "harness",
+  "kind": "Codex Screen Recorder",
+  "what": "Record your screen and talk through tasks or bugs so the OpenAI Codex coding assistant can watch and fix them.",
+  "why": "Explaining complex bugs, UI layout flaws, or multi-step flows by typing is slow. Reach for this when you want to show your coding agent a video or live screen recording instead of writing a long prompt.",
+  "level": "setup",
+  "start": "curl -fsSL https://raw.githubusercontent.com/clipy-recorder/codex-screen-recorder/main/install.sh | bash",
+  "caution": "Requires signing in to an external service (Clipy) or installing helper apps, which may send screen recordings and transcripts to third-party cloud servers.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "cline/cline"
+  ],
+  "packages": [
+   "@clipy/cli",
+   "@clipy/mcp"
+  ],
+  "plain": "A tool that records your screen and voice, turning it into notes and screenshots that a coding assistant can read.",
+  "tags": [
+   "code",
+   "connect",
+   "supercharge"
+  ],
+  "useFor": [
+   "Record your screen to show a coding assistant a bug",
+   "Hand YouTube or Loom videos to your coding assistant as reference",
+   "Search your previous screen recordings using text commands"
+  ],
+  "steps": [
+   "Run the installation command in your terminal for your operating system.",
+   "Start a new Codex session.",
+   "Ask Codex to record your screen or give it a recording link to watch and follow."
+  ],
+  "repo": "clipy-recorder/codex-screen-recorder",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "italianconcerto/roguelm": {
+  "cat": "local",
+  "kind": "Model refusal removal",
+  "what": "Rogue edits open-weight language models to remove refusal behavior by rotating MLP neurons instead of using a refusal vector.",
+  "why": "Useful when you want to remove safety refusals from open-weight models without retraining or fine-tuning. Reach for this when preparing custom model checkpoints for local deployment.",
+  "level": "setup",
+  "start": "python -m pip install roguelm",
+  "caution": "Editing model weights can weaken safety guardrails and reduce factual accuracy. Requires a Linux graphics card and an external OpenAI-compatible judge endpoint for evaluation.",
+  "alts": [
+   "p-e-w/heretic",
+   "unslothai/unsloth",
+   "ollama/ollama"
+  ],
+  "packages": [
+   "roguelm"
+  ],
+  "plain": "Removes safety refusals from open models by adjusting internal neural pathways without training.",
+  "tags": [
+   "private",
+   "code"
+  ],
+  "useFor": [
+   "Remove safety refusals from open-weight models",
+   "Rotate MLP neurons to stop model refusals",
+   "Generate custom model checkpoints locally"
+  ],
+  "steps": [
+   "Install the package using `python -m pip install roguelm` in a fresh Python environment.",
+   "Set up your judge endpoint environment variables for evaluation.",
+   "Run the tool against a Hugging Face model URL and prompt datasets."
+  ],
+  "repo": "italianconcerto/roguelm",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "Querycomm1tdeploy/weave-wandb": {
+  "cat": "evals",
+  "kind": "Experiment tracking dashboard",
+  "what": "Logs metrics, traces, and artifacts to compare machine learning training runs in one dashboard.",
+  "why": "Teams running multiple training experiments need a centralized way to compare hyperparameters, view live charts, and track model checkpoints without spreadsheets.",
+  "level": "easy",
+  "start": "",
+  "caution": "The repository is a reference guide and landing page rather than the actual open-source tool itself.",
+  "alts": [],
+  "packages": [],
+  "plain": "An easy-to-read guide and dashboard overview for tracking and comparing machine learning training runs.",
+  "tags": [
+   "monitor",
+   "automate"
+  ],
+  "useFor": [
+   "Compare hyperparameters across different training runs",
+   "Track model checkpoints and saved dataset versions",
+   "Export run metrics into summary reports"
+  ],
+  "steps": [
+   "Visit the reference page link provided in the project repository",
+   "Review the suggested workflow and dashboard best practices",
+   "Apply naming and tagging conventions to your own experiment runs"
+  ],
+  "repo": "Querycomm1tdeploy/weave-wandb",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "micha3l8/agent-os": {
+  "cat": "builders",
+  "kind": "Windows workspace runner",
+  "what": "Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, combining a local file index with a plugin-based task runner for scripted automation.",
+  "why": "It organizes local project folders and automates repeatable release builds or scheduled tasks through plain text configuration files.",
+  "level": "setup",
+  "start": "",
+  "caution": "This is a third-party Windows tool with no official license guarantee and relies entirely on community documentation.",
+  "alts": [
+   "openclaw/openclaw",
+   "n8n-io/n8n",
+   "activepieces/activepieces"
+  ],
+  "packages": [],
+  "plain": "A Windows workspace tool that helps you search files quickly and run automated tasks using simple text files.",
+  "tags": [
+   "automate",
+   "code",
+   "knowledge"
+  ],
+  "useFor": [
+   "Search local project files instantly using filename fragments",
+   "Run repeatable release builds and automated tasks via plugins",
+   "Export build trees and generate text summaries automatically"
+  ],
+  "steps": [
+   "Visit the reference page using the setup button in the project documentation.",
+   "Register your project roots in the local file index.",
+   "Add an agent configuration file with your tasks to the project folder."
+  ],
+  "repo": "micha3l8/agent-os",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "Jtarasov78/baml-boundary": {
+  "cat": "frameworks",
+  "kind": "Windows desktop app",
+  "what": "Digital rights and policy boundary tool for Windows desktop to map licenses, run entitlement checks, and generate audit reports.",
+  "why": "Teams dealing with software licensing compliance and entitlement audits reach for this to systematically track tiers and prevent accidental drift.",
+  "level": "easy",
+  "start": "",
+  "caution": "No installation instructions provided in the README.",
+  "alts": [],
+  "packages": [],
+  "plain": "A desktop tool that helps check software licenses and generate compliance reports on Windows.",
+  "tags": [
+   "automate",
+   "docs"
+  ],
+  "useFor": [
+   "Map license boundaries and tier overlaps",
+   "Run entitlement checks against real accounts",
+   "Export audit reports for reviewers"
+  ],
+  "steps": [
+   "Visit the reference page link for Windows setup",
+   "Create a boundary set and import license terms",
+   "Run entitlement checks and export audit reports"
+  ],
+  "repo": "Jtarasov78/baml-boundary",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "nugroho-jose/mcp-hub": {
+  "cat": "harness",
+  "kind": "MCP Server Manager",
+  "what": "Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.",
+  "why": "It solves the chaos of managing multiple AI extensions and connection settings across different applications, making it easier to control what each AI client can access.",
+  "level": "easy",
+  "start": "",
+  "caution": "Make sure to review permissions for connected tools to prevent unauthorized access to your files or systems.",
+  "alts": [],
+  "packages": [],
+  "plain": "A desktop window that helps you manage extra tools and data connections for your AI assistants.",
+  "tags": [
+   "connect",
+   "private",
+   "automate"
+  ],
+  "useFor": [
+   "Manage local Model Context Protocol servers",
+   "Control tool permissions for desktop AI apps",
+   "Export workspace configurations for clients"
+  ],
+  "steps": [
+   "Download and run the install wizard for Windows.",
+   "Open the app and add your server configurations in the Connections tab.",
+   "Set up workspaces and permission rules for each AI client."
+  ],
+  "repo": "nugroho-jose/mcp-hub",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "Mehmet-team16/llm-cli-simonw": {
+  "cat": "coding",
+  "kind": "Prompt Streaming CLI",
+  "what": "A command-line tool that sends prompts, streams replies, and reports token usage for script and automation workflows.",
+  "why": "When you need to call artificial intelligence models directly from shell scripts, automation pipelines, or command terminals without writing custom Python or Node scripts. Reaches for this when automating text tasks in the terminal.",
+  "level": "setup",
+  "start": "simonw prompt --stream",
+  "caution": "Requires managing API keys for external providers, which may incur costs based on token usage.",
+  "alts": [],
+  "packages": [],
+  "plain": "A command-line tool that lets you send text prompts to artificial intelligence models directly from your computer terminal.",
+  "tags": [
+   "automate",
+   "code",
+   "save"
+  ],
+  "useFor": [
+   "Run batch text summarization scripts in the terminal",
+   "Pipe log files into AI models for automated triage",
+   "Stream artificial intelligence replies directly into shell pipelines"
+  ],
+  "steps": [
+   "Install the command-line tool on your Windows system.",
+   "Create a configuration file to set your default model and provider profiles.",
+   "Run your prompt using the command line with your desired profile."
+  ],
+  "repo": "Mehmet-team16/llm-cli-simonw",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "hungphamwp/bo-anh-dien-anh-ai": {
+  "cat": "harness",
+  "kind": "Cinematic Photo Skill",
+  "what": "A Claude Code skill that takes one photo of your face and generates prompts for forty cinematic portrait scenes across five styles.",
+  "why": "Helps you turn a single portrait photo into structured prompts or batch-generated cinematic photo sets while keeping your face consistent.",
+  "level": "setup",
+  "start": "git clone https://github.com/hungphamwp/bo-anh-dien-anh-ai ~/.claude/skills/bo-anh-dien-anh-ai",
+  "caution": "Reuses a consumer subscription login for an external tool (muse.ai) via browser automation, which may break the provider's terms and risk the account.",
+  "alts": [
+   "anthropics/claude-code"
+  ],
+  "packages": [],
+  "plain": "A custom command set for Claude Code that turns one photo of you into forty movie-style portrait prompts.",
+  "tags": [
+   "media",
+   "supercharge"
+  ],
+  "useFor": [
+   "Generate cinematic portrait prompts from a single photo",
+   "Batch create themed photo sets using browser automation",
+   "Maintain consistent face features across multiple AI image scenes"
+  ],
+  "steps": [
+   "Clone the repository into your skills folder using `git clone https://github.com/hungphamwp/bo-anh-dien-anh-ai ~/.claude/skills/bo-anh-dien-anh-ai`.",
+   "Open Claude Code, send your photo, and ask it to make a cinematic photo set from your face.",
+   "Alternatively, run the script to print prompts without automating a browser using `node ~/.claude/skills/bo-anh-dien-anh-ai/scripts/ve.mjs E-tong-tai --chi-in`."
+  ],
+  "repo": "hungphamwp/bo-anh-dien-anh-ai",
+  "at": "2026-12-27",
+  "source": "trending"
  }
 }

@@ -1,77 +1,129 @@
 {
- "updated": "2026-12-26T21:58:32.653Z",
+ "updated": "2026-12-27T05:55:52.117Z",
  "items": [
   {
-   "repo": "agegr/pi-web",
-   "stars": 9288,
-   "desc": "Web UI for the pi coding agent",
-   "created": "2026-03-22T13:46:04Z",
-   "topics": [],
-   "lang": "TypeScript",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "context-dot-dev/blood-browser",
-   "stars": 1957,
-   "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "created": "2026-12-25T22:36:33Z",
+   "repo": "clipy-recorder/codex-screen-recorder",
+   "stars": 974,
+   "desc": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
+   "created": "2026-12-06T09:08:54Z",
    "topics": [
-    "automation",
-    "blood",
-    "browser",
-    "cdp"
-   ],
-   "lang": "JavaScript",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "pingdotgg/t3os",
-   "stars": 1303,
-   "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-   "created": "2026-12-21T09:14:37Z",
-   "topics": [
+    "agents-md",
     "ai-agents",
-    "autoinstall",
-    "claude-code",
-    "codex"
+    "ai-screen-recorder",
+    "arec"
    ],
-   "lang": "Python",
+   "lang": "PowerShell",
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "KrisWuli006/k-graph-saas",
-   "stars": 946,
-   "desc": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
-   "created": "2026-12-10T00:58:14Z",
-   "topics": [
-    "document-qa",
-    "entity-extraction",
-    "graph-visualization",
-    "graphrag"
-   ],
+   "repo": "italianconcerto/roguelm",
+   "stars": 159,
+   "desc": "Refusal removal for open-weight LLMs by rotating MLP neurons",
+   "created": "2026-12-09T10:17:16Z",
+   "topics": [],
    "lang": "Python",
    "sources": [
-    "new on GitHub"
-   ]
+    "Show HN"
+   ],
+   "hn": {
+    "points": 92,
+    "url": "https://news.ycombinator.com/item?id=51051890"
+   }
   },
   {
-   "repo": "GreenCoreFast/gpt-researcher",
-   "stars": 405,
-   "desc": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
-   "created": "2026-12-22T22:58:16Z",
+   "repo": "Querycomm1tdeploy/weave-wandb",
+   "stars": 431,
+   "desc": "For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one dashboard.",
+   "created": "2026-12-22T23:32:32Z",
    "topics": [
     "agent",
-    "beginner-gpt-researcher",
-    "chat-gpt-tutorial",
-    "gpt"
+    "alternative-to-weave-wandb",
+    "beginner-weave-wandb",
+    "copilot"
    ],
    "lang": "Rust",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "micha3l8/agent-os",
+   "stars": 429,
+   "desc": "Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, combining a local file index with a plugin-based task runner for scripted automation.",
+   "created": "2026-12-22T22:44:27Z",
+   "topics": [
+    "agent",
+    "agent-os",
+    "agent-os-advanced-tutorial",
+    "agent-os-basics"
+   ],
+   "lang": "Rust",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "Jtarasov78/baml-boundary",
+   "stars": 429,
+   "desc": "Baml Boundary; digital rights and policy boundary tool for the Windows desktop; license boundary mapping, entitlement checks and audit reporting. Compliance and platform teams.",
+   "created": "2026-12-22T22:49:29Z",
+   "topics": [
+    "12-factor",
+    "12-factor-agents",
+    "alternative-to-baml-boundary",
+    "baml"
+   ],
+   "lang": "Rust",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "nugroho-jose/mcp-hub",
+   "stars": 429,
+   "desc": "Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.",
+   "created": "2026-12-22T23:27:01Z",
+   "topics": [
+    "agents",
+    "codex",
+    "cursor",
+    "desktop-app"
+   ],
+   "lang": "Rust",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "Mehmet-team16/llm-cli-simonw",
+   "stars": 429,
+   "desc": "For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and prints token usage.",
+   "created": "2026-12-22T22:16:39Z",
+   "topics": [
+    "agents",
+    "beginner-cli-simonw",
+    "cli",
+    "cli-simonw"
+   ],
+   "lang": "Rust",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "hungphamwp/bo-anh-dien-anh-ai",
+   "stars": 201,
+   "desc": "Skill Claude Code: từ 1 tấm ảnh làm 5 bộ ảnh chân dung điện ảnh giữ nguyên khuôn mặt (40 cảnh, chạy qua Muse hoặc lấy prompt)",
+   "created": "2026-12-23T20:13:14Z",
+   "topics": [
+    "ai-portrait",
+    "claude-code",
+    "claude-skills",
+    "prompt"
+   ],
+   "lang": "JavaScript",
    "sources": [
     "new on GitHub"
    ]
