@@ -1,129 +1,50 @@
 {
- "updated": "2026-12-27T05:55:52.117Z",
+ "updated": "2026-12-27T13:31:20.308Z",
  "items": [
   {
-   "repo": "clipy-recorder/codex-screen-recorder",
-   "stars": 974,
-   "desc": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
-   "created": "2026-12-06T09:08:54Z",
+   "repo": "starixs/StarDive",
+   "stars": 1011,
+   "desc": "用中文语音控制 Mac 和 Windows。StarDive 基于字节跳动 Seed 和阿里通义千问，优化了中文语音识别、屏幕理解与桌面操作。你可以让它指出按钮、预演步骤，也可以授权它帮你点击和输入。源自 Freefall，对标 OpenAI Skydive。Mandarin voice control for macOS and Windows. 源码公开，新增部分限非商用。",
+   "created": "2026-12-16T02:20:42Z",
    "topics": [
-    "agents-md",
-    "ai-agents",
-    "ai-screen-recorder",
-    "arec"
+    "ai-agent",
+    "bytedance",
+    "chinese",
+    "computer-use"
    ],
-   "lang": "PowerShell",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "italianconcerto/roguelm",
-   "stars": 159,
-   "desc": "Refusal removal for open-weight LLMs by rotating MLP neurons",
-   "created": "2026-12-09T10:17:16Z",
-   "topics": [],
    "lang": "Python",
    "sources": [
-    "Show HN"
-   ],
-   "hn": {
-    "points": 92,
-    "url": "https://news.ycombinator.com/item?id=51051890"
-   }
+    "new on GitHub"
+   ]
   },
   {
-   "repo": "Querycomm1tdeploy/weave-wandb",
-   "stars": 431,
-   "desc": "For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one dashboard.",
-   "created": "2026-12-22T23:32:32Z",
+   "repo": "daugf2527/maiyulao-cad",
+   "stars": 954,
+   "desc": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+   "created": "2026-12-09T00:13:59Z",
+   "topics": [
+    "ai-agents",
+    "autocad-alternative",
+    "bom",
+    "cad"
+   ],
+   "lang": "Rust",
+   "sources": [
+    "new on GitHub"
+   ]
+  },
+  {
+   "repo": "OksanaSolutions35/xinference",
+   "stars": 441,
+   "desc": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
+   "created": "2026-12-22T23:40:46Z",
    "topics": [
     "agent",
-    "alternative-to-weave-wandb",
-    "beginner-weave-wandb",
-    "copilot"
+    "embedding",
+    "faiss",
+    "fastchat"
    ],
    "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "micha3l8/agent-os",
-   "stars": 429,
-   "desc": "Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, combining a local file index with a plugin-based task runner for scripted automation.",
-   "created": "2026-12-22T22:44:27Z",
-   "topics": [
-    "agent",
-    "agent-os",
-    "agent-os-advanced-tutorial",
-    "agent-os-basics"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "Jtarasov78/baml-boundary",
-   "stars": 429,
-   "desc": "Baml Boundary; digital rights and policy boundary tool for the Windows desktop; license boundary mapping, entitlement checks and audit reporting. Compliance and platform teams.",
-   "created": "2026-12-22T22:49:29Z",
-   "topics": [
-    "12-factor",
-    "12-factor-agents",
-    "alternative-to-baml-boundary",
-    "baml"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "nugroho-jose/mcp-hub",
-   "stars": 429,
-   "desc": "Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.",
-   "created": "2026-12-22T23:27:01Z",
-   "topics": [
-    "agents",
-    "codex",
-    "cursor",
-    "desktop-app"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "Mehmet-team16/llm-cli-simonw",
-   "stars": 429,
-   "desc": "For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and prints token usage.",
-   "created": "2026-12-22T22:16:39Z",
-   "topics": [
-    "agents",
-    "beginner-cli-simonw",
-    "cli",
-    "cli-simonw"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "hungphamwp/bo-anh-dien-anh-ai",
-   "stars": 201,
-   "desc": "Skill Claude Code: từ 1 tấm ảnh làm 5 bộ ảnh chân dung điện ảnh giữ nguyên khuôn mặt (40 cảnh, chạy qua Muse hoặc lấy prompt)",
-   "created": "2026-12-23T20:13:14Z",
-   "topics": [
-    "ai-portrait",
-    "claude-code",
-    "claude-skills",
-    "prompt"
-   ],
-   "lang": "JavaScript",
    "sources": [
     "new on GitHub"
    ]

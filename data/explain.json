@@ -35123,5 +35123,39 @@
   "repo": "hungphamwp/bo-anh-dien-anh-ai",
   "at": "2026-12-27",
   "source": "trending"
+ },
+ "OksanaSolutions35/xinference": {
+  "cat": "local",
+  "kind": "Model serving engine",
+  "what": "Xinference is a local model server that hosts language, image, and speech models behind a single OpenAI-compatible interface.",
+  "why": "It solves the hassle of managing separate setups for different model types on your own hardware. Reach for it when you want to run multiple open-weight models locally and switch between them without changing client application code.",
+  "level": "setup",
+  "start": "`xinference-local`",
+  "caution": "This repository is an independent write-up and guide rather than the official upstream Xinference repository.",
+  "alts": [
+   "ollama/ollama",
+   "vllm-project/vllm",
+   "mudler/LocalAI"
+  ],
+  "packages": [],
+  "plain": "Runs text, image, and voice AI models on your own computer through one common control page.",
+  "tags": [
+   "private",
+   "media",
+   "connect"
+  ],
+  "useFor": [
+   "Serve text, image, and speech models locally",
+   "Connect tools using a standard OpenAI-style web interface",
+   "Monitor active model replicas and token speed"
+  ],
+  "steps": [
+   "Run `xinference-local` in your terminal to start the server.",
+   "Open the web UI in your browser and choose a model family to launch.",
+   "Connect your applications to the local host and port to send requests."
+  ],
+  "repo": "OksanaSolutions35/xinference",
+  "at": "2026-12-27",
+  "source": "trending"
  }
 }

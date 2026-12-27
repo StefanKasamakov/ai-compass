@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-27T05:55:52.117Z",
+ "updated": "2026-12-27T13:31:20.308Z",
  "items": [
+  {
+   "source": "Simon Willison",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "date": "2026-12-27T10:05:56.000Z",
+   "summary": "An interview discussing how reliance on coding agents changes developers' tolerance for technical debt.",
+   "tags": [
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=128",
+   "viaBrowser": true
+  },
+  {
+   "source": "Latent Space",
+   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "url": "https://latent.space/p/goodfire-2/",
+   "date": "2026-12-26T23:44:20.000Z",
+   "summary": "Goodfire CTO Daniel Balsam discusses research showing that coding agents can exhibit signs of recognizing when they are bypassing constraints.",
+   "tags": [
+    "coding",
+    "research",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/goodfire-2/3f5f9b59fd40b7e4faf5e1db9aed807ac20af754722ad115d705bc2cd9b504af.png"
+  },
   {
    "source": "GitHub",
    "title": "Secret scanning adds Anthropic and Baseten detectors",
@@ -14,6 +44,21 @@
    "big": false,
    "ai": true,
    "image": "https://blog.github.com/changelog-social/improvements.jpg"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "date": "2026-12-26T16:42:17Z",
+   "discuss": "https://news.ycombinator.com/item?id=51063238",
+   "summary": "A discussion on developer forums regarding the shift toward AI-generated code and changing reading habits for source code.",
+   "tags": [
+    "coding"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://news.ycombinator.com/y18.svg",
+   "viaBrowser": true
   },
   {
    "source": "Simon Willison",
@@ -81,6 +126,20 @@
    "big": false,
    "ai": false,
    "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/header.png"
+  },
+  {
+   "source": "Latent Space",
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "url": "https://latent.space/p/greptile/",
+   "date": "2026-12-24T19:22:22.000Z",
+   "summary": "An interview with Greptile CEO Daksh Gupta on the growing industry trend of giving coding agents permission to automatically merge pull requests.",
+   "tags": [
+    "coding",
+    "agents"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://latent.space/og/card/post/greptile/405efea0fa2ab10bd3cc5b261c938d112d768bdfaf6b4212d1b9d336eb84653e.png"
   },
   {
    "source": "Hacker News",
@@ -646,6 +705,22 @@
    "big": false,
    "ai": true,
    "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: So, where is all the improvement?",
+   "url": "https://news.ycombinator.com/item?id=50993690",
+   "date": "2026-12-21T17:27:26Z",
+   "discuss": "https://news.ycombinator.com/item?id=50993690",
+   "summary": "Hacker News discussion debating the practical pace of visible capability improvements in current software tools.",
+   "tags": [
+    "coding",
+    "research"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://news.ycombinator.com/y18.svg",
+   "viaBrowser": true
   },
   {
    "source": "Hugging Face",
@@ -2174,78 +2249,6 @@
    "big": false,
    "ai": false,
    "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png"
-  },
-  {
-   "source": "GitHub",
-   "title": "Pull request artifacts are now in public preview",
-   "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
-   "date": "2026-12-15T15:42:40.000Z",
-   "summary": "GitHub launched a public preview of Pull Request Artifacts, letting agents and developers attach interactive evidence, demos, and analysis to code reviews. This helps developers inspect AI agent pull request outputs without running builds locally.",
-   "tags": [
-    "coding",
-    "agents",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://blog.github.com/media/changelog/pull-request-artifacts-public-preview/header.png"
-  },
-  {
-   "source": "GitHub",
-   "title": "Agent Merge in the cloud adds review fixes and easier rollout",
-   "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
-   "date": "2026-12-15T15:42:40.000Z",
-   "summary": "GitHub expanded Agent Merge to the cloud, allowing Copilot to automatically fix blockers and review feedback to speed up pull requests. This helps development teams automate mundane review fixes and merge code faster.",
-   "tags": [
-    "agents",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://blog.github.com/media/changelog/agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/header.png"
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "date": "2026-12-15T15:13:08.000Z",
-   "summary": "A technical guide on pre-training and fine-tuning domain-adapted foundation models specifically for tabular structured data.",
-   "tags": [
-    "models",
-    "research"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "date": "2026-12-15T09:55:26.000Z",
-   "summary": "DeepMind released Gemini Decision 2, a frontier model optimized for planning and complex autonomous decision-making. Developers can leverage it for multi-step reasoning and autonomous agent systems.",
-   "tags": [
-    "models",
-    "agents"
-   ],
-   "big": true,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
-   "discuss": "https://news.ycombinator.com/item?id=50911482"
-  },
-  {
-   "source": "OpenAI",
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "date": "2026-12-15T08:00:00.000Z",
-   "summary": "Meesho automated low-risk pull request approvals using GPT-6.1 Sol and the Codex SDK to streamline developer workflows.",
-   "tags": [
-    "coding",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill"
   }
  ]
 }
