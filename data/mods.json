@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T14:07:55.438Z",
- "scanned": "2026-12-23T13:18:22.970Z",
- "claudeVersion": "2.1.357",
- "total": 10069,
+ "updated": "2026-12-27T22:48:14.249Z",
+ "scanned": "2026-12-27T14:53:37.245Z",
+ "claudeVersion": "2.1.358",
+ "total": 10408,
  "categories": [
   [
    "builtin",
@@ -169,9 +169,9 @@
     "AbovePrompt"
    ],
    "validated": "passed",
-   "stars": 532,
+   "stars": 535,
    "license": "MIT",
-   "pushed": "2026-12-23T04:47:19Z",
+   "pushed": "2026-12-24T11:01:53Z",
    "marketplace": null,
    "plugin": "cache-tax",
    "featured": true,
@@ -251,9 +251,9 @@
     "Backdrop"
    ],
    "validated": "passed",
-   "stars": 588,
+   "stars": 590,
    "license": "MIT",
-   "pushed": "2026-12-23T12:04:02Z",
+   "pushed": "2026-12-25T10:46:48Z",
    "marketplace": null,
    "plugin": "prismantis",
    "featured": true
@@ -282,7 +282,7 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 422,
+   "stars": 429,
    "license": "MIT",
    "pushed": "2026-11-19T00:45:25Z",
    "marketplace": "claude-flightdeck",
@@ -329,9 +329,9 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 579,
+   "stars": 582,
    "license": "MIT",
-   "pushed": "2026-12-22T08:04:25Z",
+   "pushed": "2026-12-27T13:58:17Z",
    "marketplace": "claude-code-filetree",
    "plugin": "filetree",
    "featured": true,
@@ -388,6 +388,49 @@
    }
   },
   {
+   "key": "samyin999/busy-clawd/busy-clawd",
+   "name": "busy-clawd",
+   "repo": "samyin999/busy-clawd",
+   "path": ".",
+   "url": "https://github.com/samyin999/busy-clawd",
+   "plain": "Shows Clawd acting out commands and edits beside the prompt. A tiny helper appears when a subagent starts. On Claude Code 2.1.334+, use a local session in the desktop Code tab or a fullscreen terminal at least 15 rows tall. [Access](https://mods.aidojo.si/mods/samyin999--busy-clawd--busy-clawd/).",
+   "cat": "agents",
+   "by": "samyin999",
+   "reach": 1,
+   "reachLabels": [
+    "reads env vars",
+    "reads machine details",
+    "reads mod state",
+    "persists state",
+    "draws"
+   ],
+   "sees": [
+    "classic hooks",
+    "every prompt",
+    "compaction",
+    "? calls"
+   ],
+   "surfaces": [
+    "Pane",
+    "Spinner",
+    "AbovePrompt",
+    "AbovePromptList",
+    "BesidePrompt"
+   ],
+   "validated": "passed",
+   "stars": 472,
+   "license": "MIT",
+   "pushed": "2026-12-27T10:48:17Z",
+   "marketplace": "busy-clawd",
+   "plugin": "busy-clawd",
+   "featured": true,
+   "media": {
+    "src": "https://raw.githubusercontent.com/samyin999/busy-clawd/1b24a4048997bb7916dde8b11c4fc29436404312/docs/terminal.gif",
+    "type": "image",
+    "kb": 97
+   }
+  },
+  {
    "key": "alexeyw/lot-map/lot-map",
    "name": "lot-map",
    "repo": "alexeyw/lot-map",
@@ -415,9 +458,9 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 1316,
+   "stars": 1321,
    "license": "MIT",
-   "pushed": "2026-12-23T06:57:37Z",
+   "pushed": "2026-12-23T16:21:04Z",
    "marketplace": "lot-map",
    "plugin": "lot-map",
    "featured": true,
@@ -461,7 +504,7 @@
    "validated": "passed",
    "stars": 19,
    "license": "MIT",
-   "pushed": "2026-12-22T09:54:13Z",
+   "pushed": "2026-12-27T13:22:37Z",
    "marketplace": "cctop",
    "plugin": "cctop"
   },
@@ -672,7 +715,7 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 38,
+   "stars": 39,
    "license": "MIT",
    "pushed": "2026-10-03T08:35:11Z",
    "marketplace": "claude-code-mods",
@@ -707,7 +750,7 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 38,
+   "stars": 39,
    "license": "MIT",
    "pushed": "2026-10-03T08:35:11Z",
    "marketplace": "claude-code-mods",
@@ -746,7 +789,7 @@
    "validated": "passed",
    "stars": 2,
    "license": "MIT",
-   "pushed": "2026-12-03T04:38:44Z",
+   "pushed": "2026-12-26T02:18:45Z",
    "marketplace": "context-view",
    "plugin": "context-view"
   },
@@ -773,7 +816,7 @@
     "AbovePrompt"
    ],
    "validated": "passed",
-   "stars": 33,
+   "stars": 32,
    "license": "Apache-2.0",
    "pushed": "2026-11-14T08:18:30Z",
    "marketplace": "augiefra-mods",
@@ -854,7 +897,7 @@
    "validated": "warnings",
    "stars": 9,
    "license": "MIT",
-   "pushed": "2026-12-22T06:11:06Z",
+   "pushed": "2026-12-27T06:44:18Z",
    "marketplace": "hoobnn-agent-mods",
    "plugin": "hud",
    "media": {
@@ -893,7 +936,7 @@
    "validated": "passed",
    "stars": 9,
    "license": "MIT",
-   "pushed": "2026-12-22T06:11:06Z",
+   "pushed": "2026-12-27T06:44:18Z",
    "marketplace": "hoobnn-agent-mods",
    "plugin": "receipt",
    "media": {
@@ -931,7 +974,7 @@
    "validated": "passed",
    "stars": 9,
    "license": "MIT",
-   "pushed": "2026-12-22T06:11:06Z",
+   "pushed": "2026-12-27T06:44:18Z",
    "marketplace": "hoobnn-agent-mods",
    "plugin": "ts-band",
    "media": {
@@ -1107,9 +1150,9 @@
     "AbovePromptList"
    ],
    "validated": "passed",
-   "stars": 571,
+   "stars": 573,
    "license": "MIT",
-   "pushed": "2026-12-20T19:24:16Z",
+   "pushed": "2026-12-24T09:12:27Z",
    "marketplace": "claude-code-mods",
    "plugin": "context-bar",
    "media": {
@@ -1590,7 +1633,7 @@
    "validated": "warnings",
    "stars": 6,
    "license": "MIT",
-   "pushed": "2026-12-19T00:22:50Z",
+   "pushed": "2026-12-26T00:22:29Z",
    "marketplace": null,
    "plugin": "spinlings",
    "media": {
@@ -1628,7 +1671,7 @@
    "validated": "passed",
    "stars": 5,
    "license": "MIT",
-   "pushed": "2026-12-18T02:06:24Z",
+   "pushed": "2026-12-25T02:06:20Z",
    "marketplace": "nibbl",
    "plugin": "nibbl",
    "media": {
@@ -1688,7 +1731,7 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 38,
+   "stars": 39,
    "license": "MIT",
    "pushed": "2026-10-03T08:35:11Z",
    "marketplace": "claude-code-mods",
@@ -1726,7 +1769,7 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 140,
+   "stars": 141,
    "license": "MIT",
    "pushed": "2026-10-13T05:05:17Z",
    "marketplace": "intermission",
@@ -1772,7 +1815,7 @@
    "validated": "passed",
    "stars": 9,
    "license": "MIT",
-   "pushed": "2026-12-22T06:11:06Z",
+   "pushed": "2026-12-27T06:44:18Z",
    "marketplace": "hoobnn-agent-mods",
    "plugin": "spinner",
    "media": {
@@ -1810,7 +1853,7 @@
    "validated": "passed",
    "stars": 9,
    "license": "MIT",
-   "pushed": "2026-12-22T06:11:06Z",
+   "pushed": "2026-12-27T06:44:18Z",
    "marketplace": "hoobnn-agent-mods",
    "plugin": "hitokoto",
    "media": {
@@ -2484,9 +2527,9 @@
     "AbovePromptList"
    ],
    "validated": "passed",
-   "stars": 571,
+   "stars": 573,
    "license": "MIT",
-   "pushed": "2026-12-20T19:24:16Z",
+   "pushed": "2026-12-24T09:12:27Z",
    "marketplace": "claude-code-mods",
    "plugin": "review-watch",
    "media": {
@@ -2560,7 +2603,7 @@
    "validated": "passed",
    "stars": 10,
    "license": "MIT",
-   "pushed": "2026-12-23T09:13:15Z",
+   "pushed": "2026-12-24T05:13:17Z",
    "marketplace": "review-inbox",
    "plugin": "review-inbox",
    "media": {
@@ -2632,10 +2675,10 @@
    "surfaces": [
     "AbovePrompt|Pane"
    ],
-   "validated": "warnings",
-   "stars": 12,
+   "validated": "passed",
+   "stars": 14,
    "license": "MIT",
-   "pushed": "2026-12-21T08:55:58Z",
+   "pushed": "2026-12-27T11:42:12Z",
    "marketplace": "ultramod",
    "plugin": "ultramod",
    "media": {
@@ -2718,7 +2761,7 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 38,
+   "stars": 39,
    "license": "MIT",
    "pushed": "2026-10-03T08:35:11Z",
    "marketplace": "claude-code-mods",
@@ -2876,9 +2919,9 @@
     "AbovePromptList"
    ],
    "validated": "passed",
-   "stars": 571,
+   "stars": 573,
    "license": "MIT",
-   "pushed": "2026-12-20T19:24:16Z",
+   "pushed": "2026-12-24T09:12:27Z",
    "marketplace": "claude-code-mods",
    "plugin": "blast-radius",
    "media": {
@@ -3118,7 +3161,7 @@
    "validated": "passed",
    "stars": 53,
    "license": "NOASSERTION",
-   "pushed": "2026-12-17T03:44:03Z",
+   "pushed": "2026-12-27T01:02:26Z",
    "marketplace": null,
    "plugin": "kindex-modern"
   },
@@ -3191,7 +3234,7 @@
    "validated": "warnings",
    "stars": 11,
    "license": "MIT",
-   "pushed": "2026-11-17T06:27:51Z",
+   "pushed": "2026-12-24T02:14:27Z",
    "marketplace": null,
    "plugin": "commonplace"
   },
@@ -3242,7 +3285,7 @@
    ],
    "surfaces": [],
    "validated": "passed",
-   "stars": 8,
+   "stars": 9,
    "license": "MIT",
    "pushed": "2026-11-02T07:58:27Z",
    "marketplace": "harness-scope",
@@ -3474,9 +3517,9 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 5477,
+   "stars": 5512,
    "license": "MIT",
-   "pushed": "2026-12-23T05:20:20Z",
+   "pushed": "2026-12-27T14:49:08Z",
    "marketplace": "terminal-browser",
    "plugin": "terminal-browser"
   },
@@ -3523,7 +3566,7 @@
    "validated": "passed",
    "stars": 385,
    "license": "MIT",
-   "pushed": "2026-12-23T10:25:54Z",
+   "pushed": "2026-12-24T11:03:48Z",
    "marketplace": "hellosverre-mods",
    "plugin": "skins",
    "media": {
@@ -3799,9 +3842,9 @@
     "Pane"
    ],
    "validated": "warnings",
-   "stars": 571,
+   "stars": 573,
    "license": "MIT",
-   "pushed": "2026-12-20T19:24:16Z",
+   "pushed": "2026-12-24T09:12:27Z",
    "marketplace": "claude-code-mods",
    "plugin": "md-preview",
    "media": {
@@ -4002,7 +4045,7 @@
    "validated": "warnings",
    "stars": 3,
    "license": "MIT",
-   "pushed": "2026-12-20T02:42:31Z",
+   "pushed": "2026-12-27T02:42:33Z",
    "marketplace": "rabe",
    "plugin": "rabe",
    "media": {
@@ -4100,7 +4143,7 @@
    "validated": "passed",
    "stars": 1,
    "license": null,
-   "pushed": "2026-12-22T18:52:07Z",
+   "pushed": "2026-12-24T20:22:33Z",
    "marketplace": "autodev",
    "plugin": "autodev-core"
   },
@@ -4162,7 +4205,7 @@
    "validated": "warnings",
    "stars": 9,
    "license": "Apache-2.0",
-   "pushed": "2026-12-18T09:44:18Z",
+   "pushed": "2026-12-27T12:08:24Z",
    "marketplace": null,
    "plugin": "autotel",
    "media": {
@@ -4196,7 +4239,7 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 38,
+   "stars": 39,
    "license": "MIT",
    "pushed": "2026-10-03T08:35:11Z",
    "marketplace": "claude-code-mods",
@@ -4211,7 +4254,7 @@
    "key": "augbastos/afkswitch/afkswitch",
    "name": "AFKSwitch",
    "repo": "augbastos/afkswitch",
-   "path": ".",
+   "path": "plugin",
    "url": "https://github.com/augbastos/afkswitch",
    "plain": "A one-click presence switch above the terminal prompt that tells live sessions when you leave and collects their status when you return.",
    "cat": "agents",
@@ -4219,14 +4262,19 @@
    "reach": 2,
    "reachLabels": [
     "runs processes",
+    "writes files",
     "drives Claude",
     "reads files",
     "reads env vars",
+    "reads settings",
+    "reads machine details",
+    "reads the transcript",
     "persists state",
     "draws"
    ],
    "sees": [
-    "every prompt"
+    "every prompt",
+    "classic hooks"
    ],
    "surfaces": [
     "AbovePrompt"
@@ -4234,7 +4282,7 @@
    "validated": "passed",
    "stars": 2,
    "license": "MIT",
-   "pushed": "2026-12-11T20:23:21Z",
+   "pushed": "2026-12-26T18:46:17Z",
    "marketplace": "afkswitch",
    "plugin": "afkswitch",
    "media": {
@@ -4265,7 +4313,7 @@
    "validated": "passed",
    "stars": 2,
    "license": "MIT",
-   "pushed": "2026-10-02T02:24:01Z",
+   "pushed": "2026-12-24T03:34:38Z",
    "marketplace": "prompt-spellcheck",
    "plugin": "prompt-spellcheck"
   },
@@ -4508,9 +4556,9 @@
     "AbovePromptList"
    ],
    "validated": "passed",
-   "stars": 571,
+   "stars": 573,
    "license": "MIT",
-   "pushed": "2026-12-20T19:24:16Z",
+   "pushed": "2026-12-24T09:12:27Z",
    "marketplace": "claude-code-mods",
    "plugin": "mission-control",
    "media": {

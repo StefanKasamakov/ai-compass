@@ -35157,5 +35157,243 @@
   "repo": "OksanaSolutions35/xinference",
   "at": "2026-12-27",
   "source": "trending"
+ },
+ "superdesk-one/superdesk": {
+  "cat": "harness",
+  "kind": "Market intelligence MCP server",
+  "what": "Superdesk is a web dashboard and server that provides real-time crypto, stock, and market analytics to traders and AI assistants.",
+  "why": "It brings price charts, funding rates, whale movements, and token unlock calendars into a single interface. Reach for it when you need to evaluate market moves or feed financial market data directly into your AI workflow.",
+  "level": "easy",
+  "start": "",
+  "caution": "The service is currently in closed beta and relies on third-party financial data feeds.",
+  "alts": [
+   "tradermonty/claude-trading-skills",
+   "Jakeschincariol/trader-skill",
+   "modelcontextprotocol/typescript-sdk"
+  ],
+  "packages": [],
+  "plain": "A web dashboard that lets you and your AI helper track stock and cryptocurrency price jumps and market data.",
+  "tags": [
+   "research",
+   "connect",
+   "supercharge"
+  ],
+  "useFor": [
+   "Track price spikes and funding stress across crypto exchanges",
+   "Compare tokenized share prices directly against underlying stock prices",
+   "Connect AI assistants to financial radars for real-time market queries"
+  ],
+  "steps": [
+   "Visit superdesk.one in any web browser without installing software.",
+   "Browse market radars like Screener and Spikes to inspect volume and price changes.",
+   "Add the Superdesk server link to your AI agent to enable market queries."
+  ],
+  "repo": "superdesk-one/superdesk",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "yushui2022/Moltskin-Browser": {
+  "cat": "harness",
+  "kind": "Anti-detect agent browser",
+  "what": "An open-source anti-detect web browser built on patched Chromium that provides isolated hardware profiles and proxies for AI agent automation.",
+  "why": "Automating web actions or managing multiple online accounts can lead to bans when sites detect matching hardware fingerprints. Reach for Moltskin when you need separate browser profiles with distinct proxies and hardware signatures for AI tools.",
+  "level": "easy",
+  "start": "git clone https://github.com/yushui2022/Moltskin-Browser.git && cd Moltskin-Browser",
+  "caution": "",
+  "alts": [
+   "browser-use/browser-use",
+   "browserbase/stagehand",
+   "Skyvern-AI/skyvern"
+  ],
+  "packages": [],
+  "plain": "A web browser that keeps your accounts separate, letting automated AI helpers browse the web for you.",
+  "tags": [
+   "automate",
+   "connect",
+   "private"
+  ],
+  "useFor": [
+   "Isolate browser hardware fingerprints",
+   "Route browser profiles through proxies",
+   "Automate web tasks using AI agents"
+  ],
+  "steps": [
+   "Download and install the prebuilt application package for macOS or Windows from the releases page.",
+   "Open Moltskin to configure isolated browser profiles with distinct proxy and language settings.",
+   "Connect AI agents using the background service or command-line helper tools."
+  ],
+  "repo": "yushui2022/Moltskin-Browser",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "TargetZero1/paperbat": {
+  "cat": "memory",
+  "kind": "Offline PDF editor",
+  "what": "Paperbat is an offline PDF editor, command-line tool, and Model Context Protocol server built in pure Rust.",
+  "why": "Standard PDF tools often lock text editing, redaction, and conversion behind subscriptions or require uploading private files to the web. Paperbat provides a fast, fully local alternative for desktop users and AI workflows.",
+  "level": "easy",
+  "start": "`scoop bucket add paperbat https://github.com/TargetZero1/paperbat && scoop install paperbat/paperbat`",
+  "caution": "",
+  "alts": [
+   "docling-project/docling",
+   "microsoft/markitdown"
+  ],
+  "packages": [],
+  "plain": "Paperbat is a free app for editing, signing, and converting PDF documents on your computer without uploading files anywhere.",
+  "tags": [
+   "docs",
+   "private",
+   "knowledge"
+  ],
+  "useFor": [
+   "Edit text and images directly inside existing PDF documents",
+   "Convert PDFs into Word documents, Markdown notes, or images offline",
+   "Redact sensitive text, sign forms, and perform offline OCR text extraction"
+  ],
+  "steps": [
+   "Download the Windows installer or Linux AppImage from the latest GitHub releases.",
+   "Or install on Windows via Scoop using `scoop install paperbat/paperbat`.",
+   "Open Paperbat to edit text, inspect document preflight details, or convert files."
+  ],
+  "repo": "TargetZero1/paperbat",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "starixs/StarDive": {
+  "cat": "coding",
+  "kind": "Voice desktop agent",
+  "what": "StarDive is a native macOS and Windows desktop AI agent that controls computer applications through voice and screen recognition.",
+  "why": "It allows hands-free control of your desktop using spoken commands or text instructions to automate repetitive app interactions. Reach for it when you want to control your computer with voice while running models locally or using cloud services.",
+  "level": "easy",
+  "start": "make app",
+  "caution": "Using consumer subscription logins (such as ChatGPT via Codex CLI) as an API may violate provider terms of service and risk account suspension.",
+  "alts": [
+   "openinterpreter/openinterpreter",
+   "browser-use/browser-use",
+   "Significant-Gravitas/AutoGPT"
+  ],
+  "packages": [],
+  "plain": "A voice-controlled desktop assistant that controls your computer screen and applications through spoken commands.",
+  "tags": [
+   "automate",
+   "private",
+   "connect"
+  ],
+  "useFor": [
+   "Automate desktop tasks with voice commands",
+   "Control software hands-free using screen vision",
+   "Run desktop control agents using local models"
+  ],
+  "steps": [
+   "Download the macOS DMG or Windows installer from the releases page.",
+   "Grant screen recording and accessibility permissions to StarDive.",
+   "Speak or type instructions to let the agent perform actions on your apps."
+  ],
+  "repo": "starixs/StarDive",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "daugf2527/maiyulao-cad": {
+  "cat": "harness",
+  "kind": "AI CAD MCP tool",
+  "what": "Maiyulao CAD is an open-source tool and MCP server that lets AI assistants read, draw, measure, and convert DWG and DXF CAD drawings locally without AutoCAD.",
+  "why": "Reach for it when you need AI assistants to analyze blueprint quantities, detect faked dimensions, compare drawing revisions, or generate vector CAD files without installing heavy design suites. It processes files locally without sending drawing data to external servers.",
+  "level": "easy",
+  "start": "pip install maiyulao-cad",
+  "caution": "Contains sponsored links for account top-up services in the documentation. Licensed under AGPL-3.0, which requires sharing modifications if distributed or hosted as a service.",
+  "alts": [
+   "earthtojake/text-to-cad",
+   "modelcontextprotocol/python-sdk"
+  ],
+  "packages": [
+   "maiyulao-cad"
+  ],
+  "plain": "Allows your AI assistant to read, measure, and create technical blueprints on your computer without installing standard design software.",
+  "tags": [
+   "docs",
+   "private",
+   "connect"
+  ],
+  "useFor": [
+   "Extract component counts and room areas into CSV spreadsheets",
+   "Audit drawings to find faked dimensions and generate redlines",
+   "Generate DWG floor plans and piping maps from text prompts"
+  ],
+  "steps": [
+   "Install the tool by running `pip install maiyulao-cad` or using the provided shell script.",
+   "Configure `maiyulao-cad mcp` as a tool server inside your favorite AI editor or desktop assistant.",
+   "Prompt your AI tool to measure, inspect, convert, or draw CAD files."
+  ],
+  "repo": "daugf2527/maiyulao-cad",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "LocalMaxxer/LocalMaxxer": {
+  "cat": "local",
+  "kind": "Local AI runner",
+  "what": "A high-speed desktop application for running Qwen 4 and DeepSeek models completely offline on your computer's graphics hardware.",
+  "why": "It delivers high generation speeds on standard consumer hardware without requiring monthly subscriptions or sending data to cloud services. Reach for it when you need private, offline AI chat and coding assistance.",
+  "level": "easy",
+  "start": "curl -fsSL https://github.com/LocalMaxxer/LocalMaxxer/raw/main/install.sh | sh",
+  "caution": "DeepSeek models require up to 236 GB of free SSD storage and are currently unsupported on macOS.",
+  "alts": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp",
+   "janhq/jan"
+  ],
+  "packages": [],
+  "plain": "A fast program that runs AI models directly on your own computer without an internet connection.",
+  "tags": [
+   "private",
+   "code",
+   "save"
+  ],
+  "useFor": [
+   "Run Qwen 4 and DeepSeek models locally",
+   "Chat and write code completely offline",
+   "Speed up AI generation on standard graphics cards"
+  ],
+  "steps": [
+   "Download the setup installer for Windows or Mac from the official release page.",
+   "Run `curl -fsSL https://github.com/LocalMaxxer/LocalMaxxer/raw/main/install.sh | sh` on Linux or macOS terminals.",
+   "Launch the application and select an AI model to download and run."
+  ],
+  "repo": "LocalMaxxer/LocalMaxxer",
+  "at": "2026-12-27",
+  "source": "trending"
+ },
+ "oy-ai/konyok": {
+  "cat": "local",
+  "kind": "Mac local engine",
+  "what": "konyok is an open-source local AI inference engine built in Rust for Apple silicon Macs.",
+  "why": "Running local AI models with multiple concurrent requests can be slow on standard setups. Reach for konyok when you need fast, local model serving on Mac hardware, especially under high request volumes.",
+  "level": "setup",
+  "start": "curl -fsSL https://oy-ai.dev/install.sh | sh",
+  "caution": "This tool is in early development with changing settings and currently only officially supports Apple silicon Macs running macOS 15 or newer.",
+  "alts": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm"
+  ],
+  "packages": [],
+  "plain": "Run AI models directly on your Mac without sending data to outside servers.",
+  "tags": [
+   "private",
+   "save",
+   "connect"
+  ],
+  "useFor": [
+   "Run open AI models locally on Apple silicon Macs",
+   "Serve multiple chat and text request streams at the same time",
+   "Connect local AI models to compatible chat and coding applications"
+  ],
+  "steps": [
+   "Install the tool by running `curl -fsSL https://oy-ai.dev/install.sh | sh` in your Mac terminal.",
+   "Start the local server with `~/.local/bin/konyok serve hf:Qwen/Qwen3-0.6B-GGUF:Q8_0`.",
+   "Send chat requests to the running server from your app or another terminal window."
+  ],
+  "repo": "oy-ai/konyok",
+  "at": "2026-12-27",
+  "source": "trending"
  }
 }
