@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T07:09:58.405Z",
- "scanned": "2026-12-27T14:53:37.245Z",
+ "updated": "2026-12-28T18:04:10.879Z",
+ "scanned": "2026-12-28T09:47:24.983Z",
  "claudeVersion": "2.1.358",
- "total": 10408,
+ "total": 10514,
  "categories": [
   [
    "builtin",
@@ -169,7 +169,7 @@
     "AbovePrompt"
    ],
    "validated": "passed",
-   "stars": 535,
+   "stars": 536,
    "license": "MIT",
    "pushed": "2026-12-24T11:01:53Z",
    "marketplace": null,
@@ -251,7 +251,7 @@
     "Backdrop"
    ],
    "validated": "passed",
-   "stars": 590,
+   "stars": 592,
    "license": "MIT",
    "pushed": "2026-12-25T10:46:48Z",
    "marketplace": null,
@@ -282,7 +282,7 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 429,
+   "stars": 431,
    "license": "MIT",
    "pushed": "2026-11-19T00:45:25Z",
    "marketplace": "claude-flightdeck",
@@ -329,9 +329,9 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 582,
+   "stars": 583,
    "license": "MIT",
-   "pushed": "2026-12-27T13:58:17Z",
+   "pushed": "2026-12-28T08:03:19Z",
    "marketplace": "claude-code-filetree",
    "plugin": "filetree",
    "featured": true,
@@ -396,8 +396,11 @@
    "plain": "Shows Clawd acting out commands and edits beside the prompt. A tiny helper appears when a subagent starts. On Claude Code 2.1.334+, use a local session in the desktop Code tab or a fullscreen terminal at least 15 rows tall. [Access](https://mods.aidojo.si/mods/samyin999--busy-clawd--busy-clawd/).",
    "cat": "agents",
    "by": "samyin999",
-   "reach": 1,
+   "reach": 2,
    "reachLabels": [
+    "writes files",
+    "writes the clipboard",
+    "reads files",
     "reads env vars",
     "reads machine details",
     "reads mod state",
@@ -405,10 +408,12 @@
     "draws"
    ],
    "sees": [
+    "the busy-clawd:make skill",
+    "Write|Edit calls",
     "classic hooks",
     "every prompt",
     "compaction",
-    "? calls"
+    "subagent spawns"
    ],
    "surfaces": [
     "Pane",
@@ -418,9 +423,9 @@
     "BesidePrompt"
    ],
    "validated": "passed",
-   "stars": 472,
+   "stars": 589,
    "license": "MIT",
-   "pushed": "2026-12-27T10:48:17Z",
+   "pushed": "2026-12-28T08:40:59Z",
    "marketplace": "busy-clawd",
    "plugin": "busy-clawd",
    "featured": true,
@@ -458,7 +463,7 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 1321,
+   "stars": 1322,
    "license": "MIT",
    "pushed": "2026-12-23T16:21:04Z",
    "marketplace": "lot-map",
@@ -487,8 +492,10 @@
     "writes the clipboard",
     "reads files",
     "reads env vars",
+    "reads settings",
     "reads machine details",
     "reads the prompt box",
+    "reads mod state",
     "persists state",
     "draws"
    ],
@@ -504,7 +511,7 @@
    "validated": "passed",
    "stars": 19,
    "license": "MIT",
-   "pushed": "2026-12-27T13:22:37Z",
+   "pushed": "2026-12-27T23:28:47Z",
    "marketplace": "cctop",
    "plugin": "cctop"
   },
@@ -1010,7 +1017,7 @@
     "AbovePrompt"
    ],
    "validated": "passed",
-   "stars": 20,
+   "stars": 21,
    "license": "MIT",
    "pushed": "2026-11-17T10:12:25Z",
    "marketplace": "claude-statuspane",
@@ -1150,7 +1157,7 @@
     "AbovePromptList"
    ],
    "validated": "passed",
-   "stars": 573,
+   "stars": 575,
    "license": "MIT",
    "pushed": "2026-12-24T09:12:27Z",
    "marketplace": "claude-code-mods",
@@ -2527,7 +2534,7 @@
     "AbovePromptList"
    ],
    "validated": "passed",
-   "stars": 573,
+   "stars": 575,
    "license": "MIT",
    "pushed": "2026-12-24T09:12:27Z",
    "marketplace": "claude-code-mods",
@@ -2603,7 +2610,7 @@
    "validated": "passed",
    "stars": 10,
    "license": "MIT",
-   "pushed": "2026-12-24T05:13:17Z",
+   "pushed": "2026-12-28T05:57:52Z",
    "marketplace": "review-inbox",
    "plugin": "review-inbox",
    "media": {
@@ -2676,9 +2683,9 @@
     "AbovePrompt|Pane"
    ],
    "validated": "passed",
-   "stars": 14,
+   "stars": 15,
    "license": "MIT",
-   "pushed": "2026-12-27T11:42:12Z",
+   "pushed": "2026-12-27T20:21:55Z",
    "marketplace": "ultramod",
    "plugin": "ultramod",
    "media": {
@@ -2919,7 +2926,7 @@
     "AbovePromptList"
    ],
    "validated": "passed",
-   "stars": 573,
+   "stars": 575,
    "license": "MIT",
    "pushed": "2026-12-24T09:12:27Z",
    "marketplace": "claude-code-mods",
@@ -3159,9 +3166,9 @@
    ],
    "surfaces": [],
    "validated": "passed",
-   "stars": 53,
+   "stars": 54,
    "license": "NOASSERTION",
-   "pushed": "2026-12-27T01:02:26Z",
+   "pushed": "2026-12-28T08:29:14Z",
    "marketplace": null,
    "plugin": "kindex-modern"
   },
@@ -3517,9 +3524,9 @@
     "Pane"
    ],
    "validated": "passed",
-   "stars": 5512,
+   "stars": 5514,
    "license": "MIT",
-   "pushed": "2026-12-27T14:49:08Z",
+   "pushed": "2026-12-28T08:43:31Z",
    "marketplace": "terminal-browser",
    "plugin": "terminal-browser"
   },
@@ -3564,7 +3571,7 @@
     "AskUserQuestion"
    ],
    "validated": "passed",
-   "stars": 385,
+   "stars": 386,
    "license": "MIT",
    "pushed": "2026-12-24T11:03:48Z",
    "marketplace": "hellosverre-mods",
@@ -3842,7 +3849,7 @@
     "Pane"
    ],
    "validated": "warnings",
-   "stars": 573,
+   "stars": 575,
    "license": "MIT",
    "pushed": "2026-12-24T09:12:27Z",
    "marketplace": "claude-code-mods",
@@ -4143,7 +4150,7 @@
    "validated": "passed",
    "stars": 1,
    "license": null,
-   "pushed": "2026-12-24T20:22:33Z",
+   "pushed": "2026-12-27T23:51:28Z",
    "marketplace": "autodev",
    "plugin": "autodev-core"
   },
@@ -4205,7 +4212,7 @@
    "validated": "warnings",
    "stars": 9,
    "license": "Apache-2.0",
-   "pushed": "2026-12-27T12:08:24Z",
+   "pushed": "2026-12-28T08:11:13Z",
    "marketplace": null,
    "plugin": "autotel",
    "media": {
@@ -4556,7 +4563,7 @@
     "AbovePromptList"
    ],
    "validated": "passed",
-   "stars": 573,
+   "stars": 575,
    "license": "MIT",
    "pushed": "2026-12-24T09:12:27Z",
    "marketplace": "claude-code-mods",

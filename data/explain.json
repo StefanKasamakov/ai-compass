@@ -35467,5 +35467,38 @@
   "repo": "harishdigital/lavague",
   "at": "2026-12-28",
   "source": "trending"
+ },
+ "farrashaykar/not-just-x": {
+  "cat": "harness",
+  "kind": "AI text humanizer skill",
+  "what": "An anti-slop and humanizing skill for AI agents that detects machine-made writing patterns and rewrites text in natural human voice.",
+  "why": "AI assistants often produce repetitive, formulaic phrasing across documentation, posts, code comments, and UI text. Reach for this skill to score drafts for robotic clichés, preserve original facts, and match your personal writing voice.",
+  "level": "setup",
+  "start": "claude plugin marketplace add farrashaykar/not-just-x",
+  "caution": "",
+  "alts": [
+   "sgaofen/humanizer-local-model",
+   "blader/humanizer"
+  ],
+  "packages": [],
+  "plain": "An add-on for AI assistants that cleans up generic computer writing style and makes your text sound human.",
+  "tags": [
+   "supercharge",
+   "docs",
+   "code"
+  ],
+  "useFor": [
+   "Rewrite robotic AI phrasing across articles, UI microcopy, and technical docs",
+   "Check draft edits to ensure numbers, dates, and names are not lost",
+   "Profile and match your personal writing voice using past text samples"
+  ],
+  "steps": [
+   "Add the marketplace using `claude plugin marketplace add farrashaykar/not-just-x`.",
+   "Install the plugin using `claude plugin install not-just-x@not-just-x`.",
+   "Analyze a document for robotic AI writing using `node skills/not-just-x/scripts/slop.mjs draft.md`."
+  ],
+  "repo": "farrashaykar/not-just-x",
+  "at": "2026-12-28",
+  "source": "trending"
  }
 }
