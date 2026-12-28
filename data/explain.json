@@ -35500,5 +35500,245 @@
   "repo": "farrashaykar/not-just-x",
   "at": "2026-12-28",
   "source": "trending"
+ },
+ "thisnick/agent-wechat": {
+  "cat": "frameworks",
+  "kind": "WeChat client & API",
+  "what": "An open-source WeChat client and protocol service offering a desktop app, terminal commands, an HTTP API, and AI agent tools without running official WeChat.",
+  "why": "Automating WeChat typically requires fragile screen-scraping or brittle desktop hooks that break on updates. Reach for this when you want AI agents or scripts to send messages, manage contacts, and handle voice calls directly.",
+  "level": "setup",
+  "start": "npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli",
+  "caution": "Using third-party clients and protocol implementations on WeChat may violate Tencent terms of service and risk temporary or permanent account restrictions.",
+  "alts": [
+   "openclaw/openclaw",
+   "finereli/whatsapp-mcp"
+  ],
+  "packages": [
+   "@agent-wechat/cli",
+   "@agent-wechat/agent-wechat"
+  ],
+  "plain": "Connect your WeChat account to AI assistants or use it as an independent desktop messaging app.",
+  "tags": [
+   "connect",
+   "automate",
+   "apps"
+  ],
+  "useFor": [
+   "Connect AI agents to WeChat for messaging and voice calls",
+   "Send messages and fetch chat history from automated scripts",
+   "Run WeChat on your desktop without the official app"
+  ],
+  "steps": [
+   "Install the command-line package using `npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli`.",
+   "Start the background hub daemon by executing `wx serve`.",
+   "Run `wx auth login` in another terminal and approve the sign-in on your phone."
+  ],
+  "repo": "thisnick/agent-wechat",
+  "at": "2026-12-28",
+  "source": "trending"
+ },
+ "fournarin/claymation": {
+  "cat": "media",
+  "kind": "Stop-motion clay kit",
+  "what": "A procedural clay animation toolkit for Three.js that lets coding agents sculpt, animate, and render clay video loops from descriptions.",
+  "why": "AI video generators make it hard to adjust single details or produce clean loops. Reach for this when you want lightweight, editable claymation characters and scenes for websites or video loops.",
+  "level": "dev",
+  "start": "npx skills add fournarin/claymation",
+  "caution": "Requires Node 22.20 or newer and ffmpeg for video rendering; command-line renders require three.js 0.162.0 and manual approval to build the gl dependency.",
+  "alts": [
+   "alexgreensh/anidoodle",
+   "charlie947/motion-graphics-skills",
+   "heygen-com/hyperframes"
+  ],
+  "packages": [
+   "claymation",
+   "three"
+  ],
+  "plain": "Turns simple drawings and text prompts into charming 3D clay stop-motion videos and web animations.",
+  "tags": [
+   "media",
+   "code",
+   "apps"
+  ],
+  "useFor": [
+   "Generate looping stop-motion clay animations from plain text prompts",
+   "Embed interactive 3D clay characters directly into website landing pages",
+   "Export procedural clay scenes as video clips or 3D files"
+  ],
+  "steps": [
+   "Add the skill to your coding assistant by running `npx skills add fournarin/claymation`.",
+   "Ensure you have Node 22.20 or newer and ffmpeg installed on your computer.",
+   "Prompt your coding assistant to sculpt and animate a clay scene loop.",
+   "Render your scene script into a video using `npx claymation bunny.js --mp4`."
+  ],
+  "repo": "fournarin/claymation",
+  "at": "2026-12-28",
+  "source": "trending"
+ },
+ "kofingo6701/trulens": {
+  "cat": "evals",
+  "kind": "LLM evaluation library",
+  "what": "Trulens is a Python library and dashboard for tracing, scoring, and evaluating AI application outputs.",
+  "why": "It measures response quality using metrics like groundedness and relevance so developers can catch hallucinations and poor prompt performance. Reach for it when tuning RAG pipelines or comparing prompt iterations.",
+  "level": "dev",
+  "start": "",
+  "caution": "This repository is an independent write-up and reference page, not the official TruLens project.",
+  "alts": [
+   "langfuse/langfuse",
+   "Arize-ai/phoenix",
+   "comet-ml/opik"
+  ],
+  "packages": [],
+  "plain": "A tool that tests and tracks your AI assistant's answers so you can see if they are accurate.",
+  "tags": [
+   "monitor",
+   "code"
+  ],
+  "useFor": [
+   "Trace and score AI app outputs",
+   "Evaluate groundedness and response relevance",
+   "Compare prompt iterations on a local dashboard"
+  ],
+  "steps": [
+   "Wrap your application chain script using TruSession and TruRecorder",
+   "Select feedback functions to score groundedness and context relevance",
+   "Launch the local dashboard to review record-level scores side by side"
+  ],
+  "repo": "kofingo6701/trulens",
+  "at": "2026-12-28",
+  "source": "trending"
+ },
+ "eko-reddy/vectara": {
+  "cat": "memory",
+  "kind": "RAG reference guide",
+  "what": "This repository provides a reference write-up detailing workflows, indexing strategies, and query tuning for the Vectara search platform.",
+  "why": "It shares practical developer insights on setting up document collections and tuning search results. Reach for it when planning document indexing strategies with Vectara.",
+  "level": "easy",
+  "start": "",
+  "caution": "This repository is an independent user write-up and is not officially affiliated with or endorsed by Vectara.",
+  "alts": [
+   "run-llama/llama_index",
+   "infiniflow/ragflow",
+   "getzep/graphiti"
+  ],
+  "packages": [],
+  "plain": "A user guide explaining how to organize documents and search them with an automated answer service [API].",
+  "tags": [
+   "knowledge",
+   "research"
+  ],
+  "useFor": [
+   "Learn metadata indexing best practices for Vectara",
+   "Compare search rerankers and retrieval settings",
+   "Structure document query workflows for backend teams"
+  ],
+  "steps": [
+   "Create one document collection per project in the Vectara console",
+   "Define and set a flat metadata schema before uploading files",
+   "Test questions against the Query endpoint while varying rerank settings"
+  ],
+  "repo": "eko-reddy/vectara",
+  "at": "2026-12-28",
+  "source": "trending"
+ },
+ "crngo/mcp-cli": {
+  "cat": "harness",
+  "kind": "MCP CLI client",
+  "what": "Mcp Cli is a Windows command-line tool for inspecting, configuring, and testing Model Context Protocol servers.",
+  "why": "It gives developers a quick way to view server contracts and run test payloads without writing client code. Reach for it when building or debugging server integrations on Windows.",
+  "level": "setup",
+  "start": "`mcp inspect`",
+  "caution": "The repository license is listed as unasserted in repository metadata despite README badges claiming MIT.",
+  "alts": [
+   "modelcontextprotocol/typescript-sdk",
+   "VoltAgent/official-mcp-servers",
+   "modelcontextprotocol/python-sdk"
+  ],
+  "packages": [],
+  "plain": "A terminal tool for Windows to test and check connections that let AI tools interact with software.",
+  "tags": [
+   "connect",
+   "supercharge",
+   "code"
+  ],
+  "useFor": [
+   "Inspect tools and resources offered by servers",
+   "Edit and validate server JSON configuration files",
+   "Execute test commands to check server responses"
+  ],
+  "steps": [
+   "Register your server entries inside the built-in JSON configuration editor.",
+   "Run `mcp inspect` to view advertised tools, resources, and prompts.",
+   "Execute `mcp call` with your tool name and payload to verify responses."
+  ],
+  "repo": "crngo/mcp-cli",
+  "at": "2026-12-28",
+  "source": "trending"
+ },
+ "daniel-ngo82/qdrant": {
+  "cat": "memory",
+  "kind": "Windows setup guide",
+  "what": "An unofficial Windows guide and wrapper page for setting up and running the Qdrant similarity search engine.",
+  "why": "It helps Windows users get started with Qdrant vector search and payload indexing without configuring Linux containers manually. Reach for it when testing Qdrant collection tuning and filtering locally on Windows 10 or 11.",
+  "level": "setup",
+  "start": "Open https://daniel-ngo82.github.io/qdrant/ to start the installer",
+  "caution": "This is an independent third-party publication and wrapper for Windows users, not an official publication or release from Qdrant Solutions GmbH.",
+  "alts": [
+   "qdrant/qdrant",
+   "chroma-core/chroma"
+  ],
+  "packages": [],
+  "plain": "A guide and setup tool for storing and searching complex numerical data on Windows computers.",
+  "tags": [
+   "knowledge",
+   "private"
+  ],
+  "useFor": [
+   "Store and search vector datasets on Windows",
+   "Filter search results using payload metadata fields",
+   "Test index parameters and snapshot collections locally"
+  ],
+  "steps": [
+   "Visit the reference website at `https://daniel-ngo82.github.io/qdrant/`",
+   "Run the Windows installer package",
+   "Define your collection parameters and payload indexes before loading data"
+  ],
+  "repo": "daniel-ngo82/qdrant",
+  "at": "2026-12-28",
+  "source": "trending"
+ },
+ "gouzikit/loop": {
+  "cat": "coding",
+  "kind": "Multi-Account AI Orchestrator",
+  "what": "A Windows desktop workbench that orchestrates AI coding assistants and manages multi-account quotas across local folders.",
+  "why": "To run and manage multiple AI coding agents, review edits line-by-line, and control tasks from your phone without configuring Git.",
+  "level": "setup",
+  "start": "node local/server.js --loop --open",
+  "caution": "Reuses consumer subscription logins for Claude Code, Codex, and Antigravity, which may break the provider's terms and risk the account. Pushed less than 4 months ago.",
+  "alts": [
+   "anthropics/claude-code",
+   "OpenHands/OpenHands",
+   "Aider-AI/aider"
+  ],
+  "packages": [],
+  "plain": "A program for your computer that helps you run artificial intelligence tools to write and check code.",
+  "tags": [
+   "code",
+   "automate",
+   "private"
+  ],
+  "useFor": [
+   "Run multiple AI coding agents in isolated copies",
+   "Review and approve code edits with line-by-line comments",
+   "Control coding tasks remotely from your phone"
+  ],
+  "steps": [
+   "Download and install the workbench on Windows.",
+   "Connect your AI subscription or enter your API key in the settings.",
+   "Pick any folder and type a task to start working."
+  ],
+  "repo": "gouzikit/loop",
+  "at": "2026-12-28",
+  "source": "trending"
  }
 }

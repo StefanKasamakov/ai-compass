@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:39:32.769Z",
+ "updated": "2026-12-28T22:37:10.025Z",
  "window": "last 30 days",
  "repos": {
   "ruvnet/ruflo": {
@@ -935,6 +935,14 @@
     "pypi:transformers"
    ]
   },
+  "ranxianglei/billion-context": {
+   "npm": 2684190,
+   "pypi": 0,
+   "total": 2684190,
+   "packages": [
+    "npm:billion-context"
+   ]
+  },
   "tensorflow/tensorflow": {
    "npm": 0,
    "pypi": 9199551,
@@ -966,6 +974,23 @@
    "total": 1866,
    "packages": [
     "npm:@moritzwilksch/diffle"
+   ]
+  },
+  "Sev7eEn7/dsh-sieve": {
+   "npm": 637,
+   "pypi": 0,
+   "total": 637,
+   "packages": [
+    "npm:dsh-sieve",
+    "npm:dsh-sieve-web"
+   ]
+  },
+  "vercel-labs/skills": {
+   "npm": 19372438,
+   "pypi": 0,
+   "total": 19372438,
+   "packages": [
+    "npm:skills"
    ]
   },
   "crow-hq/llm-wiki-v2": {
@@ -1056,12 +1081,29 @@
     "npm:huashu-motion"
    ]
   },
+  "sickn33/agentic-awesome-skills": {
+   "npm": 17245,
+   "pypi": 0,
+   "total": 17245,
+   "packages": [
+    "npm:agentic-awesome-skills"
+   ]
+  },
   "kanaworksai-hue/audio-studio-mcp": {
    "npm": 0,
    "pypi": 2509,
    "total": 2509,
    "packages": [
     "pypi:audio-studio-mcp"
+   ]
+  },
+  "omnara-ai/omnara": {
+   "npm": 19732,
+   "pypi": 0,
+   "total": 19732,
+   "packages": [
+    "npm:@omnara/sdk",
+    "npm:omnara"
    ]
   },
   "OpenBMB/VoxCPM": {
@@ -1081,9 +1123,9 @@
    ]
   },
   "YOLOW92/pagesift": {
-   "npm": 0,
+   "npm": 1642,
    "pypi": 1995,
-   "total": 1995,
+   "total": 3637,
    "packages": [
     "npm:pagesift",
     "npm:@pagesift/node",
@@ -1123,6 +1165,22 @@
     "npm:openmausbot"
    ]
   },
+  "outcrawlai/scout": {
+   "npm": 101,
+   "pypi": 0,
+   "total": 101,
+   "packages": [
+    "npm:@outcrawl/scout"
+   ]
+  },
+  "ZiChuanLan/agent-purge": {
+   "npm": 4798,
+   "pypi": 0,
+   "total": 4798,
+   "packages": [
+    "npm:agent-purge"
+   ]
+  },
   "ComputerUseAgent/AutoCua": {
    "npm": 0,
    "pypi": 1566,
@@ -1155,6 +1213,14 @@
    "total": 10760,
    "packages": [
     "npm:@openmaic/generation"
+   ]
+  },
+  "EL4CTEO/blender-skills": {
+   "npm": 9036,
+   "pypi": 0,
+   "total": 9036,
+   "packages": [
+    "npm:@el4cteo/blender-skills"
    ]
   },
   "FlashML-org/FreeToken": {
@@ -1492,31 +1558,12 @@
     "npm:parallax-dsh"
    ]
   },
-  "erkamyaman/rust-anything": {
-   "npm": 20075,
-   "pypi": 0,
-   "total": 20075,
-   "packages": [
-    "npm:rust-anything"
-   ]
-  },
   "Leonccaa/ReVolta": {
    "npm": 0,
    "pypi": 2291,
    "total": 2291,
    "packages": [
     "pypi:revolta"
-   ]
-  },
-  "kubai087/kubai-icons": {
-   "npm": 92333,
-   "pypi": 0,
-   "total": 92333,
-   "packages": [
-    "npm:kubai-icons-react",
-    "npm:kubai-icons-vue",
-    "npm:kubai-icons",
-    "npm:kubai-icons-static"
    ]
   },
   "openvinotoolkit/openvino": {
@@ -1533,6 +1580,14 @@
    "total": 8002,
    "packages": [
     "pypi:tamserve"
+   ]
+  },
+  "oriliz/agent-crop": {
+   "npm": 1405,
+   "pypi": 0,
+   "total": 1405,
+   "packages": [
+    "npm:agent-crop-dsh"
    ]
   },
   "Tracer-Cloud/opensre": {
@@ -1559,28 +1614,30 @@
     "pypi:flashtopk"
    ]
   },
+  "INK-Q/agy-fast": {
+   "npm": 14648,
+   "pypi": 0,
+   "total": 14648,
+   "packages": [
+    "npm:agy-fast"
+   ]
+  },
+  "XinaTian/MROffice": {
+   "npm": 938,
+   "pypi": 0,
+   "total": 938,
+   "packages": [
+    "npm:mroffice-mcp",
+    "npm:mroffice-docs",
+    "npm:mroffice-core"
+   ]
+  },
   "sous-labs/songe": {
    "npm": 0,
    "pypi": 899,
    "total": 899,
    "packages": [
     "pypi:songe"
-   ]
-  },
-  "Domush/antigravity-plugin-context-mode": {
-   "npm": 4697,
-   "pypi": 0,
-   "total": 4697,
-   "packages": [
-    "npm:antigravity-plugin-context-mode"
-   ]
-  },
-  "EL4CTEO/fast-anything": {
-   "npm": 13961,
-   "pypi": 0,
-   "total": 13961,
-   "packages": [
-    "npm:@el4cteo/fast-anything"
    ]
   },
   "TIGER-AI-Lab/WebsiteBench": {
@@ -1672,20 +1729,20 @@
     "npm:@openuidev/cli"
    ]
   },
+  "yc-software/qm": {
+   "npm": 5831,
+   "pypi": 0,
+   "total": 5831,
+   "packages": [
+    "npm:@yc-software/qm"
+   ]
+  },
   "BitterSecurity/Decepticon": {
    "npm": 0,
    "pypi": 1820,
    "total": 1820,
    "packages": [
     "pypi:decepticon"
-   ]
-  },
-  "openartifactsai/open-artifacts": {
-   "npm": 11505,
-   "pypi": 0,
-   "total": 11505,
-   "packages": [
-    "npm:@openartifactsai/harness-kit"
    ]
   },
   "unslothai/unsloth": {
@@ -1944,15 +2001,6 @@
     "pypi:garak"
    ]
   },
-  "Jakubantalik/transitions.dev": {
-   "npm": 5202,
-   "pypi": 0,
-   "total": 5202,
-   "packages": [
-    "npm:transitions-dev",
-    "npm:transitions-refine"
-   ]
-  },
   "kalil0321/reverse-api-engineer": {
    "npm": 0,
    "pypi": 21357,
@@ -2002,14 +2050,6 @@
     "pypi:mineru"
    ]
   },
-  "agegr/pi-web": {
-   "npm": 38364,
-   "pypi": 0,
-   "total": 38364,
-   "packages": [
-    "npm:@agegr/pi-web"
-   ]
-  },
   "italianconcerto/roguelm": {
    "npm": 0,
    "pypi": 262,
@@ -2042,6 +2082,23 @@
     "npm:@lusor/sdk",
     "npm:lusor-ai",
     "npm:@lusor/pi-phone-use"
+   ]
+  },
+  "thisnick/agent-wechat": {
+   "npm": 13696,
+   "pypi": 0,
+   "total": 13696,
+   "packages": [
+    "npm:@agent-wechat/cli",
+    "npm:@agent-wechat/agent-wechat"
+   ]
+  },
+  "fournarin/claymation": {
+   "npm": 1039,
+   "pypi": 0,
+   "total": 1039,
+   "packages": [
+    "npm:claymation"
    ]
   }
  }
