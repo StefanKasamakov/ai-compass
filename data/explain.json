@@ -35395,5 +35395,77 @@
   "repo": "oy-ai/konyok",
   "at": "2026-12-27",
   "source": "trending"
+ },
+ "lusor-ai/lusor": {
+  "cat": "harness",
+  "kind": "Mobile agent toolkit",
+  "what": "Lusor lets AI assistants and command-line tools control real or simulated iPhone and Android devices.",
+  "why": "Testing or driving real mobile applications usually requires complex test scripts or custom setups. Reach for Lusor when you want an AI agent to interact with, inspect, and navigate mobile apps on physical phones or cloud devices.",
+  "level": "setup",
+  "start": "npx lusor-ai devices",
+  "caution": "Local iPhone automation requires a Mac with Xcode installed, and hosted cloud phones require a paid subscription.",
+  "alts": [
+   "earendil-works/pi",
+   "diggerhq/opencomputer",
+   "browser-use/browser-use"
+  ],
+  "packages": [
+   "@lusor/sdk",
+   "lusor-ai",
+   "@lusor/pi-phone-use"
+  ],
+  "plain": "This tool lets AI helpers control and click through apps on real or simulated phones.",
+  "tags": [
+   "automate",
+   "connect",
+   "supercharge"
+  ],
+  "useFor": [
+   "Control real Android and iPhone apps from AI assistants",
+   "Inspect mobile screen layouts and convert them to readable text",
+   "Automate repetitive tasks on physical phones or cloud devices"
+  ],
+  "steps": [
+   "List all connected phones and simulators by running `npx lusor-ai devices`.",
+   "Read a settings screen into Markdown with `npx lusor-ai scrape app://settings --formats markdown`.",
+   "Add Lusor capabilities to your coding agent using `npx skills add lusor-ai/lusor`."
+  ],
+  "repo": "lusor-ai/lusor",
+  "at": "2026-12-28",
+  "source": "trending"
+ },
+ "harishdigital/lavague": {
+  "cat": "frameworks",
+  "kind": "Browser agent framework",
+  "what": "Lavague is an open-source framework for building web agents that navigate websites and complete tasks using natural language.",
+  "why": "It helps developers automate repetitive browser workflows like filling web forms and scraping portal data using simple instruction files. Reach for it when building custom AI browser automation routines.",
+  "level": "dev",
+  "start": "lavague init",
+  "caution": "The repository license metadata is marked as unasserted; confirm licensing terms before integrating into commercial products.",
+  "alts": [
+   "browser-use/browser-use",
+   "Skyvern-AI/skyvern",
+   "browserbase/stagehand"
+  ],
+  "packages": [],
+  "plain": "A set of tools for writing programs that open web browsers and click through websites automatically using written instructions.",
+  "tags": [
+   "automate",
+   "research",
+   "connect"
+  ],
+  "useFor": [
+   "Automate web form filling and data extraction",
+   "Run automated browser tests on web applications",
+   "Build AI agents that navigate legacy web portals"
+  ],
+  "steps": [
+   "Run `lavague init` to create a new agent configuration project.",
+   "Configure your model provider and edit the generated YAML task file with your web instructions.",
+   "Execute the task in headed browser mode to verify that the agent navigates correctly."
+  ],
+  "repo": "harishdigital/lavague",
+  "at": "2026-12-28",
+  "source": "trending"
  }
 }
