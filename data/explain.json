@@ -35932,5 +35932,109 @@
   "repo": "Nairgalih2000/langfuse",
   "at": "2026-12-29",
   "source": "trending"
+ },
+ "realMatthewhsu/folkbench-mcp": {
+  "cat": "evals",
+  "kind": "relay benchmark assistant",
+  "what": "An MCP server that lets coding agents query real-time benchmark ratings, latency, uptime, and pricing across third-party AI API relays.",
+  "why": "Helps developers find reliable and cheap API proxy services by allowing Claude Code, Cursor, or VS Code to compare provider performance and calculate token costs directly in chat.",
+  "level": "easy",
+  "start": "https://folkbench.com/mcp",
+  "caution": "Contains sponsored providers and affiliate referral links. Data is read-only and relies on external benchmark reports from Folkbench.",
+  "alts": [
+   "BerriAI/litellm",
+   "songquanpeng/one-api",
+   "Portkey-AI/gateway"
+  ],
+  "packages": [],
+  "plain": "An add-on for coding assistants that checks prices, speed, and uptime for third-party AI model providers.",
+  "tags": [
+   "save",
+   "monitor",
+   "connect"
+  ],
+  "useFor": [
+   "Compare AI API relay pricing across providers",
+   "Check uptime and latency before choosing an API gateway",
+   "Calculate estimated token costs for large prompt runs"
+  ],
+  "steps": [
+   "Add the remote MCP URL `https://folkbench.com/mcp` to your client settings",
+   "Ask your AI assistant to check relay uptime or token prices",
+   "Optionally sign up for a free Folkbench API key to enable advanced tools"
+  ],
+  "repo": "realMatthewhsu/folkbench-mcp",
+  "at": "2026-12-29",
+  "source": "trending"
+ },
+ "HHAKOBIAN/claudus": {
+  "cat": "harness",
+  "kind": "desktop GUI app",
+  "what": "An open-source desktop code editor and graphical interface for Anthropic's Claude Code coding assistant.",
+  "why": "It replaces working purely inside a command prompt with a full window where you can watch tasks, review file diffs, answer prompts, and run multiple agents side-by-side.",
+  "level": "easy",
+  "start": "Download the installer for macOS, Windows, or Linux from the GitHub releases page.",
+  "caution": "Requires Git and an existing Claude Code setup. Note that early versions are marked as 0.1, and the Windows installer is currently unsigned by default.",
+  "alts": [
+   "siteboon/claudecodeui",
+   "anthropics/claude-code",
+   "cline/cline"
+  ],
+  "packages": [],
+  "plain": "A visual desktop window for Claude Code so you can code without living in a terminal.",
+  "tags": [
+   "code",
+   "supercharge",
+   "apps"
+  ],
+  "useFor": [
+   "Inspect file changes and code diffs before committing",
+   "Monitor multiple Claude tasks and subagents at once",
+   "Run and test generated code with one-click buttons"
+  ],
+  "steps": [
+   "Install Git and Claude Code on your computer.",
+   "Download the Claudus app installer for your operating system from GitHub releases.",
+   "Open Claudus and follow the setup guide to sign in and open your project."
+  ],
+  "repo": "HHAKOBIAN/claudus",
+  "at": "2026-12-29",
+  "source": "trending"
+ },
+ "boraiks/illustrate": {
+  "cat": "harness",
+  "kind": "Agent visualization skill",
+  "what": "Generates interactive, rotatable 3D cutaway web pages that explain how mechanical devices and bodily organs function.",
+  "why": "Explaining physical systems and anatomy with plain text is difficult. Reach for this when using Claude Code, Codex, or Antigravity to automatically produce animated, interactive 3D visual explainers.",
+  "level": "setup",
+  "start": "npx skills add boraiks/illustrate",
+  "caution": "Requires Python 3 and Google Chrome or Edge; agents running in restricted sandboxes require permissions to access the network and browser scripts.",
+  "alts": [
+   "addyosmani/agent-skills",
+   "google/skills",
+   "anthropics/claude-code"
+  ],
+  "packages": [
+   "skills"
+  ],
+  "plain": "Tells your coding assistant to create rotatable 3D web diagrams showing how machines and body organs work.",
+  "tags": [
+   "supercharge",
+   "media",
+   "knowledge"
+  ],
+  "useFor": [
+   "Generate rotatable cutaway diagrams of machines like engines and pumps",
+   "Create interactive 3D explainers for anatomical organs like the heart",
+   "Add visual educational diagram skills to Claude Code and Codex"
+  ],
+  "steps": [
+   "Install the skill into your agent by running `npx skills add boraiks/illustrate` or cloning the repository.",
+   "Ensure Python 3 and either Google Chrome or Microsoft Edge are installed on your machine.",
+   "Ask your agent `illustrate a water pump` or `/illustrate [topic]` to create the visual web page."
+  ],
+  "repo": "boraiks/illustrate",
+  "at": "2026-12-29",
+  "source": "trending"
  }
 }

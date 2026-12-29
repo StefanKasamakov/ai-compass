@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T13:01:21.505Z",
+ "updated": "2026-12-29T20:05:06.372Z",
  "items": [
   {
-   "repo": "andrew-babo/gflow4ai",
-   "stars": 1379,
-   "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-   "created": "2026-12-29T09:47:29Z",
+   "repo": "realMatthewhsu/folkbench-mcp",
+   "stars": 767,
+   "desc": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
+   "created": "2026-12-22T10:16:06Z",
    "topics": [
-    "ai-agents",
-    "chatgpt",
-    "claude",
-    "cursor"
+    "agent-skills",
+    "ai-api",
+    "api-pricing",
+    "api-relay"
    ],
    "lang": "TypeScript",
    "sources": [
@@ -18,32 +18,33 @@
    ]
   },
   {
-   "repo": "facebookresearch/stem-fission",
-   "stars": 332,
-   "desc": "Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments.",
-   "created": "2026-12-23T20:03:51Z",
-   "topics": [],
-   "lang": "Python",
-   "sources": [
-    "Show HN"
+   "repo": "HHAKOBIAN/claudus",
+   "stars": 308,
+   "desc": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
+   "created": "2026-12-28T13:41:45Z",
+   "topics": [
+    "ai-agents",
+    "ai-coding",
+    "anthropic",
+    "claude"
    ],
-   "hn": {
-    "points": 131,
-    "url": "https://news.ycombinator.com/item?id=51094636"
-   }
+   "lang": "TypeScript",
+   "sources": [
+    "new on GitHub"
+   ]
   },
   {
-   "repo": "Nairgalih2000/langfuse",
-   "stars": 505,
-   "desc": "Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deployments plus a Windows SDK.",
-   "created": "2026-12-22T23:44:21Z",
+   "repo": "boraiks/illustrate",
+   "stars": 268,
+   "desc": "Name a thing, get an interactive cutaway of how it works. An agent skill.",
+   "created": "2026-12-23T07:22:47Z",
    "topics": [
-    "evaluation",
-    "fastapi",
-    "langchain",
-    "langfuse"
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-skills"
    ],
-   "lang": "Rust",
+   "lang": "Python",
    "sources": [
     "new on GitHub"
    ]
