@@ -35833,5 +35833,104 @@
   "repo": "georgwinter89-cloud/wave-factory",
   "at": "2026-12-29",
   "source": "trending"
+ },
+ "andrew-babo/gflow4ai": {
+  "cat": "media",
+  "kind": "Windows creative studio",
+  "what": "GFlow4AI is a Windows app that automates Google Flow accounts to generate images and videos, exposing an MCP and REST interface for AI agents.",
+  "why": "It lets Claude, ChatGPT, or Cursor generate and download media via Google Flow without manually juggling browser tabs or prompt submissions.",
+  "level": "setup",
+  "start": "Download and run the installer from the release page on Windows 10 or 11.",
+  "caution": "Drives signed-in consumer Google accounts via browser automation, which may violate Google's terms and risk account suspension.",
+  "alts": [
+   "Comfy-Org/ComfyUI",
+   "AUTOMATIC1111/stable-diffusion-webui",
+   "lllyasviel/Fooocus"
+  ],
+  "packages": [],
+  "plain": "A Windows tool that lets your AI assistant control Google Flow to make images and videos automatically.",
+  "tags": [
+   "media",
+   "automate",
+   "connect"
+  ],
+  "useFor": [
+   "Generate AI videos using Google Flow via chat assistants",
+   "Batch-queue image prompts across multiple Google profiles",
+   "Connect Claude or Cursor to video generation tools via MCP"
+  ],
+  "steps": [
+   "Download and run the Windows installer from the project download page.",
+   "Open Profiles to add an account profile and click Sign in to Google.",
+   "Go to Settings to enable the API, create a key, and connect your assistant via MCP."
+  ],
+  "repo": "andrew-babo/gflow4ai",
+  "at": "2026-12-29",
+  "source": "trending"
+ },
+ "facebookresearch/stem-fission": {
+  "cat": "media",
+  "kind": "audio stem splitter",
+  "what": "Stem Fission is an open-source audio source separation model that splits songs into vocals, bass, drums, and other instruments.",
+  "why": "It isolates individual instrument tracks or vocals from mixed audio files with high fidelity, or removes reverb from vocals. Reach for it when you need accurate audio stems for remixing, sampling, or audio post-production.",
+  "level": "setup",
+  "start": "uv tool install --python 3.12 git+https://github.com/facebookresearch/stem-fission",
+  "caution": "Requires Python 3.11+, several gigabytes of disk space for weights, and strongly recommends a graphics card with 4 GB to 7 GB of video memory.",
+  "alts": [
+   "coqui-ai/TTS",
+   "openai/whisper",
+   "SYSTRAN/faster-whisper"
+  ],
+  "packages": [],
+  "plain": "An AI tool that takes any song and splits it into separate tracks for singing, drums, and instruments.",
+  "tags": [
+   "media",
+   "private"
+  ],
+  "useFor": [
+   "Split songs into vocal, drum, bass, and instrumental tracks",
+   "Remove echo and reverb from isolated vocal recordings",
+   "Extract specific instrument stems programmatically inside Python audio scripts"
+  ],
+  "steps": [
+   "Install the tool using `uv tool install --python 3.12 git+https://github.com/facebookresearch/stem-fission`",
+   "Run `stem-fission song.wav` to download weights and generate isolated WAV files in a separated folder",
+   "Optionally pass `--model v1-Small` for faster processing or consumer hardware with lower memory"
+  ],
+  "repo": "facebookresearch/stem-fission",
+  "at": "2026-12-29",
+  "source": "trending"
+ },
+ "Nairgalih2000/langfuse": {
+  "cat": "evals",
+  "kind": "Observability reference guide",
+  "what": "An unofficial reference page and write-up detailing debugging workflows and tracing tips for the Langfuse AI observability platform.",
+  "why": "Explains how engineers trace prompts, inspect model responses, and debug errors when an AI gives bad answers. Reach for it to understand Langfuse workflows, but use the official Langfuse repository for installation.",
+  "level": "easy",
+  "start": "",
+  "caution": "This is an unofficial third-party guide not affiliated with Langfuse; refer to the official langfuse/langfuse project and avoid downloading files from unofficial links.",
+  "alts": [
+   "langfuse/langfuse",
+   "Arize-ai/phoenix",
+   "comet-ml/opik"
+  ],
+  "packages": [],
+  "plain": "A guide sharing tips on how to inspect prompts and troubleshoot errors in AI apps using Langfuse.",
+  "tags": [
+   "monitor",
+   "apps"
+  ],
+  "useFor": [
+   "Learn tracing workflows to troubleshoot bad AI answers",
+   "Understand best practices for tagging session and user metadata",
+   "Review prompt versioning and scoring approaches"
+  ],
+  "steps": [
+   "Read through the guide to understand trace sampling and span inspection",
+   "Visit the official Langfuse project at langfuse/langfuse for real setup instructions"
+  ],
+  "repo": "Nairgalih2000/langfuse",
+  "at": "2026-12-29",
+  "source": "trending"
  }
 }
