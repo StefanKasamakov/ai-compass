@@ -1,90 +1,31 @@
 {
- "updated": "2026-12-28T22:37:10.025Z",
+ "updated": "2026-12-29T07:18:47.573Z",
  "items": [
   {
-   "repo": "thisnick/agent-wechat",
-   "stars": 3432,
-   "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-   "created": "2026-02-01T10:54:54Z",
-   "topics": [],
-   "lang": "Rust",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "fournarin/claymation",
-   "stars": 789,
-   "desc": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
-   "created": "2026-12-11T07:48:09Z",
+   "repo": "Intelfy-Co/virality-skills",
+   "stars": 754,
+   "desc": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+   "created": "2026-12-11T05:19:36Z",
    "topics": [
     "agent-skills",
     "claude-code",
-    "claude-skills",
-    "claymation"
+    "gemini",
+    "roblox"
    ],
-   "lang": "JavaScript",
+   "lang": "Python",
    "sources": [
     "new on GitHub"
    ]
   },
   {
-   "repo": "kofingo6701/trulens",
-   "stars": 481,
-   "desc": "Trulens is an LLM observability and evaluation library for Python applications. Supports tracing LLM calls, feedback function scoring and dashboard monitoring across local and Windows environments.",
-   "created": "2026-12-22T23:35:55Z",
+   "repo": "OldDat4Bird05/langsmith",
+   "stars": 493,
+   "desc": "Traces LLM calls and evaluates agent runs with datasets and feedback collection in Langsmith.",
+   "created": "2026-12-22T23:25:04Z",
    "topics": [
-    "agentops",
-    "evals",
-    "gemini-api",
-    "gemini-pro"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "eko-reddy/vectara",
-   "stars": 479,
-   "desc": "For developers building RAG applications, Vectara is the API platform that indexes documents and returns grounded answers with citations.",
-   "created": "2026-12-22T23:42:23Z",
-   "topics": [
-    "agents",
-    "algolia",
-    "apachesolr",
-    "built-with-fern"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "crngo/mcp-cli",
-   "stars": 479,
-   "desc": "Mcp Cli provides a command-line client for interacting with Model Context Protocol servers on Windows, featuring a built-in server inspector and JSON config editing.",
-   "created": "2026-12-22T22:18:41Z",
-   "topics": [
-    "agent-skills",
-    "claude-desktop",
-    "cli",
-    "codex"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "daniel-ngo82/qdrant",
-   "stars": 478,
-   "desc": "Stores, indexes and searches high-dimensional vectors with filtering and payload support in Qdrant.",
-   "created": "2026-12-22T23:43:26Z",
-   "topics": [
-    "embeddings",
+    "documentation",
     "fastapi",
-    "image-search",
+    "groq",
     "langchain"
    ],
    "lang": "Rust",
@@ -93,17 +34,17 @@
    ]
   },
   {
-   "repo": "gouzikit/loop",
-   "stars": 97,
-   "desc": "Loop (回环): Multi-account AI coding orchestrator, quota rotation & cross-device control console for Claude Code, Codex & Antigravity.",
-   "created": "2026-12-20T06:41:26Z",
+   "repo": "georgwinter89-cloud/wave-factory",
+   "stars": 123,
+   "desc": "Claude Code plugin that builds Rust projects with waves of parallel agents that check each other. With a live view in the browser. You decide what is merged.",
+   "created": "2026-12-22T17:55:09Z",
    "topics": [
-    "ai-coding",
-    "antigravity",
-    "automation",
-    "claude-code"
+    "agent-orchestration",
+    "agentic-coding",
+    "ai-agents",
+    "ai-coding"
    ],
-   "lang": "JavaScript",
+   "lang": "Rust",
    "sources": [
     "new on GitHub"
    ]

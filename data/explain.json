@@ -35740,5 +35740,98 @@
   "repo": "gouzikit/loop",
   "at": "2026-12-28",
   "source": "trending"
+ },
+ "Intelfy-Co/virality-skills": {
+  "cat": "harness",
+  "kind": "Roblox development skills",
+  "what": "Adds Roblox game development tools, effect searches, animations, and thumbnail generators to coding assistants.",
+  "why": "Helps Roblox creators find visual effects, animations, and UI inspiration without leaving their coding environment.",
+  "level": "setup",
+  "start": "/plugin marketplace add Intelfy-Co/virality-skills",
+  "caution": "Some features send video recordings and metadata to third-party services for processing according to NAAG Studio's privacy policy.",
+  "alts": [],
+  "packages": [],
+  "plain": "Adds Roblox game building skills like finding effects and animations directly into your assistant.",
+  "tags": [
+   "code",
+   "supercharge",
+   "media"
+  ],
+  "useFor": [
+   "Generate Roblox game thumbnails and icons",
+   "Search and download visual effects for Roblox",
+   "Find and integrate R6 and R15 character animations"
+  ],
+  "steps": [
+   "Add the marketplace plugin using your coding assistant command",
+   "Install the virality skills package",
+   "Use slash commands like roblox-thumbnails or intelfy-vfx to start using the tools"
+  ],
+  "repo": "Intelfy-Co/virality-skills",
+  "at": "2026-12-29",
+  "source": "trending"
+ },
+ "OldDat4Bird05/langsmith": {
+  "cat": "evals",
+  "kind": "Trace and Evaluate",
+  "what": "Traces calls to AI models and evaluates agent runs with datasets and feedback collection.",
+  "why": "Helps you debug why an AI pipeline failed by letting you inspect step-by-step traces and test changes against datasets. Reach for it when you need to monitor and improve multi-step AI apps.",
+  "level": "easy",
+  "start": "",
+  "caution": "This repository provides a reference page rather than the official Langsmith platform or software package.",
+  "alts": [
+   "Arize-ai/phoenix",
+   "comet-ml/opik",
+   "langfuse/langfuse"
+  ],
+  "packages": [],
+  "plain": "A tool that records every step an artificial intelligence takes so you can find out why it made a mistake.",
+  "tags": [
+   "monitor"
+  ],
+  "useFor": [
+   "Debug failed AI steps",
+   "Compare experiment outputs",
+   "Collect user feedback"
+  ],
+  "steps": [
+   "Visit the reference page link provided in the project details to read about workflows and setup."
+  ],
+  "repo": "OldDat4Bird05/langsmith",
+  "at": "2026-12-29",
+  "source": "trending"
+ },
+ "georgwinter89-cloud/wave-factory": {
+  "cat": "harness",
+  "kind": "Claude Code plugin",
+  "what": "Builds Rust projects using parallel AI agents that check each other's work.",
+  "why": "When you want to build larger features in Rust by letting multiple coding agents work concurrently while you stay in control of what gets merged. Reach for this when tackling major updates that benefit from a parallel team.",
+  "level": "setup",
+  "start": "/plugin marketplace add georgwinter89-cloud/wave-factory",
+  "caution": "This plugin spawns many simultaneous coding agent sessions, which can rapidly exhaust your subscription limits or API credits. Reusing consumer subscription logins as an API or pooling free tiers may break the provider's terms and risk the account. Requires Linux.",
+  "alts": [
+   "anthropics/claude-code",
+   "gsd-build/get-shit-done",
+   "smtg-ai/claude-squad"
+  ],
+  "packages": [],
+  "plain": "A tool that splits large coding tasks across multiple artificial intelligence assistants working at the same time.",
+  "tags": [
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Build large Rust project updates in parallel",
+   "Review and test code changes automatically",
+   "Manage multi-agent coding tasks safely"
+  ],
+  "steps": [
+   "Open your project in the coding tool and add the marketplace plugin.",
+   "Install the wave-factory plugin package.",
+   "Reload your plugins and run the setup command."
+  ],
+  "repo": "georgwinter89-cloud/wave-factory",
+  "at": "2026-12-29",
+  "source": "trending"
  }
 }
