@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-29T20:05:06.372Z",
+ "updated": "2026-12-30T06:43:24.247Z",
  "items": [
+  {
+   "source": "Simon Willison",
+   "title": "Jarvis",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "date": "2026-12-30T01:28:11.000Z",
+   "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "",
+   "viaBrowser": true
+  },
+  {
+   "source": "Hacker News",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "date": "2026-12-29T15:18:47Z",
+   "discuss": "https://news.ycombinator.com/item?id=51104907",
+   "summary": "202 points, 27 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://s.microlink.io/?c=1&o1=ro&url=https%3A%2F%2Fshare.redd.it%2Fpreview%2Fpost%2F1ywd1n6",
+   "viaBrowser": true
+  },
+  {
+   "source": "Google",
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "date": "2026-12-29T15:00:00.000Z",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.width-1300.png"
+  },
   {
    "source": "Hacker News",
    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
@@ -14,6 +50,19 @@
    "big": false,
    "ai": true,
    "image": "https://kantiai.com/og-image.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "date": "2026-12-29T14:26:54Z",
+   "discuss": "https://news.ycombinator.com/item?id=51104148",
+   "summary": "933 points, 413 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "",
+   "viaBrowser": true
   },
   {
    "source": "Hacker News",
@@ -53,6 +102,18 @@
    "big": false,
    "ai": false,
    "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Stem Fission, a new music source separation model",
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "date": "2026-12-28T21:28:47Z",
+   "discuss": "https://news.ycombinator.com/item?id=51094636",
+   "summary": "155 points, 46 comments",
+   "tags": [],
+   "big": false,
+   "ai": false,
+   "image": "https://opengraph.githubassets.com/a2f889bbf15cee4dc11a3dbe3c45913636964d39c1238c28130423c52620fa7a/facebookresearch/stem-fission"
   },
   {
    "source": "Hacker News",
@@ -2170,78 +2231,6 @@
    "ai": true,
    "audience": "dev",
    "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
-   "date": "2026-12-16",
-   "title": "How the Claude Code team uses Artifacts",
-   "summary": "Anthropic shared workflow details on how the Claude Code development team uses Artifacts during programming tasks.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
-   "date": "2026-12-16",
-   "title": "Let users sign up and connect to your plugin with their Claude account",
-   "summary": "Developers can now enable users to log into third-party plugins directly using their Claude account credentials.",
-   "tags": [
-    "product",
-    "skills"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/connect-plugins-with-claude-account/opengraph-image/og"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
-   "date": "2026-12-16",
-   "title": "Advancing Claude for Microsoft 365",
-   "summary": "Anthropic made Claude for Outlook generally available for all paid plans alongside Office integrations.",
-   "tags": [
-    "product",
-    "agents"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise/opengraph-image/og"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-   "date": "2026-12-15T23:54:07.000Z",
-   "summary": "A guide demonstrating how to give AI agents safe, isolated code execution environments using Fly Sprites.",
-   "tags": [
-    "agents",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg"
-  },
-  {
-   "source": "Simon Willison",
-   "title": "datasette-agent-sandbox-sprites 0.1a0",
-   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-   "date": "2026-12-15T22:58:14.000Z",
-   "summary": "A new plugin that lets Datasette AI agents execute generated code inside Fly Sprites isolated containers.",
-   "tags": [
-    "agents",
-    "coding"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "",
-   "viaBrowser": true
   }
  ]
 }
