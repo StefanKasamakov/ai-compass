@@ -36036,5 +36036,179 @@
   "repo": "boraiks/illustrate",
   "at": "2026-12-29",
   "source": "trending"
+ },
+ "anhao/ai-pose-gallery-zh": {
+  "cat": "media",
+  "kind": "character reference studio",
+  "what": "A bilingual AI character reference workbench and ComfyUI plugin featuring thousands of poses, depth maps, costumes, and character sheets.",
+  "why": "Helps digital artists and AI creators maintain character consistency and precise poses without manually hunting for reference images or assembling multi-part prompts.",
+  "level": "easy",
+  "start": "Visit https://ai-pose-gallery.anhao.app/",
+  "caution": "The full local library requires downloading over 14,000 images, and some pose and costume references contain adult themes (NSFW) hidden behind a safe mode toggle.",
+  "alts": [
+   "Comfy-Org/ComfyUI",
+   "AUTOMATIC1111/stable-diffusion-webui",
+   "invoke-ai/InvokeAI"
+  ],
+  "packages": [],
+  "plain": "A web gallery and image tool that helps you mix poses, faces, and outfits to generate consistent characters.",
+  "tags": [
+   "media",
+   "supercharge"
+  ],
+  "useFor": [
+   "Browse character sheets, poses, and clothing references",
+   "Combine portraits, costumes, and poses into AI image prompts",
+   "Connect reference libraries directly into ComfyUI workflows"
+  ],
+  "steps": [
+   "Open the web studio at `https://ai-pose-gallery.anhao.app/` or clone into your ComfyUI custom nodes folder.",
+   "Choose a character sheet or combine an individual portrait, outfit, and pose from the gallery.",
+   "Export reference images or connect your preferred image generation model to render."
+  ],
+  "repo": "anhao/ai-pose-gallery-zh",
+  "at": "2026-12-30",
+  "source": "trending"
+ },
+ "DeadInternetStudios/wet-pixels": {
+  "cat": "media",
+  "kind": "Pixel art game toolkit",
+  "what": "An AI agent skill and Python toolkit that creates and inspects 2D pixel art sprites with dynamic 3D lighting, normal maps, and weather effects.",
+  "why": "Solves common 2D game art headaches like flat lighting, inconsistent palettes, jittery animations, and sliding feet by turning flat pixel drawings into smart objects that react to lighting.",
+  "level": "setup",
+  "start": "python -m pip install .",
+  "caution": "The real-time lighting viewer relies on Godot (specifically tested with Godot 4), and the project is currently in alpha status.",
+  "alts": [
+   "DeadInternetStudios/unslop-godot",
+   "HKUDS/Game-Anything",
+   "Comfy-Org/ComfyUI"
+  ],
+  "packages": [
+   "pillow"
+  ],
+  "plain": "Turns 2D pixel art into game characters that react realistically to moving lights, shadows, and weather.",
+  "tags": [
+   "media",
+   "supercharge",
+   "code"
+  ],
+  "useFor": [
+   "Export layered pixel art sprite sheets with frame data JSON",
+   "Add dynamic 3D lighting and weather effects to Godot 2D scenes",
+   "Trace and fix stray pixels across animations using AI coding tools"
+  ],
+  "steps": [
+   "Create and activate a Python virtual environment",
+   "Install the local package using `python -m pip install .`",
+   "Run `pixel doctor` to verify your environment setup",
+   "Use `/pixel` in Claude Code or `$pixel` in Codex to generate art"
+  ],
+  "repo": "DeadInternetStudios/wet-pixels",
+  "at": "2026-12-30",
+  "source": "trending"
+ },
+ "ZackO2o/NaiZi": {
+  "cat": "local",
+  "kind": "Distributed inference engine",
+  "what": "A pure Rust and CUDA distributed inference engine designed to run DeepSeek models at native precision on NVIDIA DGX Spark Blackwell clusters.",
+  "why": "Standard serving setups often rely on heavy Python runtimes or lossy compression that degrades accuracy on large prompts. NaiZi enables organizations with high-end multi-node Blackwell hardware to serve unmodified model weights with zero precision loss.",
+  "level": "dev",
+  "start": "",
+  "caution": "Requires specialized enterprise hardware (NVIDIA DGX Spark GB10 clusters with ConnectX-7 networking) and uses a non-commercial license (MITNC-1.0).",
+  "alts": [
+   "vllm-project/vllm",
+   "sgl-project/sglang",
+   "ggml-org/llama.cpp"
+  ],
+  "packages": [],
+  "plain": "A fast program that runs massive AI models directly across connected graphics computers without slowing down.",
+  "tags": [
+   "private",
+   "save",
+   "code"
+  ],
+  "useFor": [
+   "Serve DeepSeek models across multi-node NVIDIA DGX Spark clusters",
+   "Process massive million-token document contexts without losing accuracy",
+   "Handle multi-user coding and vision requests with low latency"
+  ],
+  "steps": [
+   "Prepare a cluster of NVIDIA DGX Spark nodes connected over high-speed RoCEv2 networking",
+   "Download official unmodified DeepSeek model weights in safetensors format",
+   "Compile and run the native Rust and CUDA inference server across the cluster"
+  ],
+  "repo": "ZackO2o/NaiZi",
+  "at": "2026-12-30",
+  "source": "trending"
+ },
+ "AmaLS367/AmaFloat": {
+  "cat": "local",
+  "kind": "Lossless model compression engine",
+  "what": "AmaFloat compresses AI models to two-thirds their original size without losing precision, allowing them to run faster and use less memory on your hardware.",
+  "why": "Standard AI models often exceed graphics card memory, forcing slow computer processing or quality loss from quantization. Use AmaFloat to squeeze full-quality models onto smaller GPUs with zero loss in output accuracy.",
+  "level": "easy",
+  "start": "pip install amafloat",
+  "caution": "",
+  "alts": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm"
+  ],
+  "packages": [
+   "amafloat"
+  ],
+  "plain": "It shrinks smart AI models so they take up less memory on your graphics card without losing quality.",
+  "tags": [
+   "private",
+   "save",
+   "supercharge"
+  ],
+  "useFor": [
+   "Run large AI models locally on graphics cards with limited memory",
+   "Serve an OpenAI-compatible API host using compressed models",
+   "Speed up model output generation speed without lowering quality"
+  ],
+  "steps": [
+   "Install the package using `pip install amafloat` in your terminal.",
+   "Run a model directly from the command line using the run command.",
+   "Start a local server to connect compatible apps to your compressed model."
+  ],
+  "repo": "AmaLS367/AmaFloat",
+  "at": "2026-12-30",
+  "source": "trending"
+ },
+ "Misakago/dji-vibe-mic": {
+  "cat": "harness",
+  "kind": "Voice remote trigger",
+  "what": "Turns a DJI wireless microphone into a physical remote control for voice dictation and editing across Mac apps.",
+  "why": "Pressing keyboard shortcuts while talking to AI tools can interrupt your focus. Reach for this tool when you want to trigger dictation, send prompts, or undo text edits using the button on your DJI Mic.",
+  "level": "setup",
+  "start": "brew install --cask misakago/tap/dji-vibe-mic",
+  "caution": "Requires macOS accessibility and virtual audio driver permissions. Full app support is currently macOS-only.",
+  "alts": [
+   "cjpais/Handy",
+   "openai/codex"
+  ],
+  "packages": [],
+  "plain": "Uses a wireless microphone button to start voice dictation, send messages, or undo edits on a Mac.",
+  "tags": [
+   "supercharge",
+   "code",
+   "automate"
+  ],
+  "useFor": [
+   "Trigger voice dictation in coding tools with a single mic press",
+   "Send prompts or undo text edits without typing on a keyboard",
+   "Route wireless microphone audio through a virtual input on Mac"
+  ],
+  "steps": [
+   "Install the app using `brew install --cask misakago/tap/dji-vibe-mic`",
+   "Grant accessibility and audio permissions when prompted by macOS",
+   "Connect your DJI mic via Bluetooth or USB and calibrate button timing in Practice mode",
+   "Select dji-vibe-mic as the microphone input inside your dictation or ChatGPT desktop app"
+  ],
+  "repo": "Misakago/dji-vibe-mic",
+  "at": "2026-12-30",
+  "source": "trending"
  }
 }
