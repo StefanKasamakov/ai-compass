@@ -36210,5 +36210,39 @@
   "repo": "Misakago/dji-vibe-mic",
   "at": "2026-12-30",
   "source": "trending"
+ },
+ "ashlrai/spool": {
+  "cat": "harness",
+  "kind": "AI agent orchestrator",
+  "what": "An open-source software factory that orchestrates multiple AI coding agents, models, and accounts to complete verified engineering tasks.",
+  "why": "Using multiple AI coding tools often leads to disorganized workflows and exhausted rate limits. Spool routes tasks to available models and verifies fixes with automated tests before accepting changes.",
+  "level": "setup",
+  "start": "curl -fsSL https://spoolsf.com/install.sh | sh",
+  "caution": "Pooling or sharing consumer subscription logins across accounts may violate provider terms of service and risk account suspension.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "ruvnet/ruflo"
+  ],
+  "packages": [],
+  "plain": "A tool that manages multiple AI coding helpers on your computer and sends work to whichever one is available.",
+  "tags": [
+   "code",
+   "automate",
+   "supercharge"
+  ],
+  "useFor": [
+   "Orchestrate multiple AI coding agents across local and cloud computers",
+   "Route coding tasks based on test pass rates and agent rate limits",
+   "Verify AI code fixes using automated test checks before landing changes"
+  ],
+  "steps": [
+   "Install Spool using `curl -fsSL https://spoolsf.com/install.sh | sh` in your terminal.",
+   "Run an offline demo without external accounts using `spool up spool-demo`.",
+   "Check account, model, and agent statuses by running `spool map`."
+  ],
+  "repo": "ashlrai/spool",
+  "at": "2026-12-31",
+  "source": "trending"
  }
 }
