@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:42:09.635Z",
+ "updated": "2026-12-31T19:56:47.297Z",
  "items": [
   {
    "source": "Latent Space",
@@ -26,6 +26,20 @@
    "ai": false,
    "image": "",
    "viaBrowser": true
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "date": "2026-12-30T00:00:00.000Z",
+   "summary": "Hugging Face released Agentic Resource Discovery 1.0 and Banyan, standardizing how AI agents search and access open datasets. This makes it easier to connect autonomous agents with external open-web knowledge.",
+   "tags": [
+    "agents",
+    "skills"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif"
   },
   {
    "source": "Hacker News",
@@ -2192,6 +2206,20 @@
    "image": "https://latent.space/og/card/post/ainews-template-substack-style-bd107cc9b44bc123/5bad35fa05860a34526bfdc067eef2c8d4c512513bba81283835bc69c04a77bc.png"
   },
   {
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "date": "2026-12-16T00:00:00.000Z",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "summary": "Anthropic and Arm expanded the Model Hardware Standard, creating unified interfaces for AI agents to control physical and embedded devices. This simplifies connecting agents to local hardware systems.",
+   "tags": [
+    "agents",
+    "skills"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg"
+  },
+  {
    "source": "Hugging Face",
    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
    "url": "https://huggingface.co/blog/tokenizers-v1-release",
@@ -2204,31 +2232,6 @@
    "ai": true,
    "audience": "dev",
    "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif"
-  },
-  {
-   "source": "OpenAI",
-   "title": "How Brex is testing Daybreak to speed up security reviews",
-   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "date": "2026-12-16T00:00:00.000Z",
-   "summary": "Brex is using OpenAI's Daybreak tool to speed up application security reviews and help engineers prioritize alerts.",
-   "tags": [
-    "coding",
-    "product"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "source": "OpenAI",
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "date": "2026-12-16T00:00:00.000Z",
-   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "tags": [],
-   "big": false,
-   "ai": false,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill"
   }
  ]
 }

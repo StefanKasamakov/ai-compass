@@ -36385,5 +36385,40 @@
   "repo": "codesiddhant/3d-animator-lite",
   "at": "2026-12-31",
   "source": "trending"
+ },
+ "yassinsolim/caldera": {
+  "cat": "local",
+  "kind": "AMD GPU inference engine",
+  "what": "A single-binary inference engine and web chat server tailored to run large language models on AMD Radeon GPUs using ROCm and HIP.",
+  "why": "Standard local AI runners often focus on NVIDIA graphics cards. Reach for this to run modern models like Qwen at high speeds on AMD Radeon hardware without huge system memory requirements.",
+  "level": "setup",
+  "start": "./scripts/install.sh",
+  "caution": "Requires compiling from source with CMake and ROCm or HIP drivers installed. RDNA 2 cards and Windows setups may require specific environment tweaks to avoid GPU stalls.",
+  "alts": [
+   "jesdga95/basalt",
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm"
+  ],
+  "packages": [],
+  "plain": "Run modern open AI models on AMD Radeon graphics cards with low system memory use.",
+  "tags": [
+   "private",
+   "save",
+   "apps"
+  ],
+  "useFor": [
+   "Run large models locally on AMD Radeon cards",
+   "Host a local OpenAI-compatible chat server",
+   "Use built-in browser chat on an AMD PC"
+  ],
+  "steps": [
+   "Clone the repository with `git clone https://github.com/yassinsolim/caldera.git` and enter the directory.",
+   "Run `./scripts/install.sh` or compile with CMake and Ninja matching your AMD GPU architecture.",
+   "Start the server with `./build/bin/basalt serve <model-file> --port 8080`.",
+   "Open `http://127.0.0.1:8080` in your web browser to start chatting."
+  ],
+  "repo": "yassinsolim/caldera",
+  "at": "2026-12-31",
+  "source": "trending"
  }
 }

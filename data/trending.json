@@ -1,70 +1,18 @@
 {
- "updated": "2026-12-31T12:42:09.635Z",
+ "updated": "2026-12-31T19:56:47.297Z",
  "items": [
   {
-   "repo": "bytedance/deer-flow",
-   "stars": 88027,
-   "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-   "created": "2025-05-07T02:50:19Z",
+   "repo": "yassinsolim/caldera",
+   "stars": 215,
+   "desc": "High-performance local LLM inference engine for AMD Radeon (RDNA 2 / RDNA 3 / RDNA 3.5 / RDNA 4) via native HIP/ROCm, ported from Basalt",
+   "created": "2026-12-14T14:05:07Z",
    "topics": [
-    "agent",
-    "agentic",
-    "agentic-framework",
-    "agentic-workflow"
+    "amd",
+    "hip",
+    "llm-inference",
+    "local-llm"
    ],
-   "lang": "Python",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "OpenBMB/MiniCPM-o",
-   "stars": 27865,
-   "desc": "See, listen, and speak while thinking and acting.",
-   "created": "2024-01-29T05:30:33Z",
-   "topics": [
-    "minicpm",
-    "minicpm-o",
-    "minicpm-v",
-    "multi-modal"
-   ],
-   "lang": "Python",
-   "sources": [
-    "GitHub Trending (daily)"
-   ]
-  },
-  {
-   "repo": "sunmodza/picgrep",
-   "stars": 109,
-   "desc": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
-   "created": "2026-12-29T18:36:56Z",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "claude-code",
-    "cli"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "Show HN"
-   ],
-   "hn": {
-    "points": 73,
-    "url": "https://news.ycombinator.com/item?id=51129845"
-   }
-  },
-  {
-   "repo": "codesiddhant/3d-animator-lite",
-   "stars": 222,
-   "desc": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clouds, rain, lightning, motion blur, seamless loops, 4K. Works with Codex and Antigravity. Live demo inside.",
-   "created": "2026-12-25T07:47:05Z",
-   "topics": [
-    "3d",
-    "3d-animation",
-    "agent-skills",
-    "ai-agents"
-   ],
-   "lang": "JavaScript",
+   "lang": "C++",
    "sources": [
     "new on GitHub"
    ]
