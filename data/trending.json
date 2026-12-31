@@ -1,18 +1,70 @@
 {
- "updated": "2026-12-31T06:40:32.838Z",
+ "updated": "2026-12-31T12:42:09.635Z",
  "items": [
   {
-   "repo": "ashlrai/spool",
-   "stars": 106,
-   "desc": "Open-source software factory. Unify Claude Code, Codex, Gemini, Grok, Devin, Copilot, subscriptions and local/cloud compute to ship verified engineering outcomes faster.",
-   "created": "2026-12-21T05:50:12Z",
+   "repo": "bytedance/deer-flow",
+   "stars": 88027,
+   "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "created": "2025-05-07T02:50:19Z",
    "topics": [
-    "agent-orchestration",
-    "agentic-ai",
-    "agentic-coding",
-    "ai-agents"
+    "agent",
+    "agentic",
+    "agentic-framework",
+    "agentic-workflow"
+   ],
+   "lang": "Python",
+   "sources": [
+    "GitHub Trending (daily)"
+   ]
+  },
+  {
+   "repo": "OpenBMB/MiniCPM-o",
+   "stars": 27865,
+   "desc": "See, listen, and speak while thinking and acting.",
+   "created": "2024-01-29T05:30:33Z",
+   "topics": [
+    "minicpm",
+    "minicpm-o",
+    "minicpm-v",
+    "multi-modal"
+   ],
+   "lang": "Python",
+   "sources": [
+    "GitHub Trending (daily)"
+   ]
+  },
+  {
+   "repo": "sunmodza/picgrep",
+   "stars": 109,
+   "desc": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+   "created": "2026-12-29T18:36:56Z",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "cli"
    ],
    "lang": "Rust",
+   "sources": [
+    "Show HN"
+   ],
+   "hn": {
+    "points": 73,
+    "url": "https://news.ycombinator.com/item?id=51129845"
+   }
+  },
+  {
+   "repo": "codesiddhant/3d-animator-lite",
+   "stars": 222,
+   "desc": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clouds, rain, lightning, motion blur, seamless loops, 4K. Works with Codex and Antigravity. Live demo inside.",
+   "created": "2026-12-25T07:47:05Z",
+   "topics": [
+    "3d",
+    "3d-animation",
+    "agent-skills",
+    "ai-agents"
+   ],
+   "lang": "JavaScript",
    "sources": [
     "new on GitHub"
    ]

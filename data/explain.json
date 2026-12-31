@@ -36244,5 +36244,146 @@
   "repo": "ashlrai/spool",
   "at": "2026-12-31",
   "source": "trending"
+ },
+ "bytedance/deer-flow": {
+  "cat": "coding",
+  "kind": "Autonomous agent platform",
+  "what": "An open-source autonomous agent system that runs in a sandbox to handle hours-long research, coding, and content-creation projects.",
+  "why": "Standard AI chatbots lose context or fail when given complicated, multi-step jobs. Reach for DeerFlow when you need an AI that can plan sub-tasks, execute code safely, search the web, and remember findings across long tasks.",
+  "level": "setup",
+  "start": "git clone https://github.com/bytedance/deer-flow.git",
+  "caution": "The README contains promotional links for BytePlus commercial agent plans, and running full sandboxes requires Docker and significant system resources.",
+  "alts": [
+   "OpenHands/OpenHands",
+   "openinterpreter/openinterpreter",
+   "Aider-AI/aider"
+  ],
+  "packages": [],
+  "plain": "An AI assistant that independently browses the web, writes code, and finishes complex tasks inside a safe digital workspace.",
+  "tags": [
+   "research",
+   "code",
+   "automate"
+  ],
+  "useFor": [
+   "Conduct deep web research and compile structured summary reports",
+   "Generate code, test it in an isolated sandbox, and fix bugs",
+   "Automate long workflows like slide creation and data pipeline tasks"
+  ],
+  "steps": [
+   "Clone the repository with `git clone https://github.com/bytedance/deer-flow.git` and enter the directory.",
+   "Run `make setup` to start the interactive configuration wizard and enter your model keys.",
+   "Run `make docker-init` followed by `make docker-start` to launch the services.",
+   "Open http://localhost:2026 in your web browser to access the workspace."
+  ],
+  "repo": "bytedance/deer-flow",
+  "at": "2026-12-31",
+  "source": "trending"
+ },
+ "OpenBMB/MiniCPM-o": {
+  "cat": "local",
+  "kind": "Omni-modal local model",
+  "what": "An open-source multimodal AI model family that can watch video, listen to audio, speak, and trigger tools in real time.",
+  "why": "It enables real-time, bidirectional voice and video interactions locally without reliance on proprietary cloud services. Reach for it when building interactive voice and vision applications that run on your own hardware.",
+  "level": "dev",
+  "start": "",
+  "caution": "Requires significant graphics memory or Apple Silicon unified memory to run locally at low latency.",
+  "alts": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm"
+  ],
+  "packages": [],
+  "plain": "A free AI model you can run on your computer to talk, listen, and look through a camera.",
+  "tags": [
+   "media",
+   "private",
+   "apps"
+  ],
+  "useFor": [
+   "Run a real-time voice and video assistant locally",
+   "Build interactive apps with live camera feeds",
+   "Process live audio and video with tool calling"
+  ],
+  "steps": [
+   "Download quantized model weights from Hugging Face or ModelScope",
+   "Set up an inference engine like llama.cpp-omni or vLLM",
+   "Connect the model to your application using Python or API endpoints"
+  ],
+  "repo": "OpenBMB/MiniCPM-o",
+  "at": "2026-12-31",
+  "source": "trending"
+ },
+ "sunmodza/picgrep": {
+  "cat": "tokens",
+  "kind": "image grep tool",
+  "what": "picgrep is a local command-line tool and agent skill that searches local image folders by objects, positions, OCR text, and CLIP embeddings.",
+  "why": "AI agents waste money and hit limits by opening dozens of raw pictures. picgrep runs detections locally first so agents only review matching images.",
+  "level": "setup",
+  "start": "curl -fsSL https://sunmodza.github.io/picgrep/install.sh | sh",
+  "caution": "",
+  "alts": [
+   "microsoft/LLMLingua",
+   "dzhng/jevgrep",
+   "rtk-ai/rtk"
+  ],
+  "packages": [
+   "picgrep-cli",
+   "skills"
+  ],
+  "plain": "Search your photos and screenshots locally by text, objects, and layout before sending them to an AI helper.",
+  "tags": [
+   "save",
+   "supercharge",
+   "automate"
+  ],
+  "useFor": [
+   "Filter screenshots locally by visible text before sending to an agent",
+   "Find images matching object counts, layout, or visual similarity",
+   "Generate a single contact sheet summary instead of opening dozens of pictures"
+  ],
+  "steps": [
+   "Run the install script to download the binary and initial models",
+   "Search your images locally using queries like `picgrep -r \"cat{2} on sofa -dog\" ./photos`",
+   "Add it as an agent skill with `npx skills add sunmodza/picgrep` or configure it as a local tool"
+  ],
+  "repo": "sunmodza/picgrep",
+  "at": "2026-12-31",
+  "source": "trending"
+ },
+ "codesiddhant/3d-animator-lite": {
+  "cat": "harness",
+  "kind": "coding agent animation skill",
+  "what": "A Claude Code skill that turns a one-sentence text description into a looping 3D animation rendered using Three.js and custom shaders instead of an AI video model.",
+  "why": "AI video generators cost credits for every mistake, whereas code-rendered 3D can be tweaked by changing specific lines without paying for regenerated video frames.",
+  "level": "setup",
+  "start": "Add the skill to your Claude Code configuration and prompt it to animate a scene.",
+  "caution": "The repository uses a custom non-standard license ('free to use, not for resale') and promotes a paid 'Pro' version with affiliate/commercial store links.",
+  "alts": [
+   "antirez/ds4",
+   "howseen-ai/claude-motion-design",
+   "charlie947/motion-graphics-skills"
+  ],
+  "packages": [],
+  "plain": "Turns a typed sentence into a short looping 3D video using browser graphics code instead of expensive video models.",
+  "tags": [
+   "media",
+   "supercharge",
+   "save"
+  ],
+  "useFor": [
+   "Generate short looping 3D animations from a single text prompt",
+   "Render atmospheric weather and water scenes without paying video credits",
+   "Direct camera motion and lighting deterministically through code"
+  ],
+  "steps": [
+   "Install the skill into your Claude Code skills directory.",
+   "Open Claude Code in your project workspace.",
+   "Prompt Claude Code with a scene description like 'A lighthouse in a storm at night'.",
+   "Let Claude Code generate the Three.js code and render the final animation loop."
+  ],
+  "repo": "codesiddhant/3d-animator-lite",
+  "at": "2026-12-31",
+  "source": "trending"
  }
 }
