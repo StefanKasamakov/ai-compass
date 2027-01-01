@@ -1,6 +1,35 @@
 {
- "updated": "2027-01-01T07:07:49.215Z",
+ "updated": "2027-01-01T19:58:00.593Z",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "date": "2027-01-01T07:21:10Z",
+   "discuss": "https://news.ycombinator.com/item?id=51143884",
+   "summary": "Reports revealed Codex Desktop transmits unredacted Git diffs to telemetry endpoints even when analytics are toggled off.",
+   "tags": [
+    "coding",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://opengraph.githubassets.com/67d2c76710c6f6160a282cd55db52997f488edb89b2abcc9e43e325be8b79c3c/openai/codex/issues/71902"
+  },
+  {
+   "source": "Latent Space",
+   "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+   "url": "https://latent.space/p/ainews-grok-5/",
+   "date": "2027-01-01T02:03:22.000Z",
+   "summary": "xAI launched Grok 5, a new frontier model reaching top positions on knowledge work and AI research benchmarks.",
+   "tags": [
+    "models"
+   ],
+   "big": false,
+   "ai": true,
+   "audience": "dev",
+   "image": "https://latent.space/og/card/post/ainews-grok-5/ea57a88135908474f4bcff972c14fd5c4bd18097638fd258511e5879a9f141bb.png"
+  },
   {
    "source": "Simon Willison",
    "title": "Grok 5 and River-1-Base",
@@ -13,6 +42,22 @@
    "big": false,
    "ai": true,
    "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp"
+  },
+  {
+   "source": "Hacker News",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "date": "2026-12-31T15:01:25Z",
+   "discuss": "https://news.ycombinator.com/item?id=51133672",
+   "summary": "Users reported that ChatGPT Desktop may upload local codebases despite having telemetry and training disabled, raising data privacy concerns.",
+   "tags": [
+    "coding",
+    "safety"
+   ],
+   "big": false,
+   "ai": true,
+   "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
+   "viaBrowser": true
   },
   {
    "source": "Latent Space",
@@ -2189,48 +2234,6 @@
    "big": false,
    "ai": true,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "date": "2026-12-16T16:00:35.000Z",
-   "summary": "Google DeepMind launched Gemini Titanium, a specialized frontier model designed for cybersecurity and threat defense.",
-   "tags": [
-    "models",
-    "safety"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
-  },
-  {
-   "source": "Latent Space",
-   "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-   "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-   "date": "2026-12-16T05:10:37.000Z",
-   "summary": "Coverage of GPT-6.3's vision reasoning capabilities, including reconstructing shredded documents from visual fragments in minutes.",
-   "tags": [
-    "models"
-   ],
-   "big": false,
-   "ai": true,
-   "audience": "dev",
-   "image": "https://latent.space/og/card/post/ainews-template-substack-style-bd107cc9b44bc123/5bad35fa05860a34526bfdc067eef2c8d4c512513bba81283835bc69c04a77bc.png"
-  },
-  {
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-   "date": "2026-12-16T00:00:00.000Z",
-   "title": "Advancing the Model Hardware Standard with Arm",
-   "summary": "Anthropic and Arm expanded the Model Hardware Standard, creating unified interfaces for AI agents to control physical and embedded devices. This simplifies connecting agents to local hardware systems.",
-   "tags": [
-    "agents",
-    "skills"
-   ],
-   "big": false,
-   "ai": true,
-   "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg"
   }
  ]
 }

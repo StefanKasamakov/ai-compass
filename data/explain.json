@@ -36755,5 +36755,75 @@
   "repo": "rattle-foundation/rattle",
   "at": "2027-01-01",
   "source": "trending"
+ },
+ "huggingface/speech-to-speech": {
+  "cat": "media",
+  "kind": "local voice agent",
+  "what": "A low-latency, self-hosted voice agent pipeline that speaks, listens, and runs entirely on your local machine.",
+  "why": "Lets you talk to an AI using your voice without paying for cloud subscriptions or sending your audio outside your computer.",
+  "level": "setup",
+  "start": "pip install speech-to-speech",
+  "caution": "Requires powerful hardware (around 16 GB unified memory on Apple Silicon or 24 GB graphics card memory on Linux) to run smoothly.",
+  "alts": [
+   "coqui-ai/TTS",
+   "resemble-ai/chatterbox",
+   "ollama/ollama"
+  ],
+  "packages": [
+   "speech-to-speech"
+  ],
+  "plain": "A fast voice assistant that runs on your own computer without using cloud services.",
+  "tags": [
+   "media",
+   "private",
+   "save"
+  ],
+  "useFor": [
+   "Have real-time voice conversations completely offline on your computer",
+   "Replace OpenAI Realtime services with local open-source voice models",
+   "Power speech and listening for robots, avatars, or custom voice apps"
+  ],
+  "steps": [
+   "Set up a Python virtual environment and activate it",
+   "Install the tool with `pip install speech-to-speech`",
+   "Start your local voice assistant by running `speech-to-speech local`"
+  ],
+  "repo": "huggingface/speech-to-speech",
+  "at": "2027-01-01",
+  "source": "trending"
+ },
+ "t8y2/motty": {
+  "cat": "coding",
+  "kind": "AI-assisted terminal client",
+  "what": "Motty is a native terminal and server management app combining SSH, SFTP file browsing, port forwarding, remote desktop, and an AI assistant in one interface.",
+  "why": "It removes the need to juggle separate tools for terminal commands, file transfers, and remote screens by uniting them alongside an AI assistant that can inspect session output.",
+  "level": "easy",
+  "start": "brew install --cask motty",
+  "caution": "The README includes a sponsored affiliate link offering registration credit for an AI model provider.",
+  "alts": [
+   "charmbracelet/crush",
+   "openinterpreter/openinterpreter",
+   "aaif-goose/goose"
+  ],
+  "packages": [],
+  "plain": "A desktop app for managing remote computers with file transfers, screen sharing, and an AI helper.",
+  "tags": [
+   "connect",
+   "code",
+   "automate"
+  ],
+  "useFor": [
+   "Manage remote servers via SSH, SFTP, and remote desktop",
+   "Consult an AI assistant directly alongside terminal output",
+   "Run a web-based server dashboard in a browser using Docker"
+  ],
+  "steps": [
+   "Install Motty via your platform package manager like `brew install --cask motty` or download a desktop installer",
+   "Configure your AI model provider under Settings > AI assistant",
+   "Add your server credentials to launch terminal sessions, transfer files, or inspect system metrics"
+  ],
+  "repo": "t8y2/motty",
+  "at": "2027-01-01",
+  "source": "trending"
  }
 }

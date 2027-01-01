@@ -1,168 +1,36 @@
 {
- "updated": "2027-01-01T07:07:49.215Z",
+ "updated": "2027-01-01T19:58:00.593Z",
  "items": [
   {
-   "repo": "hatchet-dev/hatchet",
-   "stars": 8846,
-   "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-   "created": "2023-12-15T17:50:29Z",
+   "repo": "huggingface/speech-to-speech",
+   "stars": 14653,
+   "desc": "Build voice agents with open-source models",
+   "created": "2024-08-07T15:32:09Z",
    "topics": [
-    "concurrency",
-    "dag",
-    "distributed",
-    "distributed-systems"
+    "ai",
+    "assistant",
+    "language-model",
+    "machine-learning"
    ],
-   "lang": "Go",
+   "lang": "Python",
    "sources": [
     "GitHub Trending (daily)"
    ]
   },
   {
-   "repo": "colombo-77/Trapman",
-   "stars": 1535,
-   "desc": "Endless honeypot maze for AI attack agents",
-   "created": "2026-12-28T20:59:58Z",
+   "repo": "t8y2/motty",
+   "stars": 6834,
+   "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "created": "2026-10-22T09:56:24Z",
    "topics": [
-    "ai-agents",
-    "ai-security",
-    "cyber-deception",
-    "cybersecurity"
+    "ai-assistant",
+    "docker",
+    "golang",
+    "homelab"
    ],
-   "lang": "JavaScript",
+   "lang": "Go",
    "sources": [
-    "Show HN"
-   ],
-   "hn": {
-    "points": 202,
-    "url": "https://news.ycombinator.com/item?id=51102137"
-   }
-  },
-  {
-   "repo": "AgentlyLabs/OpenFactory",
-   "stars": 1528,
-   "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-   "created": "2026-12-24T15:28:49Z",
-   "topics": [
-    "agents-md",
-    "claude-code",
-    "codex",
-    "coding-agents"
-   ],
-   "lang": "JavaScript",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "nassim-arifette/mobile-runner",
-   "stars": 1439,
-   "desc": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
-   "created": "2026-12-18T07:58:33Z",
-   "topics": [
-    "adb",
-    "ai-agents",
-    "android-emulator",
-    "appium"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "ramonw18/llama-stack",
-   "stars": 631,
-   "desc": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
-   "created": "2026-12-22T23:33:52Z",
-   "topics": [
-    "agent",
-    "alternative-to-llama-stack",
-    "beginner-llama-stack",
-    "guide-setup-llama-stack"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "Cli-red/autogen",
-   "stars": 626,
-   "desc": "Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow graphs, and automated code execution.",
-   "created": "2026-12-22T22:49:19Z",
-   "topics": [
-    "a2a",
-    "agents",
-    "autogen",
-    "autogen-alternative"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "pixeldev52/redis-vector",
-   "stars": 624,
-   "desc": "Indexes and queries vector embeddings alongside JSON and hash data directly in Redis Vector.",
-   "created": "2026-12-22T23:21:01Z",
-   "topics": [
-    "beginner-redis-vector",
-    "cache",
-    "embeddings",
-    "go"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "malhotrawesley/smolagents",
-   "stars": 623,
-   "desc": "Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.",
-   "created": "2026-12-22T23:27:20Z",
-   "topics": [
-    "12-factor-agents",
-    "autogen",
-    "course",
-    "crewai"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "openrattleorg/rattle",
-   "stars": 162,
-   "desc": "Open Rattle: the most actively maintained fork of Rattle, a Rust-like language for AI coding whose programs carry machine-checked proofs. Open to contributions from humans and AI agents. Not affiliated with Anthropic.",
-   "created": "2026-12-19T09:20:21Z",
-   "topics": [
-    "aarch64",
-    "ai-agents",
-    "ai-coding",
-    "compiler"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
-   ]
-  },
-  {
-   "repo": "rattle-foundation/rattle",
-   "stars": 156,
-   "desc": "The Rattle programming language (rattle-lang), continued by the Rattle Foundation: Rust-like, with a compiler and a proof assistant (AnTT) that check that your code keeps its promises. Formal verification, with downloads for Linux and Windows. Independent community project, not affiliated with Anthropic.",
-   "created": "2026-12-22T11:49:49Z",
-   "topics": [
-    "ai-coding",
-    "antt",
-    "compiler",
-    "dependent-types"
-   ],
-   "lang": "Rust",
-   "sources": [
-    "new on GitHub"
+    "GitHub Trending (daily)"
    ]
   }
  ]
