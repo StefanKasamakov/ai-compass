@@ -36420,5 +36420,340 @@
   "repo": "yassinsolim/caldera",
   "at": "2026-12-31",
   "source": "trending"
+ },
+ "hatchet-dev/hatchet": {
+  "cat": "frameworks",
+  "kind": "Distributed workflow engine",
+  "what": "An orchestration engine for running background tasks, cron jobs, and multi-step AI agent workflows reliably.",
+  "why": "Complex background jobs can fail or get lost when servers crash or hit third-party rate limits. Reach for Hatchet when you need persistent task queues, automatic retries, fair scheduling, and real-time task monitoring across Python, Go, or TypeScript applications.",
+  "level": "dev",
+  "start": "curl -fsSL https://install.hatchet.run/install.sh | bash",
+  "caution": "Requires Docker installed locally to run the orchestration server on your machine.",
+  "alts": [
+   "langchain-ai/langgraph",
+   "crewAIInc/crewAI",
+   "n8n-io/n8n"
+  ],
+  "packages": [
+   "@hatchet-dev/typescript-sdk"
+  ],
+  "plain": "A background system that helps apps run long tasks safely without breaking if a computer restarts.",
+  "tags": [
+   "automate",
+   "apps",
+   "code"
+  ],
+  "useFor": [
+   "Orchestrate background tasks and multi-step AI workflows",
+   "Handle task queues with retries and rate limits",
+   "Monitor execution state in a visual web dashboard"
+  ],
+  "steps": [
+   "Install the server runner using `curl -fsSL https://install.hatchet.run/install.sh | bash`",
+   "Verify the installation with `hatchet --version`",
+   "Launch the local server using `hatchet server start`"
+  ],
+  "repo": "hatchet-dev/hatchet",
+  "at": "2027-01-01",
+  "source": "trending"
+ },
+ "colombo-77/Trapman": {
+  "cat": "evals",
+  "kind": "AI agent honeypot tarpit",
+  "what": "Trapman creates an endless, simulated corporate network designed to confuse and waste the time of malicious AI attack agents.",
+  "why": "Automated security scanners and AI attack tools can waste significant resources trying to breach real systems. Reach for Trapman to deploy a realistic deceptive decoy that distracts attack agents, consumes their computational resources, and logs their activity.",
+  "level": "setup",
+  "start": "git clone https://github.com/colombo-77/trapman.git && cd trapman",
+  "caution": "Enabling full capture mode records raw incoming web headers, query parameters, and payload data to local disk, which requires appropriate log security.",
+  "alts": [
+   "ZeroDayEvil/ai-security-tool",
+   "langfuse/langfuse",
+   "promptfoo/promptfoo"
+  ],
+  "packages": [],
+  "plain": "It distracts automated computer hackers by trapping them inside a fake, endless company computer network.",
+  "tags": [
+   "monitor",
+   "automate"
+  ],
+  "useFor": [
+   "Trap malicious AI attack agents in a decoy network maze",
+   "Log agent request paths and recognized hacker techniques",
+   "Simulate large corporate IT environments without real backend servers"
+  ],
+  "steps": [
+   "Clone the repository and enter the directory with `git clone https://github.com/colombo-77/trapman.git && cd trapman`.",
+   "Start the honeypot network using `npm start`.",
+   "Access the local dashboard at `http://localhost:9091` using the displayed access token."
+  ],
+  "repo": "colombo-77/Trapman",
+  "at": "2027-01-01",
+  "source": "trending"
+ },
+ "AgentlyLabs/OpenFactory": {
+  "cat": "harness",
+  "kind": "AI agent factory manager",
+  "what": "A command-line tool that coordinates multiple AI coding assistants to build, test, and review software using your existing subscription plans.",
+  "why": "Managing multiple AI accounts or switching between tools like Claude Code and Codex can be cumbersome. OpenFactory coordinates building and review tasks across your accounts while tracking usage limits from one terminal.",
+  "level": "setup",
+  "start": "`npm install -g @agentlylabs/openfactory`",
+  "caution": "Reusing consumer subscription logins as automated agents may violate provider terms of service and risk account suspension. Contains promotional links with affiliate tracking.",
+  "alts": [
+   "smtg-ai/claude-squad",
+   "anthropics/claude-code",
+   "diegosouzapw/OmniRoute"
+  ],
+  "packages": [
+   "@agentlylabs/openfactory"
+  ],
+  "plain": "A tool that lets multiple AI assistants build and review software together in one command line window.",
+  "tags": [
+   "code",
+   "supercharge",
+   "automate"
+  ],
+  "useFor": [
+   "Coordinate multiple AI subscription plans in one terminal",
+   "Set up automated build and review pipelines between agents",
+   "Monitor usage limits and track plan resets across accounts"
+  ],
+  "steps": [
+   "Install the tool globally by running `npm install -g @agentlylabs/openfactory`.",
+   "Launch the app in your terminal by running `openfactory` to detect your AI tools.",
+   "Configure factory workflow folders in your project using your existing coding agent."
+  ],
+  "repo": "AgentlyLabs/OpenFactory",
+  "at": "2027-01-01",
+  "source": "trending"
+ },
+ "nassim-arifette/mobile-runner": {
+  "cat": "harness",
+  "kind": "Mobile emulator test harness",
+  "what": "A tool that runs Android and iPhone emulators side by side on your computer for manual or AI agent testing.",
+  "why": "Coordinating multiple mobile emulators for cross-platform app testing is cumbersome. Reach for this tool when you need a single dashboard or MCP tools so an AI agent can inspect and control mobile screens.",
+  "level": "setup",
+  "start": "mobile-runner setup android",
+  "caution": "macOS downloads are not signed or notarized by Apple, and running iOS simulators on Windows or Linux is experimental.",
+  "alts": [
+   "browser-use/browser-use",
+   "modelcontextprotocol/typescript-sdk"
+  ],
+  "packages": [],
+  "plain": "Run Android and iPhone screens on your computer so you or an AI helper can test phone apps.",
+  "tags": [
+   "automate",
+   "code",
+   "connect"
+  ],
+  "useFor": [
+   "Run Android and iPhone emulators side by side",
+   "Connect AI agents to test mobile app screens",
+   "Automate UI navigation steps and check screen states"
+  ],
+  "steps": [
+   "Download and extract the release ZIP for your operating system",
+   "Run `mobile-runner setup android` to configure the Android emulator",
+   "Launch the browser dashboard with `mobile-runner studio`"
+  ],
+  "repo": "nassim-arifette/mobile-runner",
+  "at": "2027-01-01",
+  "source": "trending"
+ },
+ "ramonw18/llama-stack": {
+  "cat": "gateway",
+  "kind": "Provider API layer",
+  "what": "A unified API layer for running open model inference, tool calling, and agent workflows across local and hosted providers.",
+  "why": "It prevents your application code from breaking when swapping model providers. Reach for it when building local AI tools on Windows that need standardized provider routing and evaluation workflows.",
+  "level": "setup",
+  "start": "",
+  "caution": "This repository is an independent setup guide and is not officially affiliated with or endorsed by the Llama Stack project maintainers.",
+  "alts": [
+   "BerriAI/litellm",
+   "Portkey-AI/gateway",
+   "songquanpeng/one-api"
+  ],
+  "packages": [],
+  "plain": "A single front door that connects your programs to different artificial intelligence models without changing your code.",
+  "tags": [
+   "connect",
+   "private",
+   "code"
+  ],
+  "useFor": [
+   "Standardize AI model calls behind one endpoint",
+   "Run agent tool calling and evaluations on Windows",
+   "Switch between local and hosted AI providers"
+  ],
+  "steps": [
+   "Clone the repository to access the Windows setup scripts.",
+   "Configure your AI model providers in the stack configuration file.",
+   "Send model inference and tool calling requests through the unified server."
+  ],
+  "repo": "ramonw18/llama-stack",
+  "at": "2027-01-01",
+  "source": "trending"
+ },
+ "Cli-red/autogen": {
+  "cat": "frameworks",
+  "kind": "Windows Agent Workflow Builder",
+  "what": "Autogen is a code generation tool for multi-agent workflows on Windows.",
+  "why": "It helps you build and manage multiple AI agents that talk to each other and execute code. Reach for it when you want to automate multi-step tasks using interacting AI helpers.",
+  "level": "easy",
+  "start": "",
+  "caution": "This repository is a reference page and documentation write-up rather than the core code package. It has no installation instructions in the README.",
+  "alts": [
+   "microsoft/autogen",
+   "crewAIInc/crewAI",
+   "OpenHands/OpenHands"
+  ],
+  "packages": [],
+  "plain": "A tool that lets multiple artificial intelligence helpers work together on Windows to finish tasks.",
+  "tags": [
+   "automate",
+   "code",
+   "knowledge"
+  ],
+  "useFor": [
+   "Orchestrate multiple AI agents in group chats",
+   "Build customizable workflow graphs for automation",
+   "Execute code safely through automated agents"
+  ],
+  "steps": [
+   "Visit the reference page linked in the repository to read workflows and guides.",
+   "Open the workflow graph editor to drop in user proxy, assistant, and code executor nodes.",
+   "Wire the nodes together and configure your agent conversation settings.",
+   "Export the graph and agent configurations as a single bundle for headless runs."
+  ],
+  "repo": "Cli-red/autogen",
+  "at": "2027-01-01",
+  "source": "trending"
+ },
+ "pixeldev52/redis-vector": {
+  "cat": "memory",
+  "kind": "Redis Vector Search",
+  "what": "Indexes and queries vector embeddings alongside JSON and hash data directly in Redis Vector.",
+  "why": "Use this when you need to run semantic search and similarity matching directly inside your existing Redis database rather than setting up a separate vector database.",
+  "level": "setup",
+  "start": "FT.CREATE",
+  "caution": "This is an independent reference guide and documentation repository rather than a standalone software package.",
+  "alts": [
+   "chroma-core/chroma",
+   "qdrant/qdrant"
+  ],
+  "packages": [],
+  "plain": "Searches through documents and data using meaning rather than exact words, right inside a fast memory database.",
+  "tags": [
+   "knowledge",
+   "private",
+   "research"
+  ],
+  "useFor": [
+   "Store and search vector embeddings inside Redis",
+   "Run similarity queries against product catalogs",
+   "Build semantic search features over JSON data"
+  ],
+  "steps": [
+   "Design your schema by choosing the vector dimension and distance metric",
+   "Run `FT.CREATE` to set up the HNSW index on your vector fields",
+   "Push new hashes or JSON data into Redis and let the index pick them up",
+   "Execute `FT.SEARCH` with `KNN` to query your data"
+  ],
+  "repo": "pixeldev52/redis-vector",
+  "at": "2027-01-01",
+  "source": "trending"
+ },
+ "malhotrawesley/smolagents": {
+  "cat": "frameworks",
+  "kind": "Python agent framework",
+  "what": "A lightweight Python framework for building AI agents that write, test, and execute sandboxed code.",
+  "why": "It provides a simple way to create code-executing agents with custom tools and flexible model backends. Reach for it when you need your Python scripts to generate code and run tasks automatically.",
+  "level": "dev",
+  "start": "",
+  "caution": "Always inspect generated code and run execution inside a sandbox before allowing agents to touch live files.",
+  "alts": [
+   "huggingface/smolagents",
+   "crewAIInc/crewAI",
+   "langchain-ai/langgraph"
+  ],
+  "packages": [],
+  "plain": "A tool for software developers to build intelligent assistants that write and run code.",
+  "tags": [
+   "code",
+   "automate"
+  ],
+  "useFor": [
+   "Build custom Python agents that automate data cleanup tasks",
+   "Run agent-generated code inside safe isolated sandboxes",
+   "Connect custom agent steps to external services and files"
+  ],
+  "steps": [
+   "Define your tools as plain Python functions first",
+   "Pass defined tools to a CodeAgent instance",
+   "Enable sandboxed code execution before running your agent task loop"
+  ],
+  "repo": "malhotrawesley/smolagents",
+  "at": "2027-01-01",
+  "source": "trending"
+ },
+ "openrattleorg/rattle": {
+  "cat": "coding",
+  "kind": "Verified programming language",
+  "what": "Open Rattle is an open-source community fork of Rattle, a Rust-like programming language designed with machine-checked mathematical proofs.",
+  "why": "It ensures code generated by AI or written by humans adheres to strict safety guarantees verified by automated tools. Reach for it when building systems software that requires formal correctness verification.",
+  "level": "setup",
+  "start": "git clone https://github.com/openrattleorg/rattle",
+  "caution": "Requires Rust build tooling and knowledge of formal proof verification; full compiler compilation currently targets x86-64 Linux.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex"
+  ],
+  "packages": [],
+  "plain": "A computer language that automatically checks whether programs work correctly using built-in mathematical proofs.",
+  "tags": [
+   "code",
+   "apps"
+  ],
+  "useFor": [
+   "Write Rust-style programs that include automated correctness proofs",
+   "Verify standard library declarations using the AnTT proof checker",
+   "Submit software improvements verified by automated validation scripts"
+  ],
+  "steps": [
+   "Clone the project repository and move into the antt directory.",
+   "Compile the proof checker binary using `cargo build --release -p antt -p antt-core`.",
+   "Run target validation using `target/release/antt check lib` to check the standard library."
+  ],
+  "repo": "openrattleorg/rattle",
+  "at": "2027-01-01",
+  "source": "trending"
+ },
+ "rattle-foundation/rattle": {
+  "cat": "coding",
+  "kind": "Programming language compiler",
+  "what": "Rattle is a Rust-like programming language featuring an integrated proof assistant that mathematically verifies your code guarantees.",
+  "why": "Traditional testing only checks specific inputs, leaving hidden bugs in edge cases. Reach for Rattle when building critical software where code must be formally proven correct for all possible inputs.",
+  "level": "dev",
+  "start": "`curl -fsSL https://rattlefoundation.org/install.sh | sh`",
+  "caution": "This project is an early preview and has not been audited yet, so it should only be used on code you trust.",
+  "alts": [],
+  "packages": [],
+  "plain": "A computer programming language that automatically checks and mathematically proves your code has no hidden mistakes.",
+  "tags": [
+   "code",
+   "apps"
+  ],
+  "useFor": [
+   "Write Rust-like code with mathematical verification guarantees",
+   "Prove function outputs remain correct across all inputs",
+   "Check program safety before building binaries"
+  ],
+  "steps": [
+   "Install Rattle using the official script: `curl -fsSL https://rattlefoundation.org/install.sh | sh`.",
+   "Load the environment variables into your shell session with `. ~/.rattle/env`.",
+   "Create a new project and verify it using `cargo-rattle new hello && cd hello && cargo-rattle prove`."
+  ],
+  "repo": "rattle-foundation/rattle",
+  "at": "2027-01-01",
+  "source": "trending"
  }
 }
