@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "providers": {
   "anthropic": {
    "name": "Anthropic",
@@ -290,14 +290,14 @@
   {
    "id": "kimi",
    "p": "open",
-   "name": "Kimi K3.1 Pro",
+   "name": "Kimi K3.2 Flash",
    "tier": "Open",
    "best": "Strong all-rounder, good for agents.",
    "in": 0.3,
-   "out": 8,
+   "out": 1.2,
+   "price": "free*",
    "ctx": "1M",
-   "released": "2026-10-23",
-   "price": "free*"
+   "released": "2026-12-25"
   },
   {
    "id": "mistral",
