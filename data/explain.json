@@ -36825,5 +36825,169 @@
   "repo": "t8y2/motty",
   "at": "2027-01-01",
   "source": "trending"
+ },
+ "anomalyco/bleed": {
+  "cat": "media",
+  "kind": "Agent-ready design canvas",
+  "what": "Bleed is a free, local-first browser canvas for layout design, photo editing, GPU shaders, and code generation.",
+  "why": "Use it when you want a graphics and photo editor that keeps files on your device without an account. It allows AI assistants to directly create, inspect, and modify visual layers on your canvas.",
+  "level": "easy",
+  "start": "docker run --rm -p 127.0.0.1:48995:48995 bleed",
+  "caution": "The desktop application is in alpha. Connecting AI agents through the hosted web proxy decrypts session data in server memory.",
+  "alts": [
+   "openartifactsai/open-artifacts",
+   "siteboon/claudecodeui"
+  ],
+  "packages": [],
+  "plain": "A free design and photo editing program that runs inside your web browser without creating an account.",
+  "tags": [
+   "media",
+   "code",
+   "private"
+  ],
+  "useFor": [
+   "Design user interface layouts and export web code",
+   "Edit photos using non-destructive adjustments and background removal",
+   "Connect AI assistants to visually create and modify design layers"
+  ],
+  "steps": [
+   "Open `https://bleed.build/app` in your web browser to start using the editor immediately.",
+   "Choose Design, Photo, Shaders, or Code mode to begin editing graphics on your canvas.",
+   "Optionally pair an AI assistant by opening the Agents menu and sharing your connection code."
+  ],
+  "repo": "anomalyco/bleed",
+  "at": "2027-01-02",
+  "source": "trending"
+ },
+ "xzx34/PaperDraw": {
+  "cat": "harness",
+  "kind": "Paper figure agent harness",
+  "what": "PaperDraw is an agent harness that coordinates AI coding assistants to design, proofread, and insert scientific figures and tables into LaTeX papers.",
+  "why": "Creating publication-ready academic diagrams by hand is slow and design-intensive. Reach for this project when you want AI agents to generate visual drafts, proofread details, and output clean vector PDFs for your manuscript.",
+  "level": "setup",
+  "start": "git clone https://github.com/xzx34/PaperDraw",
+  "caution": "Reuses consumer subscription accounts for AI models, which may violate provider terms of service and risk account suspension.",
+  "alts": [
+   "anthropics/claude-code",
+   "openai/codex",
+   "gsd-build/get-shit-done"
+  ],
+  "packages": [],
+  "plain": "An add-on for AI coding helpers to design, review, and insert charts and diagrams into research papers.",
+  "tags": [
+   "docs",
+   "code",
+   "supercharge"
+  ],
+  "useFor": [
+   "Draft main architecture diagrams and figures for LaTeX papers",
+   "Compare multiple AI visual designs side by side",
+   "Format experiment data into clean scientific tables and charts"
+  ],
+  "steps": [
+   "Clone the repository with `git clone https://github.com/xzx34/PaperDraw`.",
+   "Tell your AI agent to read INSTALL.md and run the installation.",
+   "Prompt your agent to draw figures using your paper path."
+  ],
+  "repo": "xzx34/PaperDraw",
+  "at": "2027-01-02",
+  "source": "trending"
+ },
+ "Hemantdong9179/weaviate": {
+  "cat": "memory",
+  "kind": "Windows vector database",
+  "what": "An open-source database for searching text and data using meaning rather than exact keywords.",
+  "why": "It helps you store and search through large collections of documents using meaning and keywords combined. Reach for it when building search engines or chat systems that need to find relevant passages in large file collections.",
+  "level": "setup",
+  "start": "",
+  "caution": "Runs on your own computer [runs on your own server], requiring manual setup and database management.",
+  "alts": [
+   "chroma-core/chroma",
+   "qdrant/qdrant",
+   "run-llama/llama_index"
+  ],
+  "packages": [],
+  "plain": "A specialized database that helps your software find documents by meaning rather than exact words.",
+  "tags": [
+   "knowledge",
+   "private"
+  ],
+  "useFor": [
+   "Search contract clauses by meaning",
+   "Index legal documents for quick retrieval",
+   "Combine keyword and meaning searches"
+  ],
+  "steps": [
+   "Open the setup page to get started.",
+   "Run a container on your machine using Docker.",
+   "Define your data collections and import a test dataset."
+  ],
+  "repo": "Hemantdong9179/weaviate",
+  "at": "2027-01-02",
+  "source": "trending"
+ },
+ "chroy66/pgvector": {
+  "cat": "memory",
+  "kind": "Postgres Vector Search",
+  "what": "Open-source vector similarity search extension for Postgres, adding vector columns and indexes for embeddings on Windows and Linux.",
+  "why": "Add semantic search and retrieval capabilities directly to your Postgres database without setting up a separate vector database. Reach for it when building document search or retrieval systems on top of Postgres.",
+  "level": "setup",
+  "start": "CREATE EXTENSION vector;",
+  "caution": "None",
+  "alts": [],
+  "packages": [],
+  "plain": "Adds vector search directly inside your database so you can find similar text or files.",
+  "tags": [
+   "knowledge",
+   "private",
+   "code"
+  ],
+  "useFor": [
+   "Store and search text embeddings in Postgres",
+   "Build semantic search features in apps",
+   "Tune nearest neighbor indexes for fast lookups"
+  ],
+  "steps": [
+   "Enable the extension by running `CREATE EXTENSION vector;` in your database.",
+   "Define a vector column in your table with the desired dimension size.",
+   "Insert your data and build an index like HNSW or IVFFlat for fast similarity search."
+  ],
+  "repo": "chroy66/pgvector",
+  "at": "2027-01-02",
+  "source": "trending"
+ },
+ "PRoX2011/PRoX-AI": {
+  "cat": "local",
+  "kind": "Small Model Training",
+  "what": "Minimal training and inference codebase for small language models built from scratch.",
+  "why": "To train and run compact AI models on a single consumer graphics card. Reach for this when you want to experiment with building language models yourself.",
+  "level": "setup",
+  "start": "git clone https://github.com/PRoX2011/PRoX-AI.git",
+  "caution": "The base chat models included are described as very dumb and require significant setup, training time, and disk space.",
+  "alts": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp",
+   "huggingface/transformers"
+  ],
+  "packages": [],
+  "plain": "Train and run tiny AI text models on your own computer graphics card.",
+  "tags": [
+   "private",
+   "code"
+  ],
+  "useFor": [
+   "Train small language models from scratch",
+   "Run local AI text generation",
+   "Experiment with custom datasets"
+  ],
+  "steps": [
+   "Clone the project repository using `git clone https://github.com/PRoX2011/PRoX-AI.git` in your terminal.",
+   "Create and activate a Python virtual environment.",
+   "Install the required packages using `pip install -r requirements.txt`.",
+   "Run the chat script using `python3 src/chat.py` after obtaining model weights."
+  ],
+  "repo": "PRoX2011/PRoX-AI",
+  "at": "2027-01-02",
+  "source": "trending"
  }
 }
