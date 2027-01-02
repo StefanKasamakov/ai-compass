@@ -36989,5 +36989,75 @@
   "repo": "PRoX2011/PRoX-AI",
   "at": "2027-01-02",
   "source": "trending"
+ },
+ "stanfordnlp/dspy": {
+  "cat": "frameworks",
+  "kind": "AI program optimization framework",
+  "what": "A Python framework that replaces manual prompt engineering with modular code and automated prompt and weight optimizers.",
+  "why": "Hand-tuning brittle prompt strings breaks easily across different models or data; use it when building complex AI pipelines or document-search workflows that need systematic self-improvement.",
+  "level": "dev",
+  "start": "pip install dspy",
+  "caution": "",
+  "alts": [
+   "langchain-ai/langgraph",
+   "run-llama/llama_index",
+   "pydantic/pydantic-ai"
+  ],
+  "packages": [
+   "dspy"
+  ],
+  "plain": "A tool for developers to build AI pipelines using clean code instead of hand-written instructions.",
+  "tags": [
+   "apps",
+   "knowledge",
+   "supercharge"
+  ],
+  "useFor": [
+   "Build modular multi-stage AI reasoning pipelines",
+   "Automatically optimize prompt instructions and few-shot examples",
+   "Construct reliable search-augmented question answering systems"
+  ],
+  "steps": [
+   "Install the package via `pip install dspy`",
+   "Configure your language model provider and native engine settings",
+   "Define module signatures and let optimizers tune instructions and examples"
+  ],
+  "repo": "stanfordnlp/dspy",
+  "at": "2027-01-02",
+  "source": "trending"
+ },
+ "lutfur-rahman-build/ai-talking-head-reel-editor": {
+  "cat": "harness",
+  "kind": "video editing agent skill",
+  "what": "An agent skill that turns raw talking-head videos into polished vertical reels with timed captions, B-roll, and audio design.",
+  "why": "Eliminates tedious manual video timeline editing and subtitle syncing for vertical social media. Reach for it when you want an agent to auto-format short-form reels with custom graphics, audio ducking, and Bangla or English captions.",
+  "level": "setup",
+  "start": "Read SKILL.md in this folder and follow it.",
+  "caution": "Requires local setup of Python 3.9+ and ffmpeg. Initial execution downloads approximately 1 GB of speech and matte models.",
+  "alts": [
+   "appariciojunior/video-editor-skills",
+   "harry0703/MoneyPrinterTurbo",
+   "OpenMontage"
+  ],
+  "packages": [],
+  "plain": "Turns your raw talking-head video into a ready-to-post vertical short with automated captions, sound, and background clips.",
+  "tags": [
+   "media",
+   "automate",
+   "supercharge"
+  ],
+  "useFor": [
+   "Convert talking-head videos into vertical social reels",
+   "Generate word-timed captions in Bangla or English",
+   "Add animated B-roll and sound effects automatically"
+  ],
+  "steps": [
+   "Download and extract the repository folder to your computer.",
+   "Ensure Python 3.9+ and ffmpeg are installed.",
+   "Open Claude Code in the folder and prompt it to read SKILL.md along with your video file."
+  ],
+  "repo": "lutfur-rahman-build/ai-talking-head-reel-editor",
+  "at": "2027-01-02",
+  "source": "trending"
  }
 }
